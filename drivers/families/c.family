@@ -1,0 +1,8 @@
+format = 1
+name = c
+title = C
+
+# C engines speak in different ways, so the engine file names the connection,
+# the build and the run line.
+memory = 1024
+processes = 16

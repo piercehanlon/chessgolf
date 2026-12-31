@@ -1,0 +1,1 @@
+chal no illegal move. 0 | albatross: 48 legal moves, 0 without a move, 0 asked after the end; birdie: 120 legal moves, 0 without a move, 0 asked after the end; eagle: 63 legal moves, 52 without a move, 52 asked after the end; game: 476 legal moves, 0 without a move, 0 asked after the end; par: 86 legal moves, 0 without a move, 0 asked after the end

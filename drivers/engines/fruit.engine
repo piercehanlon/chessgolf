@@ -1,0 +1,87 @@
+format = 1
+name = fruit
+title = Fruit
+family = cpp
+source = https://deb.debian.org/debian/pool/main/f/fruit/fruit_2.1.dfsg.orig.tar.gz
+sha256 = 9bf6364a15f697ed8f79757e9f0f4e149987ba33693e3b79f2a210a26b9edcc3
+
+# Every source and header file of src/; the Makefile compiles all of them. The
+# opening book, book_small.bin, is neither counted nor copied: Fruit plays
+# without it (book_open in src/book.cpp).
+count = src/attack.cpp
+count = src/attack.h
+count = src/board.cpp
+count = src/board.h
+count = src/book.cpp
+count = src/book.h
+count = src/colour.h
+count = src/eval.cpp
+count = src/eval.h
+count = src/fen.cpp
+count = src/fen.h
+count = src/hash.cpp
+count = src/hash.h
+count = src/list.cpp
+count = src/list.h
+count = src/main.cpp
+count = src/material.cpp
+count = src/material.h
+count = src/move.cpp
+count = src/move.h
+count = src/move_check.cpp
+count = src/move_check.h
+count = src/move_do.cpp
+count = src/move_do.h
+count = src/move_evasion.cpp
+count = src/move_evasion.h
+count = src/move_gen.cpp
+count = src/move_gen.h
+count = src/move_legal.cpp
+count = src/move_legal.h
+count = src/option.cpp
+count = src/option.h
+count = src/pawn.cpp
+count = src/pawn.h
+count = src/piece.cpp
+count = src/piece.h
+count = src/posix.cpp
+count = src/posix.h
+count = src/protocol.cpp
+count = src/protocol.h
+count = src/pst.cpp
+count = src/pst.h
+count = src/pv.cpp
+count = src/pv.h
+count = src/random.cpp
+count = src/random.h
+count = src/recog.cpp
+count = src/recog.h
+count = src/search.cpp
+count = src/search.h
+count = src/search_full.cpp
+count = src/search_full.h
+count = src/see.cpp
+count = src/see.h
+count = src/sort.cpp
+count = src/sort.h
+count = src/square.cpp
+count = src/square.h
+count = src/trans.cpp
+count = src/trans.h
+count = src/util.cpp
+count = src/util.h
+count = src/value.cpp
+count = src/value.h
+count = src/vector.cpp
+count = src/vector.h
+keep = engine
+
+# The optimization of the author's Makefile, in one command.
+build = g++ -O3 -fomit-frame-pointer -o engine src/attack.cpp src/board.cpp src/book.cpp src/eval.cpp src/fen.cpp src/hash.cpp src/list.cpp src/main.cpp src/material.cpp src/move.cpp src/move_check.cpp src/move_do.cpp src/move_evasion.cpp src/move_gen.cpp src/move_legal.cpp src/option.cpp src/pawn.cpp src/piece.cpp src/posix.cpp src/protocol.cpp src/pst.cpp src/pv.cpp src/random.cpp src/recog.cpp src/search.cpp src/search_full.cpp src/see.cpp src/sort.cpp src/square.cpp src/trans.cpp src/util.cpp src/value.cpp src/vector.cpp -lm
+
+color = both
+
+# With no legal move it prints "bestmove a1a1". The author explains a1a1 in src/move.h:
+# "const int MoveNone = 0; // HACK: a1a1 cannot be a legal move". So it stands
+# for "no move".
+sign.none = a1a1

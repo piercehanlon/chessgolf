@@ -1,0 +1,10 @@
+chesskelet-js | game-031 | illegal d7d5 | asked again: 'd7d5' | not legal; 27 legal moves here
+    position startpos moves c2c3 c7c5 b1a3 e7e5 d1a4
+chesskelet-js | game-034 | illegal d7d6 | asked again: 'd7d6' | not legal; 21 legal moves here
+    position startpos moves c2c4 c7c5 b1c3 e7e5 e2e3 b8c6 d1a4 c6e7 c3e2
+chesskelet-js | game-024 | illegal e3d2 | asked again: 'e3d2' | not legal; 3 legal moves here
+    position startpos moves c2c3 c7c5 h2h4 c5c4 a2a4 e7e5 h1h3 e5e4 d1c2 e4e3 c2e4
+chesskelet-js | game-018 | illegal d7d5 | asked again: 'd7d5' | not legal; 22 legal moves here
+    position startpos moves d2d3 c7c5 f2f4 b8c6 a2a3 c6d4 c2c3 d4c6 d1b3 f7f5 e1f2 g8f6 b3b5 c6b8 b2b3
+chesskelet-js | game-052 | illegal d7d6 | asked again: 'd7d6' | not legal; 24 legal moves here
+    position startpos moves g1h3 c7c5 c2c4 e7e5 h3g1 e5e4 f2f4 b8c6 d2d4 c5d4 d1a4 c6e7 g1f3 e4f3 e2e4

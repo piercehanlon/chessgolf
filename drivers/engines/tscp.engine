@@ -1,0 +1,51 @@
+format = 1
+name = tscp
+title = TSCP
+family = c
+connection = xboard
+source = https://www.tckerrigan.com/Chess/TSCP/tscp181.zip
+sha256 = 4b72c74fa56169710149639061e7cb0e0dd60a10b6658b4927e244af9fa90145
+
+# The opening book, book.txt, is neither counted nor copied, so TSCP searches
+# every move.
+count = board.c
+count = book.c
+count = data.c
+count = data.h
+count = defs.h
+count = eval.c
+count = main.c
+count = protos.h
+count = search.c
+keep = tscp
+
+# The saved zip also holds a Windows program, which is not used.
+# Seen: it builds with these settings and GCC, with warnings.
+build = gcc -O2 -std=gnu89 -o tscp board.c book.c data.c eval.c main.c search.c
+run = ./tscp
+
+color = both
+setup = yes
+clock = yes
+
+# parse_move() reads the promotion letter as 'N', 'B' or 'R', else a queen.
+xboard.promotion = upper
+# It has no "level" or "feature" commands, so do not wait long for features.
+xboard.level = no
+xboard.wait = 500
+# It has no "ping". An unknown line gets "Error (unknown command): <line>"
+# (main.c, xboard()), which shows that the moves sent before it were taken in.
+xboard.sync = zzsync
+
+# All five lines below were seen as printed. A repetition is reported only when
+# a position has occurred four times, not three.
+# printf("0-1 {Black mates}\n");
+say.checkmate = 0-1 {Black mates}
+# printf("1-0 {White mates}\n");
+say.checkmate = 1-0 {White mates}
+# printf("1/2-1/2 {Stalemate}\n");
+say.stalemate = 1/2-1/2 {Stalemate}
+# printf("1/2-1/2 {Draw by repetition}\n");
+say.repetition = 1/2-1/2 {Draw by repetition}
+# printf("1/2-1/2 {Draw by fifty move rule}\n");
+say.fifty = 1/2-1/2 {Draw by fifty move rule}

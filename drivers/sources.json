@@ -1,0 +1,2684 @@
+{
+ "engines": {
+  "aybars-chessai": {
+   "name": "Aybars_ChessAI",
+   "page": "https://github.com/cuneytinan/Aybars_ChessAI",
+   "sources": [
+    "git:https://github.com/cuneytinan/Aybars_ChessAI"
+   ],
+   "program": true
+  },
+  "toledo-nanochess": {
+   "name": "Toledo Nanochess",
+   "page": "https://nanochess.org/chess3.html",
+   "sources": [
+    "https://nanochess.org/toledo_nanochess.c",
+    "https://nanochess.org/chess3.html"
+   ],
+   "program": true
+  },
+  "micro-max-16": {
+   "name": "micro-Max 1.6",
+   "page": "https://home.hccnet.nl/h.g.muller/dwnldpage.html",
+   "sources": [
+    "https://home.hccnet.nl/h.g.muller/umax1_6.c",
+    "https://home.hccnet.nl/h.g.muller/umax1_6w.c",
+    "https://home.hccnet.nl/h.g.muller/dwnldpage.html"
+   ],
+   "program": true
+  },
+  "rusty-dragon": {
+   "name": "Rusty Dragon",
+   "page": "https://github.com/g-c-3/rusty-dragon",
+   "sources": [
+    "git:https://github.com/g-c-3/rusty-dragon"
+   ],
+   "program": true
+  },
+  "super-micro-chess": {
+   "name": "Super Micro Chess",
+   "page": "https://smmax.sourceforge.net/",
+   "sources": [
+    "https://downloads.sourceforge.net/project/smmax/sm-fide%20760.c",
+    "https://downloads.sourceforge.net/project/smmax/smmax%20678.c",
+    "https://smmax.sourceforge.net/"
+   ],
+   "program": true
+  },
+  "toledo-picochess": {
+   "name": "Toledo Picochess",
+   "page": "https://nanochess.org/chess3.html",
+   "sources": [
+    "https://nanochess.org/toledo_picochess.c",
+    "https://nanochess.org/chess3.html"
+   ],
+   "program": true
+  },
+  "tiny-chess": {
+   "name": "Toledo Tiny Chess",
+   "page": "https://nanochess.org/chess4.html",
+   "sources": [
+    "https://nanochess.org/archive/tiny_chess_1.html",
+    "https://nanochess.org/chess4.html"
+   ],
+   "program": true
+  },
+  "micro-max-48": {
+   "name": "micro-Max 4.8",
+   "page": "https://home.hccnet.nl/h.g.muller/dwnldpage.html",
+   "sources": [
+    "https://home.hccnet.nl/h.g.muller/umax4_8.c",
+    "https://home.hccnet.nl/h.g.muller/umax4_8w.c",
+    "https://home.hccnet.nl/h.g.muller/dwnldpage.html"
+   ],
+   "program": true
+  },
+  "sameshi": {
+   "name": "Sameshi",
+   "page": "https://github.com/datavorous/sameshi",
+   "sources": [
+    "git:https://github.com/datavorous/sameshi"
+   ],
+   "program": true
+  },
+  "fullchess-512": {
+   "name": "FullChess-512",
+   "page": "https://github.com/cuneytinan/FullChess-512",
+   "sources": [
+    "git:https://github.com/cuneytinan/FullChess-512"
+   ],
+   "program": true
+  },
+  "bootchess": {
+   "name": "BootChess",
+   "page": "https://www.pouet.net/prod.php?which=64962",
+   "sources": [
+    "git:https://github.com/Alex-PaulinePoudade/Chess",
+    "https://www.pouet.net/prod.php?which=64962"
+   ],
+   "program": true
+  },
+  "leanchess": {
+   "name": "LeanChess",
+   "page": "https://leanchess.github.io/",
+   "sources": [
+    "git:https://github.com/leanchess/leanchess",
+    "https://leanchess.github.io/"
+   ],
+   "program": true
+  },
+  "yocto-max": {
+   "name": "Yocto-Max",
+   "page": "https://github.com/Anonymous1212144/yMax",
+   "sources": [
+    "git:https://github.com/Anonymous1212144/yMax"
+   ],
+   "program": true
+  },
+  "tiny-dragon": {
+   "name": "Tiny Dragon",
+   "page": "https://github.com/g-c-3/tiny-dragon",
+   "sources": [
+    "git:https://github.com/g-c-3/tiny-dragon"
+   ],
+   "program": true
+  },
+  "micro-max-3-2": {
+   "name": "micro-Max 3.2",
+   "page": "https://home.hccnet.nl/h.g.muller/max-src2.html",
+   "sources": [
+    "https://home.hccnet.nl/h.g.muller/umax3_2.c",
+    "https://home.hccnet.nl/h.g.muller/max-src2.html"
+   ],
+   "program": true
+  },
+  "micro-max-4-0": {
+   "name": "micro-Max 4.0",
+   "page": "https://home.hccnet.nl/h.g.muller/max-src2.html",
+   "sources": [
+    "https://home.hccnet.nl/h.g.muller/umax4_0.c",
+    "https://home.hccnet.nl/h.g.muller/max-src2.html"
+   ],
+   "program": true
+  },
+  "micro-max-4-4": {
+   "name": "micro-Max 4.4",
+   "page": "https://home.hccnet.nl/h.g.muller/max-src2.html",
+   "sources": [
+    "https://home.hccnet.nl/h.g.muller/umax4_4.c",
+    "https://home.hccnet.nl/h.g.muller/max-src2.html"
+   ],
+   "program": true
+  },
+  "fairy-max": {
+   "name": "Fairy-Max",
+   "page": "https://home.hccnet.nl/h.g.muller/CVfairy.html",
+   "sources": [
+    "http://hgm.nubati.net/fairymax.tar.gz",
+    "https://deb.debian.org/debian/pool/main/f/fairymax/fairymax_5.0b.orig.tar.gz",
+    "https://home.hccnet.nl/h.g.muller/CVfairy.html"
+   ],
+   "program": true
+  },
+  "mcu-max-2-0-0": {
+   "name": "mcu-max 2.0.0",
+   "page": "https://github.com/Gissio/mcu-max",
+   "sources": [
+    "git:https://github.com/Gissio/mcu-max"
+   ],
+   "program": true
+  },
+  "toledo-chess-ioccc-2005": {
+   "name": "Toledo chess (IOCCC 2005)",
+   "page": "https://www.ioccc.org/2005/toledo/index.html",
+   "sources": [
+    "https://www.ioccc.org/2005/toledo/toledo.c",
+    "https://www.ioccc.org/2005/toledo/toledo.orig.c",
+    "https://www.ioccc.org/2005/toledo/index.html"
+   ],
+   "program": true
+  },
+  "toledo-graphical-chess-ioccc-2006": {
+   "name": "Toledo graphical chess (IOCCC 2006)",
+   "page": "https://www.ioccc.org/2006/toledo3/index.html",
+   "sources": [
+    "https://www.ioccc.org/2006/toledo3/toledo3.c",
+    "https://www.ioccc.org/2006/toledo3/index.html"
+   ],
+   "program": true
+  },
+  "vern-ioccc-1992": {
+   "name": "vern (IOCCC 1992)",
+   "page": "https://www.ioccc.org/1992/vern/index.html",
+   "sources": [
+    "https://www.ioccc.org/1992/vern/vern.c",
+    "https://www.ioccc.org/1992/vern/index.html",
+    "https://www.ioccc.org/1992/vern/Makefile"
+   ],
+   "program": true
+  },
+  "tinychess-wegner": {
+   "name": "tinychess (Wegner)",
+   "page": "https://github.com/zwegner/tinychess",
+   "sources": [
+    "git:https://github.com/zwegner/tinychess"
+   ],
+   "program": true
+  },
+  "iota": {
+   "name": "iota",
+   "page": "https://github.com/DanielWhite94/iota",
+   "sources": [
+    "git:https://github.com/DanielWhite94/iota"
+   ],
+   "program": true
+  },
+  "smallchesslib": {
+   "name": "smallchesslib",
+   "page": "https://gitlab.com/drummyfish/smallchesslib",
+   "sources": [
+    "git:https://gitlab.com/drummyfish/smallchesslib"
+   ],
+   "program": true
+  },
+  "chal": {
+   "name": "Chal",
+   "page": "https://github.com/nogiator/c_chess_engine",
+   "sources": [
+    "git:https://github.com/nogiator/c_chess_engine"
+   ],
+   "program": true
+  },
+  "mscp": {
+   "name": "MSCP",
+   "page": "https://github.com/Tronix286/mscp",
+   "sources": [
+    "git:https://github.com/Tronix286/mscp"
+   ],
+   "program": true
+  },
+  "tscp": {
+   "name": "TSCP",
+   "page": "https://www.tckerrigan.com/Chess/TSCP/",
+   "sources": [
+    "https://www.tckerrigan.com/Chess/TSCP/tscp181.zip",
+    "https://www.tckerrigan.com/Chess/TSCP/"
+   ],
+   "program": true
+  },
+  "secondchess": {
+   "name": "SecondChess",
+   "page": "https://github.com/emdio/secondchess",
+   "sources": [
+    "git:https://github.com/emdio/secondchess"
+   ],
+   "program": true
+  },
+  "olithink-5": {
+   "name": "OliThink 5",
+   "page": "https://github.com/olithink/OliThink",
+   "sources": [
+    "git:https://github.com/olithink/OliThink"
+   ],
+   "program": true
+  },
+  "toledo-java-chess": {
+   "name": "Toledo Java Chess",
+   "page": "https://nanochess.org/chess5.html",
+   "sources": [
+    "https://nanochess.org/toledo_chess.java",
+    "https://nanochess.org/chess5.html",
+    "https://nanochess.org/archive/toledo_javascript_chess.zip"
+   ],
+   "program": true
+  },
+  "carnatus": {
+   "name": "Carnatus",
+   "page": "https://github.com/zserge/carnatus",
+   "sources": [
+    "git:https://github.com/zserge/carnatus"
+   ],
+   "program": true
+  },
+  "luft": {
+   "name": "Luft",
+   "page": "https://github.com/m-de-graaff/Luft",
+   "sources": [
+    "git:https://github.com/m-de-graaff/Luft"
+   ],
+   "program": true
+  },
+  "tiny-chess-salewski": {
+   "name": "tiny-chess (Salewski)",
+   "page": "https://github.com/StefanSalewski/tiny-chess",
+   "sources": [
+    "git:https://github.com/StefanSalewski/tiny-chess"
+   ],
+   "program": true
+  },
+  "minimalchess": {
+   "name": "MinimalChess",
+   "page": "https://github.com/lithander/MinimalChessEngine",
+   "sources": [
+    "git:https://github.com/lithander/MinimalChessEngine"
+   ],
+   "program": true
+  },
+  "tinychess-bobingstern": {
+   "name": "TinyChess (Bobingstern)",
+   "page": "https://github.com/Bobingstern/TinyChess",
+   "sources": [
+    "git:https://github.com/Bobingstern/TinyChess"
+   ],
+   "program": true
+  },
+  "4ku": {
+   "name": "4ku",
+   "page": "https://github.com/kz04px/4ku",
+   "sources": [
+    "git:https://github.com/kz04px/4ku"
+   ],
+   "program": true
+  },
+  "ice4": {
+   "name": "ice4",
+   "page": "https://github.com/MinusKelvin/ice4",
+   "sources": [
+    "git:https://github.com/MinusKelvin/ice4"
+   ],
+   "program": true
+  },
+  "4k-c": {
+   "name": "4k.c",
+   "page": "https://github.com/GediminasMasaitis/4k-dot-c",
+   "sources": [
+    "git:https://github.com/GediminasMasaitis/4k-dot-c"
+   ],
+   "program": true
+  },
+  "c4ke": {
+   "name": "c4ke",
+   "page": "https://github.com/citrus610/c4ke",
+   "sources": [
+    "git:https://github.com/citrus610/c4ke"
+   ],
+   "program": true
+  },
+  "m4sseur": {
+   "name": "M4sseur",
+   "page": "https://github.com/Diazepawn/M4sseur",
+   "sources": [
+    "git:https://github.com/Diazepawn/M4sseur"
+   ],
+   "program": true
+  },
+  "pytteliten": {
+   "name": "Pytteliten",
+   "page": "https://github.com/crippa1337/Pytteliten",
+   "sources": [
+    "git:https://github.com/crippa1337/Pytteliten"
+   ],
+   "program": true
+  },
+  "toledo-javascript-chess": {
+   "name": "Toledo Javascript Chess",
+   "page": "https://nanochess.org/chess4.html",
+   "sources": [
+    "https://nanochess.org/toledo_javascript_chess_1.html",
+    "https://nanochess.org/archive/toledo_javascript_chess_3.html",
+    "https://nanochess.org/chess4.html"
+   ],
+   "program": true
+  },
+  "toledo-tiny-chess-larger-version": {
+   "name": "Toledo Tiny Chess, larger version",
+   "page": "https://nanochess.org/chess4.html#js1k",
+   "sources": [
+    "https://nanochess.org/archive/tiny_chess_2.html",
+    "https://nanochess.org/chess4.html"
+   ],
+   "program": true
+  },
+  "the-kilobyte-s-gambit": {
+   "name": "The Kilobyte's Gambit",
+   "page": "https://vole.wtf/kilobytes-gambit/",
+   "sources": [
+    "https://vole.wtf/kilobytes-gambit/"
+   ],
+   "program": true
+  },
+  "1k-chess": {
+   "name": "1K chess",
+   "page": "https://web.archive.org/web/20151228100454/http://1kchess.an3.es/play-level-1k",
+   "sources": [
+    "https://web.archive.org/web/20151228100454/http://1kchess.an3.es/play-level-1k"
+   ],
+   "program": true
+  },
+  "toledosopponentbyme": {
+   "name": "ToledosOpponentbyMe",
+   "page": "https://github.com/cuneytinan/FideLite/blob/main/builds/special/ToledosOpponentbyMe.html",
+   "sources": [
+    "git:https://github.com/cuneytinan/FideLite"
+   ],
+   "program": true
+  },
+  "l1-1250elo": {
+   "name": "L1_1250elo",
+   "page": "https://github.com/cuneytinan/FideLite/blob/main/builds/special/L1_1250elo.html",
+   "sources": [
+    "git:https://github.com/cuneytinan/FideLite"
+   ],
+   "program": true
+  },
+  "sunfish": {
+   "name": "Sunfish",
+   "page": "https://github.com/thomasahle/sunfish",
+   "sources": [
+    "git:https://github.com/thomasahle/sunfish"
+   ],
+   "program": true
+  },
+  "sunfish-first-version": {
+   "name": "Sunfish, first version",
+   "page": "https://github.com/thomasahle/sunfish/tree/83d675df2f51cd2c66cc765919da7425500a29b6",
+   "sources": [
+    "https://raw.githubusercontent.com/thomasahle/sunfish/83d675df2f51cd2c66cc765919da7425500a29b6/sunfish.py",
+    "git:https://github.com/thomasahle/sunfish"
+   ],
+   "program": true
+  },
+  "sunfish-lua": {
+   "name": "sunfish.lua",
+   "page": "https://github.com/soumith/sunfish.lua",
+   "sources": [
+    "git:https://github.com/soumith/sunfish.lua"
+   ],
+   "program": true
+  },
+  "sunfish-js": {
+   "name": "sunfish.js",
+   "page": "https://github.com/foo123/sunfish.js",
+   "sources": [
+    "git:https://github.com/foo123/sunfish.js"
+   ],
+   "program": true
+  },
+  "micropython-sunfish": {
+   "name": "micropython-sunfish",
+   "page": "https://github.com/jacklinquan/micropython-sunfish",
+   "sources": [
+    "git:https://github.com/jacklinquan/micropython-sunfish"
+   ],
+   "program": true
+  },
+  "usunfish": {
+   "name": "uSunfish",
+   "page": "https://github.com/fizban99/micropython-usunfish",
+   "sources": [
+    "git:https://github.com/fizban99/micropython-usunfish"
+   ],
+   "program": true
+  },
+  "chess-badger2040": {
+   "name": "chess-badger2040",
+   "page": "https://github.com/niutech/chess-badger2040",
+   "sources": [
+    "git:https://github.com/niutech/chess-badger2040"
+   ],
+   "program": true
+  },
+  "chesskelet-js": {
+   "name": "ChesSkelet JS",
+   "page": "https://github.com/maksimKorzh/chesskelet-js",
+   "sources": [
+    "git:https://github.com/maksimKorzh/chesskelet-js"
+   ],
+   "program": true
+  },
+  "p4wn": {
+   "name": "P4wn",
+   "page": "https://github.com/douglasbagnall/p4wn",
+   "sources": [
+    "git:https://github.com/douglasbagnall/p4wn"
+   ],
+   "program": true
+  },
+  "p4wn-5k": {
+   "name": "P4wn 5K",
+   "page": "https://github.com/douglasbagnall/p4wn/tree/master/5k",
+   "sources": [
+    "git:https://github.com/douglasbagnall/p4wn"
+   ],
+   "program": true
+  },
+  "nano-fish": {
+   "name": "nano-fish",
+   "page": "https://github.com/suryaj13/nano-fish",
+   "sources": [
+    "git:https://github.com/suryaj13/nano-fish"
+   ],
+   "program": true
+  },
+  "sedchess": {
+   "name": "SedChess",
+   "page": "https://github.com/bolknote/SedChess",
+   "sources": [
+    "git:https://github.com/bolknote/SedChess"
+   ],
+   "program": true
+  },
+  "pschess": {
+   "name": "PSChess",
+   "page": "https://github.com/nst/PSChess",
+   "sources": [
+    "git:https://github.com/nst/PSChess"
+   ],
+   "program": true
+  },
+  "regex-chess": {
+   "name": "Regex Chess",
+   "page": "https://nicholas.carlini.com/writing/2025/regex-chess.html",
+   "sources": [
+    "git:https://github.com/carlini/regex-chess",
+    "https://nicholas.carlini.com/writing/2025/regex-chess.html"
+   ],
+   "program": true
+  },
+  "alpha": {
+   "name": "Alpha",
+   "page": "https://github.com/smichaelrogers/alpha",
+   "sources": [
+    "git:https://github.com/smichaelrogers/alpha"
+   ],
+   "program": true
+  },
+  "mate-in-8": {
+   "name": "Mate-in-8",
+   "page": "https://github.com/Argentus/Mate-in-8",
+   "sources": [
+    "git:https://github.com/Argentus/Mate-in-8"
+   ],
+   "program": true
+  },
+  "fcp": {
+   "name": "FCP",
+   "page": "https://www.quirkster.com/iano/forth/FCP.html",
+   "sources": [
+    "https://gist.githubusercontent.com/fogus/1478126/raw",
+    "https://www.quirkster.com/iano/forth/FCP.html",
+    "https://www.quirkster.com/iano/forth/FCP-BOOK.F"
+   ],
+   "program": true
+  },
+  "toledo-javascript-chess-shortened": {
+   "name": "Toledo Javascript Chess, shortened",
+   "page": "https://github.com/cuneytinan/FideLite/blob/main/builds/special/Toledos-ES6-optimized.html",
+   "sources": [
+    "git:https://github.com/cuneytinan/FideLite"
+   ],
+   "program": true
+  },
+  "micro-max-1-2": {
+   "name": "micro-Max 1.2",
+   "page": "https://home.hccnet.nl/h.g.muller/max1.html",
+   "sources": [
+    "https://home.hccnet.nl/h.g.muller/max1.html"
+   ],
+   "program": true
+  },
+  "firstchess": {
+   "name": "FirstChess",
+   "page": "http://devwebcl.atarionline.pl/cc65/",
+   "sources": [
+    "http://devwebcl.atarionline.pl/cc65/firstchess.c",
+    "http://devwebcl.atarionline.pl/cc65/"
+   ],
+   "program": true
+  },
+  "stockfish": {
+   "name": "Stockfish",
+   "page": "https://github.com/official-stockfish/Stockfish",
+   "sources": [
+    "git:https://github.com/official-stockfish/Stockfish",
+    "https://github.com/official-stockfish/networks/raw/master/nn-36f9fbc7c134.nnue"
+   ],
+   "program": true
+  },
+  "obsidian": {
+   "name": "Obsidian",
+   "page": "https://github.com/gab8192/Obsidian",
+   "sources": [
+    "git:https://github.com/gab8192/Obsidian",
+    "https://github.com/gab8192/Obsidian-nets/releases/download/nets/net89perm.bin"
+   ],
+   "program": true
+  },
+  "berserk": {
+   "name": "Berserk",
+   "page": "https://github.com/jhonnold/berserk",
+   "sources": [
+    "git:https://github.com/jhonnold/berserk",
+    "https://github.com/jhonnold/berserk-networks/releases/download/networks/berserk-a143ac0f6746.nn"
+   ],
+   "program": true
+  },
+  "ethereal": {
+   "name": "Ethereal",
+   "page": "https://github.com/AndyGrant/Ethereal",
+   "sources": [
+    "git:https://github.com/AndyGrant/Ethereal"
+   ],
+   "program": true
+  },
+  "arasan": {
+   "name": "Arasan",
+   "page": "https://github.com/jdart1/arasan-chess",
+   "sources": [
+    "git:https://github.com/jdart1/arasan-chess",
+    "git:https://github.com/jdart1/Fathom"
+   ],
+   "program": true
+  },
+  "texel": {
+   "name": "Texel",
+   "page": "https://github.com/peterosterlund2/texel",
+   "sources": [
+    "git:https://github.com/peterosterlund2/texel"
+   ],
+   "program": true
+  },
+  "leela-chess-zero": {
+   "name": "Leela Chess Zero",
+   "page": "https://github.com/LeelaChessZero/lc0",
+   "sources": [
+    "git:https://github.com/LeelaChessZero/lc0",
+    "git:https://github.com/LeelaChessZero/lczero-common"
+   ],
+   "program": true
+  },
+  "senpai": {
+   "name": "Senpai",
+   "page": "https://github.com/B4dT0bi/senpai",
+   "sources": [
+    "git:https://github.com/B4dT0bi/senpai"
+   ],
+   "program": true
+  },
+  "crafty": {
+   "name": "Crafty",
+   "page": "https://www.chessprogramming.org/Crafty",
+   "sources": [
+    "https://web.archive.org/web/2019id_/http://www.craftychess.com/downloads/source/crafty-25.2.zip",
+    "https://www.chessprogramming.org/Crafty"
+   ],
+   "program": true
+  },
+  "greko": {
+   "name": "GreKo",
+   "page": "https://sourceforge.net/projects/greko/",
+   "sources": [
+    "https://sourceforge.net/projects/greko/files/greko-12.5.zip/download",
+    "https://sourceforge.net/projects/greko/"
+   ],
+   "program": true
+  },
+  "fruit": {
+   "name": "Fruit",
+   "page": "https://deb.debian.org/debian/pool/main/f/fruit/",
+   "sources": [
+    "https://deb.debian.org/debian/pool/main/f/fruit/fruit_2.1.dfsg.orig.tar.gz",
+    "https://deb.debian.org/debian/pool/main/f/fruit/"
+   ],
+   "program": true
+  },
+  "phalanx": {
+   "name": "Phalanx",
+   "page": "https://sourceforge.net/projects/phalanx/",
+   "sources": [
+    "https://deb.debian.org/debian/pool/main/p/phalanx/phalanx_25.orig.tar.gz",
+    "https://sourceforge.net/projects/phalanx/"
+   ],
+   "program": true
+  },
+  "gnu-chess-5": {
+   "name": "GNU Chess 5",
+   "page": "https://ftp.gnu.org/gnu/chess/",
+   "sources": [
+    "https://ftp.gnu.org/gnu/chess/gnuchess-5.08.tar.gz",
+    "https://ftp.gnu.org/gnu/chess/"
+   ],
+   "program": true
+  },
+  "vice": {
+   "name": "Vice",
+   "page": "https://github.com/bluefeversoft/vice",
+   "sources": [
+    "git:https://github.com/bluefeversoft/vice"
+   ],
+   "program": true
+  },
+  "pulse": {
+   "name": "Pulse",
+   "page": "https://github.com/fluxroot/pulse",
+   "sources": [
+    "git:https://github.com/fluxroot/pulse"
+   ],
+   "program": true
+  },
+  "gnu-chess-6": {
+   "name": "GNU Chess 6",
+   "page": "https://www.gnu.org/software/chess/",
+   "sources": [
+    "https://ftp.gnu.org/gnu/chess/gnuchess-6.3.0.tar.gz",
+    "https://www.gnu.org/software/chess/"
+   ],
+   "program": true
+  },
+  "sjeng": {
+   "name": "Sjeng",
+   "page": "https://deb.debian.org/debian/pool/main/s/sjeng/",
+   "sources": [
+    "https://deb.debian.org/debian/pool/main/s/sjeng/sjeng_11.2.orig.tar.gz",
+    "https://deb.debian.org/debian/pool/main/s/sjeng/"
+   ],
+   "program": true
+  },
+  "sjaakii": {
+   "name": "SjaakII",
+   "page": "http://www.eglebbk.dds.nl/program/chess-download.html",
+   "sources": [
+    "http://www.eglebbk.dds.nl/program/download/sjaakii-1.4.1-src.tar.gz",
+    "http://www.eglebbk.dds.nl/program/chess-download.html"
+   ],
+   "program": true
+  },
+  "fullchess-512-1-half-move-ahead": {
+   "name": "FullChess-512, 1 half-move ahead",
+   "page": "https://github.com/cuneytinan/FullChess-512",
+   "sources": [
+    "git:https://github.com/cuneytinan/FullChess-512"
+   ],
+   "program": true
+  },
+  "chesslin": {
+   "name": "ChessLin",
+   "page": "https://github.com/Alex-PaulinePoudade/Chess",
+   "sources": [
+    "git:https://github.com/Alex-PaulinePoudade/Chess"
+   ],
+   "program": true
+  },
+  "1k-zx-chess": {
+   "name": "1K ZX Chess",
+   "page": "https://www.chessprogramming.org/1K_ZX_Chess",
+   "sources": [
+    "http://users.ox.ac.uk/~uzdm0006/scans/1kchess/assem.html",
+    "https://www.chessprogramming.org/1K_ZX_Chess",
+    "http://www.zx81stuff.org.uk/zx81/pfiles/0/1kzxchess.1.chessqueen.p",
+    "http://www.zx81stuff.org.uk/zx81/pfiles/0/1kzxchess.2.chessking.p",
+    "http://www.zx81stuff.org.uk/zx81/pfiles/0/1kzxchess(artic).a.chessqueen.p",
+    "http://www.zx81stuff.org.uk/zx81/tape/1KZXChess",
+    "http://www.zx81stuff.org.uk/zx81/tape/1KZXChess(Artic)",
+    "https://users.ox.ac.uk/~uzdm0006/scans/1kchess/",
+    "https://users.ox.ac.uk/~uzdm0006/scans/1kchess/chess8large.gif",
+    "https://users.ox.ac.uk/~uzdm0006/scans/1kchess/chess9large.gif",
+    "https://users.ox.ac.uk/~uzdm0006/scans/1kchess/chess10large.gif",
+    "https://users.ox.ac.uk/~uzdm0006/scans/1kchess/chess12large.gif",
+    "https://users.ox.ac.uk/~uzdm0006/scans/1kchess/chess13large.gif"
+   ],
+   "program": true
+  },
+  "chesskelet-tiny": {
+   "name": "ChesSkelet Tiny",
+   "page": "https://github.com/reeagbo/Chesskelet",
+   "sources": [
+    "git:https://github.com/reeagbo/Chesskelet"
+   ],
+   "program": true
+  },
+  "chesskelet-full": {
+   "name": "ChesSkelet Full",
+   "page": "https://github.com/reeagbo/Chesskelet",
+   "sources": [
+    "git:https://github.com/reeagbo/Chesskelet"
+   ],
+   "program": true
+  },
+  "chesskelet-two-ply": {
+   "name": "ChesSkelet Two-ply",
+   "page": "https://github.com/reeagbo/Chesskelet",
+   "sources": [
+    "git:https://github.com/reeagbo/Chesskelet"
+   ],
+   "program": true
+  },
+  "toledo-atomchess": {
+   "name": "Toledo Atomchess",
+   "page": "https://github.com/nanochess/Toledo-Atomchess",
+   "sources": [
+    "git:https://github.com/nanochess/Toledo-Atomchess"
+   ],
+   "program": true
+  },
+  "toledo-atomchess-reloaded": {
+   "name": "Toledo Atomchess Reloaded",
+   "page": "https://github.com/nanochess/Toledo-Atomchess",
+   "sources": [
+    "git:https://github.com/nanochess/Toledo-Atomchess"
+   ],
+   "program": true
+  },
+  "toledo-atomchess-6502": {
+   "name": "Toledo Atomchess 6502",
+   "page": "https://github.com/nanochess/Atomchess-6502",
+   "sources": [
+    "git:https://github.com/nanochess/Atomchess-6502"
+   ],
+   "program": true
+  },
+  "attochess": {
+   "name": "AttoChess",
+   "page": "https://github.com/Nicholas-afk/AttoChess",
+   "sources": [
+    "git:https://github.com/Nicholas-afk/AttoChess"
+   ],
+   "program": true
+  },
+  "super-micro-chess-for-dos": {
+   "name": "Super Micro Chess for DOS",
+   "page": "https://smmax.sourceforge.net/",
+   "sources": [
+    "https://downloads.sourceforge.net/project/smmax/smex%20583%20fide.zip",
+    "https://smmax.sourceforge.net/"
+   ],
+   "program": true
+  },
+  "super-micro-chess-for-dos-simple-rules": {
+   "name": "Super Micro Chess for DOS, simple rules",
+   "page": "https://smmax.sourceforge.net/",
+   "sources": [
+    "https://downloads.sourceforge.net/project/smmax/smem%20455.zip",
+    "https://smmax.sourceforge.net/"
+   ],
+   "program": true
+  },
+  "super-micro-chess-for-zx81": {
+   "name": "Super Micro Chess for ZX81",
+   "page": "https://sourceforge.net/projects/smmax/files/",
+   "sources": [
+    "https://downloads.sourceforge.net/project/smmax/SuperMicro-FIDE-ZX81-1K.zip",
+    "https://sourceforge.net/projects/smmax/files/"
+   ],
+   "program": true
+  },
+  "video-chess": {
+   "name": "Video Chess",
+   "page": "https://en.wikipedia.org/wiki/Video_Chess",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Video_Chess"
+   ],
+   "program": false
+  },
+  "microchess": {
+   "name": "Microchess",
+   "page": "https://www.benlo.com/microchess/index.html",
+   "sources": [
+    "https://www.benlo.com/files/Microchess6502.txt",
+    "https://www.benlo.com/microchess/index.html",
+    "https://benlo.com/microchess/Kim-1Microchess.html"
+   ],
+   "program": true
+  },
+  "6502-chess": {
+   "name": "6502-chess",
+   "page": "https://github.com/maksimKorzh/6502-chess",
+   "sources": [
+    "git:https://github.com/maksimKorzh/6502-chess"
+   ],
+   "program": true
+  },
+  "chekmo-ii": {
+   "name": "CHEKMO-II",
+   "page": "https://www.pdp8online.com/games/chess.shtml",
+   "sources": [
+    "git:https://github.com/jimablett/Chekmo-II",
+    "https://www.pdp8online.com/games/chess.shtml"
+   ],
+   "program": true
+  },
+  "stro4k": {
+   "name": "STRO4K",
+   "page": "https://github.com/ONE-RANDOM-HUMAN/STRO4K",
+   "sources": [
+    "git:https://github.com/ONE-RANDOM-HUMAN/STRO4K"
+   ],
+   "program": true
+  },
+  "tiny-uno-chess": {
+   "name": "Tiny Uno Chess",
+   "page": "https://github.com/UlrikHjort/Arduino-UNO-Tiny-Chess-AVR-assembly",
+   "sources": [
+    "git:https://github.com/UlrikHjort/Arduino-UNO-Tiny-Chess-AVR-assembly"
+   ],
+   "program": true
+  },
+  "caissa-c64": {
+   "name": "Caïssa (C64)",
+   "page": "https://github.com/barryw/caissa",
+   "sources": [
+    "git:https://github.com/barryw/caissa"
+   ],
+   "program": true
+  },
+  "echecs-8296": {
+   "name": "&Eacute;checs 8296",
+   "page": "https://github.com/fabrice35860-web/echecs-8296",
+   "sources": [
+    "git:https://github.com/fabrice35860-web/echecs-8296"
+   ],
+   "program": true
+  },
+  "meow4k": {
+   "name": "Meow4k",
+   "page": "https://github.com/HansTibberio/Meow4k",
+   "sources": [
+    "git:https://github.com/HansTibberio/Meow4k"
+   ],
+   "program": true
+  },
+  "litch-max": {
+   "name": "Litch-Max",
+   "page": "https://github.com/foxieproducts/litch-max",
+   "sources": [
+    "git:https://github.com/foxieproducts/litch-max"
+   ],
+   "program": true
+  },
+  "4kb-bash-engine": {
+   "name": "4kb-bash-engine",
+   "page": "https://github.com/b-paul/4kb-bash-engine",
+   "sources": [
+    "git:https://github.com/b-paul/4kb-bash-engine"
+   ],
+   "program": true
+  },
+  "tiny-chess-archusr64": {
+   "name": "tiny_chess (ArchUsr64)",
+   "page": "https://github.com/ArchUsr64/tiny_chess",
+   "sources": [
+    "git:https://github.com/ArchUsr64/tiny_chess"
+   ],
+   "program": true
+  },
+  "pasifal": {
+   "name": "pasifal",
+   "page": "https://github.com/Act0r1/pasifal",
+   "sources": [
+    "git:https://github.com/Act0r1/pasifal"
+   ],
+   "program": true
+  },
+  "we4k": {
+   "name": "we4k",
+   "page": "https://github.com/ONE-RANDOM-HUMAN/we4k",
+   "sources": [
+    "git:https://github.com/ONE-RANDOM-HUMAN/we4k"
+   ],
+   "program": true
+  },
+  "molly": {
+   "name": "molly",
+   "page": "https://wiki.chessdom.org/Current_Engine_Status",
+   "sources": [
+    "https://wiki.chessdom.org/Current_Engine_Status"
+   ],
+   "program": false
+  },
+  "boychesser": {
+   "name": "Boychesser",
+   "page": "https://github.com/SebLague/Tiny-Chess-Bot-Challenge-Results",
+   "sources": [
+    "git:https://github.com/SebLague/Tiny-Chess-Bot-Challenge-Results",
+    "git:https://github.com/SebLague/Chess-Challenge"
+   ],
+   "program": true
+  },
+  "smol-cs": {
+   "name": "smol.cs",
+   "page": "https://github.com/SebLague/Tiny-Chess-Bot-Challenge-Results",
+   "sources": [
+    "git:https://github.com/SebLague/Tiny-Chess-Bot-Challenge-Results",
+    "git:https://github.com/SebLague/Chess-Challenge"
+   ],
+   "program": true
+  },
+  "kinglet": {
+   "name": "Kinglet",
+   "page": "https://github.com/SebLague/Tiny-Chess-Bot-Challenge-Results",
+   "sources": [
+    "git:https://github.com/SebLague/Tiny-Chess-Bot-Challenge-Results",
+    "git:https://github.com/SebLague/Chess-Challenge"
+   ],
+   "program": true
+  },
+  "tyrant-s-v9": {
+   "name": "Tyrant&rsquo;s V9",
+   "page": "https://github.com/SebLague/Tiny-Chess-Bot-Challenge-Results",
+   "sources": [
+    "git:https://github.com/SebLague/Tiny-Chess-Bot-Challenge-Results",
+    "git:https://github.com/SebLague/Chess-Challenge"
+   ],
+   "program": true
+  },
+  "pico-checkmate": {
+   "name": "Pico Checkmate",
+   "page": "https://www.lexaloffle.com/bbs/?tid=31213",
+   "sources": [
+    "https://www.lexaloffle.com/bbs/cposts/5/54038.p8.png",
+    "https://www.lexaloffle.com/bbs/?tid=31213"
+   ],
+   "program": true
+  },
+  "zeeph-s-chess-engine": {
+   "name": "Zeeph_&rsquo;s Chess Engine",
+   "page": "https://www.lexaloffle.com/bbs/?tid=47884",
+   "sources": [
+    "https://www.lexaloffle.com/bbs/cposts/je/jewupanuza-0.p8.png",
+    "https://www.lexaloffle.com/bbs/cposts/ho/hotonumoko-0.p8.png",
+    "https://www.lexaloffle.com/bbs/?tid=47884"
+   ],
+   "program": true
+  },
+  "quack-mate": {
+   "name": "Quack-Mate",
+   "page": "https://github.com/swingbit/quack-mate",
+   "sources": [
+    "git:https://github.com/swingbit/quack-mate"
+   ],
+   "program": true
+  },
+  "pocket-knight": {
+   "name": "Pocket Knight",
+   "page": "https://github.com/amitkumar-bit/pocket-knight",
+   "sources": [
+    "git:https://github.com/amitkumar-bit/pocket-knight"
+   ],
+   "program": true
+  },
+  "tiny-chess-01-vaisazahwa": {
+   "name": "tiny-chess-01 (vaisazahwa)",
+   "page": "https://github.com/vaisazahwa-del/tiny-chess-01",
+   "sources": [
+    "git:https://github.com/vaisazahwa-del/tiny-chess-01"
+   ],
+   "program": true
+  },
+  "tiny-chess-lab": {
+   "name": "tiny-chess-lab",
+   "page": "https://github.com/vishwanshurajofficial-create/tiny-chess-lab",
+   "sources": [
+    "git:https://github.com/vishwanshurajofficial-create/tiny-chess-lab"
+   ],
+   "program": true
+  },
+  "tiny-chess-01-hendriksutisna": {
+   "name": "tiny-chess-01 (HendrikSutisna)",
+   "page": "https://github.com/HendrikSutisna/tiny-chess-01",
+   "sources": [
+    "git:https://github.com/HendrikSutisna/tiny-chess-01"
+   ],
+   "program": true
+  },
+  "tiny-chess-01-mmr9759": {
+   "name": "tiny-chess-01 (mmr9759)",
+   "page": "https://github.com/mmr9759/tiny-chess-01-v13",
+   "sources": [
+    "git:https://github.com/mmr9759/tiny-chess-01-v13"
+   ],
+   "program": true
+  },
+  "chess-4kb": {
+   "name": "chess-4kb",
+   "page": "https://github.com/thisdopexyz/chess-4kb",
+   "sources": [
+    "git:https://github.com/thisdopexyz/chess-4kb"
+   ],
+   "program": true
+  },
+  "chess-engine-4096": {
+   "name": "chess-engine-4096",
+   "page": "https://github.com/rahmatovkomiljon7-cmyk/chess-engine-4096",
+   "sources": [
+    "git:https://github.com/rahmatovkomiljon7-cmyk/chess-engine-4096"
+   ],
+   "program": true
+  },
+  "zx-chess-2k-version": {
+   "name": "ZX Chess, 2K version",
+   "page": "https://www.chessprogramming.org/1K_ZX_Chess",
+   "sources": [
+    "https://www.chessprogramming.org/1K_ZX_Chess"
+   ],
+   "program": false
+  },
+  "toledo-atomchess-with-graphics": {
+   "name": "Toledo Atomchess with graphics",
+   "page": "https://nanochess.org/chess7.html",
+   "sources": [
+    "https://nanochess.org/archive/atomchess_cga.zip",
+    "git:https://github.com/nanochess/Toledo-Atomchess",
+    "https://nanochess.org/chess7.html"
+   ],
+   "program": true
+  },
+  "mr-chess": {
+   "name": "Mr. Chess",
+   "page": "https://nanochess.org/mr_chess.html",
+   "sources": [
+    "https://nanochess.org/archive/atomchess_intellivision.zip",
+    "https://nanochess.org/mr_chess.html"
+   ],
+   "program": true
+  },
+  "tiny-chess-86": {
+   "name": "Tiny Chess 86",
+   "page": "https://www.chessprogramming.org/Tiny_Chess_86",
+   "sources": [
+    "https://www.chessprogramming.org/Tiny_Chess_86"
+   ],
+   "program": false
+  },
+  "usurpator": {
+   "name": "Usurpator",
+   "page": "https://chessprogramming.org/Usurpator",
+   "sources": [
+    "https://chessprogramming.org/Usurpator"
+   ],
+   "program": false
+  },
+  "kanon-minus": {
+   "name": "Kanon-",
+   "page": "https://github.com/piercehanlon/kanon",
+   "sources": [
+    "git:https://github.com/piercehanlon/kanon"
+   ],
+   "program": true
+  },
+  "kanon-e": {
+   "name": "Kanon+E",
+   "page": "https://github.com/piercehanlon/kanon",
+   "sources": [
+    "git:https://github.com/piercehanlon/kanon"
+   ],
+   "program": true
+  },
+  "kanon-plus-512": {
+   "name": "Kanon+512",
+   "page": "https://github.com/piercehanlon/kanon",
+   "sources": [
+    "git:https://github.com/piercehanlon/kanon"
+   ],
+   "program": true
+  }
+ },
+ "downloads": {
+  "https://www.quirkster.com/iano/forth/FCP-BOOK.F": {
+   "url": "https://www.quirkster.com/iano/forth/FCP-BOOK.F",
+   "file": "web/www.quirkster.com/iano__forth__FCP-BOOK.F",
+   "bytes": 1446,
+   "sha256": "edf6326c88caca8303590f93b771b6e1cb34c048283661189bea52d21d1ebdd4",
+   "retrieved": "2026-12-30T00:24:02Z"
+  },
+  "http://www.zx81stuff.org.uk/zx81/pfiles/0/1kzxchess.1.chessqueen.p": {
+   "url": "http://www.zx81stuff.org.uk/zx81/pfiles/0/1kzxchess.1.chessqueen.p",
+   "file": "web/www.zx81stuff.org.uk/zx81__pfiles__0__1kzxchess.1.chessqueen.p",
+   "bytes": 941,
+   "sha256": "72865dbfc8484590f45d17edf297cc21a1906d527804f5a20d42e78c0410c930",
+   "retrieved": "2026-12-30T00:24:52Z"
+  },
+  "http://www.zx81stuff.org.uk/zx81/pfiles/0/1kzxchess.2.chessking.p": {
+   "url": "http://www.zx81stuff.org.uk/zx81/pfiles/0/1kzxchess.2.chessking.p",
+   "file": "web/www.zx81stuff.org.uk/zx81__pfiles__0__1kzxchess.2.chessking.p",
+   "bytes": 941,
+   "sha256": "cb48de84aedd6e447ae368122cafb55f6970a7c3def848c5063a7ec62727e7bf",
+   "retrieved": "2026-12-30T00:25:17Z"
+  },
+  "http://www.zx81stuff.org.uk/zx81/pfiles/0/1kzxchess(artic).a.chessqueen.p": {
+   "url": "http://www.zx81stuff.org.uk/zx81/pfiles/0/1kzxchess(artic).a.chessqueen.p",
+   "file": "web/www.zx81stuff.org.uk/zx81__pfiles__0__1kzxchess(artic).a.chessqueen.p",
+   "bytes": 941,
+   "sha256": "3a37bcefd36cbdefdb79502ce375e9c55475eeda6c62cd0f86cd238cf0298d36",
+   "retrieved": "2026-12-30T00:24:52Z"
+  },
+  "http://www.zx81stuff.org.uk/zx81/tape/1KZXChess": {
+   "url": "http://www.zx81stuff.org.uk/zx81/tape/1KZXChess",
+   "file": "web/www.zx81stuff.org.uk/zx81__tape__1KZXChess",
+   "bytes": 8052,
+   "sha256": "ff7237b82b4955e5c9c92ceb57dc43708e8ace9b90911e69cbe942568aa2600a",
+   "retrieved": "2026-12-30T00:24:52Z"
+  },
+  "http://www.zx81stuff.org.uk/zx81/tape/1KZXChess(Artic)": {
+   "url": "http://www.zx81stuff.org.uk/zx81/tape/1KZXChess(Artic)",
+   "file": "web/www.zx81stuff.org.uk/zx81__tape__1KZXChess(Artic)",
+   "bytes": 8913,
+   "sha256": "8e3495ea95ee5e8f1f6cc6efbfc0641c15b67940de797b5e3f3b648ab84a3374",
+   "retrieved": "2026-12-30T00:24:53Z"
+  },
+  "https://users.ox.ac.uk/~uzdm0006/scans/1kchess/": {
+   "url": "https://users.ox.ac.uk/~uzdm0006/scans/1kchess/",
+   "file": "web/users.ox.ac.uk/_uzdm0006__scans__1kchess__index.html",
+   "bytes": 13007,
+   "sha256": "49391c3518800db5b418ca09578ba4334ca3487cbc38584f793be25f1530b2c1",
+   "retrieved": "2026-12-30T00:24:55Z"
+  },
+  "https://users.ox.ac.uk/~uzdm0006/scans/1kchess/chess8large.gif": {
+   "url": "https://users.ox.ac.uk/~uzdm0006/scans/1kchess/chess8large.gif",
+   "file": "web/users.ox.ac.uk/_uzdm0006__scans__1kchess__chess8large.gif",
+   "bytes": 162495,
+   "sha256": "9009468be7868fe1ea688843af7f69cf79eb74a369c00878e1d357a7807144d9",
+   "retrieved": "2026-12-30T00:24:56Z"
+  },
+  "https://users.ox.ac.uk/~uzdm0006/scans/1kchess/chess9large.gif": {
+   "url": "https://users.ox.ac.uk/~uzdm0006/scans/1kchess/chess9large.gif",
+   "file": "web/users.ox.ac.uk/_uzdm0006__scans__1kchess__chess9large.gif",
+   "bytes": 166625,
+   "sha256": "b5997d14895b86895e90afd0a4b998e8fe59fc6a305fa8af2b46e219ee5efce8",
+   "retrieved": "2026-12-30T00:24:56Z"
+  },
+  "https://users.ox.ac.uk/~uzdm0006/scans/1kchess/chess10large.gif": {
+   "url": "https://users.ox.ac.uk/~uzdm0006/scans/1kchess/chess10large.gif",
+   "file": "web/users.ox.ac.uk/_uzdm0006__scans__1kchess__chess10large.gif",
+   "bytes": 78591,
+   "sha256": "7ad1cc90fb6945f1dc025c08a04848e54ab44210c3231381e2e5610cfcced50f",
+   "retrieved": "2026-12-30T00:24:57Z"
+  },
+  "https://users.ox.ac.uk/~uzdm0006/scans/1kchess/chess12large.gif": {
+   "url": "https://users.ox.ac.uk/~uzdm0006/scans/1kchess/chess12large.gif",
+   "file": "web/users.ox.ac.uk/_uzdm0006__scans__1kchess__chess12large.gif",
+   "bytes": 93329,
+   "sha256": "ecfb4952b74ffaba712963ffc0aeebd9fc841bd3975b5cc72a932c459e156296",
+   "retrieved": "2026-12-30T00:24:58Z"
+  },
+  "https://users.ox.ac.uk/~uzdm0006/scans/1kchess/chess13large.gif": {
+   "url": "https://users.ox.ac.uk/~uzdm0006/scans/1kchess/chess13large.gif",
+   "file": "web/users.ox.ac.uk/_uzdm0006__scans__1kchess__chess13large.gif",
+   "bytes": 382922,
+   "sha256": "f9f09e5589f168fc97888d17d6d009800907ed0bdbf1e9fd6e058371b3f01a3a",
+   "retrieved": "2026-12-30T00:24:59Z"
+  },
+  "https://nanochess.org/archive/toledo_javascript_chess.zip": {
+   "url": "https://nanochess.org/archive/toledo_javascript_chess.zip",
+   "file": "web/nanochess.org/archive__toledo_javascript_chess.zip",
+   "bytes": 9792,
+   "sha256": "c2eb1c0c06b0bd59048cb26dd7b3884508140b4df6b6dc21f4ef975c663e273f",
+   "retrieved": "2026-12-30T00:16:14Z"
+  },
+  "git:https://github.com/cuneytinan/Aybars_ChessAI": {
+   "url": "https://codeload.github.com/cuneytinan/Aybars_ChessAI/tar.gz/9a9fb671a09ee78a476a5fd12b29f151da936618",
+   "file": "github/cuneytinan__Aybars_ChessAI-9a9fb671a09e.tar.gz",
+   "bytes": 19532,
+   "sha256": "f3d64aadb42ed87a1005310eee23b389911496794b736a9196889425f61202a0",
+   "retrieved": "2026-12-28T18:43:07Z",
+   "project": "https://github.com/cuneytinan/Aybars_ChessAI",
+   "commit": "9a9fb671a09ee78a476a5fd12b29f151da936618",
+   "license": "MIT (LICENSE)"
+  },
+  "https://nanochess.org/chess3.html": {
+   "url": "https://nanochess.org/chess3.html",
+   "file": "web/nanochess.org/chess3.html",
+   "bytes": 21828,
+   "sha256": "61fbdb9b6fe265e483770db727c1e19657e6d931e91ae10b9a70c4d000fd5080",
+   "retrieved": "2026-12-28T18:43:07Z"
+  },
+  "https://home.hccnet.nl/h.g.muller/umax1_6.c": {
+   "url": "https://home.hccnet.nl/h.g.muller/umax1_6.c",
+   "file": "web/home.hccnet.nl/h.g.muller__umax1_6.c",
+   "bytes": 4694,
+   "sha256": "0a84907295c9f460c9bf2e21002b0819158136ec16fd549c029766e57308fec9",
+   "retrieved": "2026-12-28T18:43:07Z"
+  },
+  "https://home.hccnet.nl/h.g.muller/umax1_6w.c": {
+   "url": "https://home.hccnet.nl/h.g.muller/umax1_6w.c",
+   "file": "web/home.hccnet.nl/h.g.muller__umax1_6w.c",
+   "bytes": 20632,
+   "sha256": "7bdc62e0fb3de5112cabf3b98a5a688290d546de2f1a4d4b547ba9b762eb745a",
+   "retrieved": "2026-12-28T18:43:07Z"
+  },
+  "https://home.hccnet.nl/h.g.muller/dwnldpage.html": {
+   "url": "https://home.hccnet.nl/h.g.muller/dwnldpage.html",
+   "file": "web/home.hccnet.nl/h.g.muller__dwnldpage.html",
+   "bytes": 7043,
+   "sha256": "d3201a80398887ce647af65784d4fbfb7c954e825997fe573c8fff1cd104a89c",
+   "retrieved": "2026-12-28T18:43:07Z"
+  },
+  "git:https://github.com/g-c-3/rusty-dragon": {
+   "url": "https://codeload.github.com/g-c-3/rusty-dragon/tar.gz/f6c7c2d58d37ef9bda8e705cb0d912e279c96306",
+   "file": "github/g-c-3__rusty-dragon-f6c7c2d58d37.tar.gz",
+   "bytes": 57046,
+   "sha256": "75be2a6c5f33487c359096f2b5332add9f089cdccd98aceef15ea6c6aef185d3",
+   "retrieved": "2026-12-28T18:43:07Z",
+   "project": "https://github.com/g-c-3/rusty-dragon",
+   "commit": "f6c7c2d58d37ef9bda8e705cb0d912e279c96306",
+   "license": "MIT (LICENSE)"
+  },
+  "https://downloads.sourceforge.net/project/smmax/sm-fide%20760.c": {
+   "url": "https://downloads.sourceforge.net/project/smmax/sm-fide%20760.c",
+   "file": "web/downloads.sourceforge.net/project__smmax__sm-fide_760.c",
+   "bytes": 1740,
+   "sha256": "14a6556d456affe28e94062ba2314274178d205e7b93a28834c88d12ca2757cd",
+   "retrieved": "2026-12-28T18:43:09Z"
+  },
+  "https://downloads.sourceforge.net/project/smmax/smmax%20678.c": {
+   "url": "https://downloads.sourceforge.net/project/smmax/smmax%20678.c",
+   "file": "web/downloads.sourceforge.net/project__smmax__smmax_678.c",
+   "bytes": 1590,
+   "sha256": "ea26110475dba9c55e6db262489b304e7ea17f7cf6b75385c7559acce40cc586",
+   "retrieved": "2026-12-28T18:43:09Z"
+  },
+  "https://smmax.sourceforge.net/": {
+   "url": "https://smmax.sourceforge.net/",
+   "file": "web/smmax.sourceforge.net/index.html",
+   "bytes": 20830,
+   "sha256": "08f8625ccfab0950cc26f2bf8cabed5782317f8b662b4c7a54ddb3c2d1553512",
+   "retrieved": "2026-12-28T18:43:09Z"
+  },
+  "https://nanochess.org/archive/tiny_chess_1.html": {
+   "url": "https://nanochess.org/archive/tiny_chess_1.html",
+   "file": "web/nanochess.org/archive__tiny_chess_1.html",
+   "bytes": 1175,
+   "sha256": "9de78baa4a76852eef9bd612e6df690556ab78c2a9420ab1242e6a11ecf6c145",
+   "retrieved": "2026-12-28T18:43:08Z"
+  },
+  "https://nanochess.org/chess4.html": {
+   "url": "https://nanochess.org/chess4.html",
+   "file": "web/nanochess.org/chess4.html",
+   "bytes": 22947,
+   "sha256": "8f52028e732e6cb43a41465c904053cd096f61b2925caeed70d4479e0ae4c9dc",
+   "retrieved": "2026-12-28T18:43:08Z"
+  },
+  "https://home.hccnet.nl/h.g.muller/umax4_8.c": {
+   "url": "https://home.hccnet.nl/h.g.muller/umax4_8.c",
+   "file": "web/home.hccnet.nl/h.g.muller__umax4_8.c",
+   "bytes": 9338,
+   "sha256": "447cd24da6275221a1e9564d9282cb69f019b6c521dde1f063b9eb7de3fd34eb",
+   "retrieved": "2026-12-28T18:43:08Z"
+  },
+  "git:https://github.com/datavorous/sameshi": {
+   "url": "https://codeload.github.com/datavorous/sameshi/tar.gz/8e9b64efa3129f5a58e4195e9d3f960738882812",
+   "file": "github/datavorous__sameshi-8e9b64efa312.tar.gz",
+   "bytes": 7108,
+   "sha256": "0b0449a3b56e7c9d5f83a79718d064792fb6a77403d0a426a80c5a3b563d9ef4",
+   "retrieved": "2026-12-28T18:43:08Z",
+   "project": "https://github.com/datavorous/sameshi",
+   "commit": "8e9b64efa3129f5a58e4195e9d3f960738882812",
+   "license": "no license file"
+  },
+  "git:https://github.com/cuneytinan/FullChess-512": {
+   "url": "https://codeload.github.com/cuneytinan/FullChess-512/tar.gz/4c0d87bb587a8d4ceb82bc0a5154b5d29be2d40a",
+   "file": "github/cuneytinan__FullChess-512-4c0d87bb587a.tar.gz",
+   "bytes": 136338,
+   "sha256": "99121f7ffc9d1e97fc2d751a8f2b552632aa90ac4b3b67d8f412e8bfa1749e5b",
+   "retrieved": "2026-12-28T18:43:08Z",
+   "project": "https://github.com/cuneytinan/FullChess-512",
+   "commit": "4c0d87bb587a8d4ceb82bc0a5154b5d29be2d40a",
+   "license": "MIT (LICENSE)"
+  },
+  "git:https://github.com/Alex-PaulinePoudade/Chess": {
+   "url": "https://codeload.github.com/Alex-PaulinePoudade/Chess/tar.gz/8701ebd4454091f51b6b4b0dc0c871fe05e281c2",
+   "file": "github/Alex-PaulinePoudade__Chess-8701ebd44540.tar.gz",
+   "bytes": 12408,
+   "sha256": "379101592cdb989360f32a0861d2b431731e2e1cbfd2b74783000293c97b1b60",
+   "retrieved": "2026-12-28T18:43:09Z",
+   "project": "https://github.com/Alex-PaulinePoudade/Chess",
+   "commit": "8701ebd4454091f51b6b4b0dc0c871fe05e281c2",
+   "license": "no license file"
+  },
+  "https://www.pouet.net/prod.php?which=64962": {
+   "url": "https://www.pouet.net/prod.php?which=64962",
+   "file": "web/www.pouet.net/prod.php_which_64962",
+   "bytes": 133420,
+   "sha256": "79aa43d03b79f65768c5eaa38056225870f482dc3760649b1be3cd8be330fea8",
+   "retrieved": "2026-12-28T18:43:09Z"
+  },
+  "git:https://github.com/leanchess/leanchess": {
+   "url": "https://codeload.github.com/leanchess/leanchess/tar.gz/3d0e2f156993526c529321b217bd98fbd2984702",
+   "file": "github/leanchess__leanchess-3d0e2f156993.tar.gz",
+   "bytes": 3589,
+   "sha256": "0644cd8d5f926d9ce06435b9d3538ee9b66afd55368cd5f33ff665f94811e756",
+   "retrieved": "2026-12-28T18:43:09Z",
+   "project": "https://github.com/leanchess/leanchess",
+   "commit": "3d0e2f156993526c529321b217bd98fbd2984702",
+   "license": "MIT (LICENSE)"
+  },
+  "https://leanchess.github.io/": {
+   "url": "https://leanchess.github.io/",
+   "file": "web/leanchess.github.io/index.html",
+   "bytes": 18197,
+   "sha256": "184d9749096113b8c2f13606735ab67985647443971948c8b4f82b7d9efb3fd1",
+   "retrieved": "2026-12-28T18:43:09Z"
+  },
+  "git:https://github.com/Anonymous1212144/yMax": {
+   "url": "https://codeload.github.com/Anonymous1212144/yMax/tar.gz/16f44bfe9c15cc2e74e2746ac1ca748b10f82cd8",
+   "file": "github/Anonymous1212144__yMax-16f44bfe9c15.tar.gz",
+   "bytes": 500,
+   "sha256": "c46962915c3d21548c2370e6b09e3a35c85ac127aa91e73d1d29b32b6bb633fc",
+   "retrieved": "2026-12-28T18:43:09Z",
+   "project": "https://github.com/Anonymous1212144/yMax",
+   "commit": "16f44bfe9c15cc2e74e2746ac1ca748b10f82cd8",
+   "license": "no license file"
+  },
+  "git:https://github.com/g-c-3/tiny-dragon": {
+   "url": "https://codeload.github.com/g-c-3/tiny-dragon/tar.gz/fd8d1615b600cbdbcc9fb502b9ac9c47e0da87c1",
+   "file": "github/g-c-3__tiny-dragon-fd8d1615b600.tar.gz",
+   "bytes": 7362,
+   "sha256": "2b9135d5658c4ee5ba7472bb0342155f7420a0a0b93338947b3824c68af6c7ef",
+   "retrieved": "2026-12-28T18:43:09Z",
+   "project": "https://github.com/g-c-3/tiny-dragon",
+   "commit": "fd8d1615b600cbdbcc9fb502b9ac9c47e0da87c1",
+   "license": "no license file"
+  },
+  "https://home.hccnet.nl/h.g.muller/umax3_2.c": {
+   "url": "https://home.hccnet.nl/h.g.muller/umax3_2.c",
+   "file": "web/home.hccnet.nl/h.g.muller__umax3_2.c",
+   "bytes": 8298,
+   "sha256": "98f499c1630ba578b99b88eb9d4e57178e4989a78f441d9db107346afab64678",
+   "retrieved": "2026-12-28T18:43:10Z"
+  },
+  "https://home.hccnet.nl/h.g.muller/max-src2.html": {
+   "url": "https://home.hccnet.nl/h.g.muller/max-src2.html",
+   "file": "web/home.hccnet.nl/h.g.muller__max-src2.html",
+   "bytes": 20622,
+   "sha256": "3c0b46f493b41988bef481943feda460b9463e7fb23ad1787303c6b712f3c838",
+   "retrieved": "2026-12-28T18:43:10Z"
+  },
+  "https://home.hccnet.nl/h.g.muller/umax4_0.c": {
+   "url": "https://home.hccnet.nl/h.g.muller/umax4_0.c",
+   "file": "web/home.hccnet.nl/h.g.muller__umax4_0.c",
+   "bytes": 8106,
+   "sha256": "30b61c9aecedc3fac9d9d0858d1a99159ea56d4f9d2f558004a3bdb0e3350e6a",
+   "retrieved": "2026-12-28T18:43:10Z"
+  },
+  "https://home.hccnet.nl/h.g.muller/umax4_4.c": {
+   "url": "https://home.hccnet.nl/h.g.muller/umax4_4.c",
+   "file": "web/home.hccnet.nl/h.g.muller__umax4_4.c",
+   "bytes": 8576,
+   "sha256": "6b01369d3dac69840ba42fb85aa38491db0221e764779c9893c400ce02772808",
+   "retrieved": "2026-12-28T18:43:10Z"
+  },
+  "http://hgm.nubati.net/fairymax.tar.gz": {
+   "url": "http://hgm.nubati.net/fairymax.tar.gz",
+   "file": "web/hgm.nubati.net/fairymax.tar.gz",
+   "bytes": 37135,
+   "sha256": "07fd3b22b988301d338aa2fef630d749c97e9a290a3eb2826f72f4d6f77fe919",
+   "retrieved": "2026-12-28T18:43:10Z"
+  },
+  "https://deb.debian.org/debian/pool/main/f/fairymax/fairymax_5.0b.orig.tar.gz": {
+   "url": "https://deb.debian.org/debian/pool/main/f/fairymax/fairymax_5.0b.orig.tar.gz",
+   "file": "web/deb.debian.org/debian__pool__main__f__fairymax__fairymax_5.0b.orig.tar.gz",
+   "bytes": 67416,
+   "sha256": "3e36ba168aa10179225f8dd6953d1c39c4cd4526572765b2e9c77717efe3e52f",
+   "retrieved": "2026-12-28T18:43:10Z"
+  },
+  "https://home.hccnet.nl/h.g.muller/CVfairy.html": {
+   "url": "https://home.hccnet.nl/h.g.muller/CVfairy.html",
+   "file": "web/home.hccnet.nl/h.g.muller__CVfairy.html",
+   "bytes": 21961,
+   "sha256": "539a3451f1538de13735208628f73d95e21937a67519e44c90e0912d67e99d82",
+   "retrieved": "2026-12-28T18:43:10Z"
+  },
+  "git:https://github.com/Gissio/mcu-max": {
+   "url": "https://codeload.github.com/Gissio/mcu-max/tar.gz/a6da8c2e3f26007477088e2a4560825780914983",
+   "file": "github/Gissio__mcu-max-a6da8c2e3f26.tar.gz",
+   "bytes": 209273,
+   "sha256": "20101ebd762f33a345de399fa241b80b1c7a97d603438a18a81ad009e4bbb2a7",
+   "retrieved": "2026-12-28T18:43:10Z",
+   "project": "https://github.com/Gissio/mcu-max",
+   "commit": "a6da8c2e3f26007477088e2a4560825780914983",
+   "license": "MIT (LICENSE)"
+  },
+  "https://www.ioccc.org/2005/toledo/toledo.c": {
+   "url": "https://www.ioccc.org/2005/toledo/toledo.c",
+   "file": "web/www.ioccc.org/2005__toledo__toledo.c",
+   "bytes": 3122,
+   "sha256": "f18bcf52fc30a105aa3b25a6523129f3963a92bbc99142f69c47732640956069",
+   "retrieved": "2026-12-28T18:43:10Z"
+  },
+  "https://www.ioccc.org/2005/toledo/toledo.orig.c": {
+   "url": "https://www.ioccc.org/2005/toledo/toledo.orig.c",
+   "file": "web/www.ioccc.org/2005__toledo__toledo.orig.c",
+   "bytes": 2996,
+   "sha256": "cca996528fbf430a2f08beef55690572e5746df8d31a74f95023449cb8edf6c2",
+   "retrieved": "2026-12-28T18:43:10Z"
+  },
+  "https://www.ioccc.org/2005/toledo/index.html": {
+   "url": "https://www.ioccc.org/2005/toledo/index.html",
+   "file": "web/www.ioccc.org/2005__toledo__index.html",
+   "bytes": 27123,
+   "sha256": "174da543bdfd4f5bfa834cca08fd1dcf00a55ce7c31d85b0d55ad23aea8b4e40",
+   "retrieved": "2026-12-28T18:43:10Z"
+  },
+  "https://www.ioccc.org/2006/toledo3/toledo3.c": {
+   "url": "https://www.ioccc.org/2006/toledo3/toledo3.c",
+   "file": "web/www.ioccc.org/2006__toledo3__toledo3.c",
+   "bytes": 3491,
+   "sha256": "b723354a61c1295726cd8757e647cc456746992d1ef6c39e08c55eaa4d120137",
+   "retrieved": "2026-12-28T18:43:10Z"
+  },
+  "https://www.ioccc.org/2006/toledo3/index.html": {
+   "url": "https://www.ioccc.org/2006/toledo3/index.html",
+   "file": "web/www.ioccc.org/2006__toledo3__index.html",
+   "bytes": 27614,
+   "sha256": "b102873e66b4b8859a3084fcf4915eba660a903df08f0b5282e66087989ec945",
+   "retrieved": "2026-12-28T18:43:10Z"
+  },
+  "https://www.ioccc.org/1992/vern/vern.c": {
+   "url": "https://www.ioccc.org/1992/vern/vern.c",
+   "file": "web/www.ioccc.org/1992__vern__vern.c",
+   "bytes": 3317,
+   "sha256": "cd220410c81a547640ce3ddbfefc33c036b77009eeedd068d9c41b70e0c00b66",
+   "retrieved": "2026-12-28T18:43:10Z"
+  },
+  "https://www.ioccc.org/1992/vern/index.html": {
+   "url": "https://www.ioccc.org/1992/vern/index.html",
+   "file": "web/www.ioccc.org/1992__vern__index.html",
+   "bytes": 28796,
+   "sha256": "eaa5331bc5868b9632c1547465b3e01edcce561087a7e39899ad1d8433be7875",
+   "retrieved": "2026-12-28T18:43:10Z"
+  },
+  "git:https://github.com/zwegner/tinychess": {
+   "url": "https://codeload.github.com/zwegner/tinychess/tar.gz/5a3395a293f56f094f76bbf15830333f7605b637",
+   "file": "github/zwegner__tinychess-5a3395a293f5.tar.gz",
+   "bytes": 2030,
+   "sha256": "8a1ab585c0e7ca0b19088eb45805dbc28f6b100a9cd44aecbec2137f1e99fb9a",
+   "retrieved": "2026-12-28T18:43:11Z",
+   "project": "https://github.com/zwegner/tinychess",
+   "commit": "5a3395a293f56f094f76bbf15830333f7605b637",
+   "license": "no license file"
+  },
+  "git:https://github.com/DanielWhite94/iota": {
+   "url": "https://codeload.github.com/DanielWhite94/iota/tar.gz/e8d2370f54348eb77dc14e97c21905ac8b2d837f",
+   "file": "github/DanielWhite94__iota-e8d2370f5434.tar.gz",
+   "bytes": 2715,
+   "sha256": "c36ef88a9324685f15d1f65538835ae57b2b74286d73b93e30458d01f277a728",
+   "retrieved": "2026-12-28T18:43:11Z",
+   "project": "https://github.com/DanielWhite94/iota",
+   "commit": "e8d2370f54348eb77dc14e97c21905ac8b2d837f",
+   "license": "no license file"
+  },
+  "git:https://gitlab.com/drummyfish/smallchesslib": {
+   "url": "https://gitlab.com/drummyfish/smallchesslib/-/archive/aa7911f532c34b5b37a9e8f58a32ea17d2f6aa72/smallchesslib-aa7911f532c34b5b37a9e8f58a32ea17d2f6aa72.tar.gz",
+   "file": "gitlab/drummyfish__smallchesslib-aa7911f532c3.tar.gz",
+   "bytes": 40263,
+   "sha256": "faa244255d76544cd9c4ff2d070e913b89322921f6861e43bbd4738ce46b1bcc",
+   "retrieved": "2026-12-28T18:43:11Z",
+   "project": "https://gitlab.com/drummyfish/smallchesslib",
+   "commit": "aa7911f532c34b5b37a9e8f58a32ea17d2f6aa72",
+   "license": "CC0 (LICENSE.txt)"
+  },
+  "git:https://github.com/nogiator/c_chess_engine": {
+   "url": "https://codeload.github.com/nogiator/c_chess_engine/tar.gz/27830b392ddfebb809389512b449e50341064823",
+   "file": "github/nogiator__c_chess_engine-27830b392ddf.tar.gz",
+   "bytes": 35874,
+   "sha256": "9c0ccf393cb6df2b8eb859a2866c8d36601111972a07d6ce4de1ce99262fb178",
+   "retrieved": "2026-12-28T18:43:11Z",
+   "project": "https://github.com/nogiator/c_chess_engine",
+   "commit": "27830b392ddfebb809389512b449e50341064823",
+   "license": "MIT (LICENSE)"
+  },
+  "git:https://github.com/Tronix286/mscp": {
+   "url": "https://codeload.github.com/Tronix286/mscp/tar.gz/e50bbb5f3e869b7e464ec4835433b9696dedd0e0",
+   "file": "github/Tronix286__mscp-e50bbb5f3e86.tar.gz",
+   "bytes": 110618,
+   "sha256": "cd8732cad264e9b9e8f627862b2d4c1815117b891735dd8af5ce28cdaba4f997",
+   "retrieved": "2026-12-28T18:43:11Z",
+   "project": "https://github.com/Tronix286/mscp",
+   "commit": "e50bbb5f3e869b7e464ec4835433b9696dedd0e0",
+   "license": "no license file"
+  },
+  "https://www.tckerrigan.com/Chess/TSCP/tscp181.zip": {
+   "url": "https://www.tckerrigan.com/Chess/TSCP/tscp181.zip",
+   "file": "web/www.tckerrigan.com/Chess__TSCP__tscp181.zip",
+   "bytes": 77019,
+   "sha256": "4b72c74fa56169710149639061e7cb0e0dd60a10b6658b4927e244af9fa90145",
+   "retrieved": "2026-12-28T18:43:11Z"
+  },
+  "https://www.tckerrigan.com/Chess/TSCP/": {
+   "url": "https://www.tckerrigan.com/Chess/TSCP/",
+   "file": "web/www.tckerrigan.com/Chess__TSCP",
+   "bytes": 3859,
+   "sha256": "13076f278023833a8d6ce412da3ba3c230e746600123f3251eb24e95c3ce53bd",
+   "retrieved": "2026-12-28T18:43:11Z"
+  },
+  "git:https://github.com/emdio/secondchess": {
+   "url": "https://codeload.github.com/emdio/secondchess/tar.gz/03c8514fa79f923473150c51b82c9279692ceeb8",
+   "file": "github/emdio__secondchess-03c8514fa79f.tar.gz",
+   "bytes": 184450,
+   "sha256": "00b0d182d0742415717d45a9614a4f8e87c075a168a9d4005d07d561790a8e01",
+   "retrieved": "2026-12-28T18:43:12Z",
+   "project": "https://github.com/emdio/secondchess",
+   "commit": "03c8514fa79f923473150c51b82c9279692ceeb8",
+   "license": "no license file"
+  },
+  "git:https://github.com/olithink/OliThink": {
+   "url": "https://codeload.github.com/olithink/OliThink/tar.gz/3867376d8d28a3d79607e2e3ec66dcfff48d0263",
+   "file": "github/olithink__OliThink-3867376d8d28.tar.gz",
+   "bytes": 261496,
+   "sha256": "13beb5986a50d42e6b7286808d2d1991c94bc7a7fcc0c70e4b6b3fe6340d8446",
+   "retrieved": "2026-12-28T18:43:12Z",
+   "project": "https://github.com/olithink/OliThink",
+   "commit": "3867376d8d28a3d79607e2e3ec66dcfff48d0263",
+   "license": "no license file"
+  },
+  "https://nanochess.org/toledo_chess.java": {
+   "url": "https://nanochess.org/toledo_chess.java",
+   "file": "web/nanochess.org/toledo_chess.java",
+   "bytes": 2835,
+   "sha256": "22cb446ef4c6a701525355d4c4ee728566415a1d12ac88219364f867c5c04ae5",
+   "retrieved": "2026-12-28T18:43:11Z"
+  },
+  "https://nanochess.org/chess5.html": {
+   "url": "https://nanochess.org/chess5.html",
+   "file": "web/nanochess.org/chess5.html",
+   "bytes": 9096,
+   "sha256": "f2c87267751fb6690ed25407f6eb1519781bd68f5bbf1cfbb404bd9fc5ea24ca",
+   "retrieved": "2026-12-28T18:43:11Z"
+  },
+  "git:https://github.com/zserge/carnatus": {
+   "url": "https://codeload.github.com/zserge/carnatus/tar.gz/79f89cb7a22b494d297b0d404cdea61a2146b00f",
+   "file": "github/zserge__carnatus-79f89cb7a22b.tar.gz",
+   "bytes": 7581,
+   "sha256": "2d17ea8f5dfdc3ae73b35d4c20588e1eb32920af4041746f43891db7a9684af0",
+   "retrieved": "2026-12-28T18:43:12Z",
+   "project": "https://github.com/zserge/carnatus",
+   "commit": "79f89cb7a22b494d297b0d404cdea61a2146b00f",
+   "license": "MIT (LICENSE)"
+  },
+  "git:https://github.com/m-de-graaff/Luft": {
+   "url": "https://codeload.github.com/m-de-graaff/Luft/tar.gz/e9285dbcac3b27829cfa39148a404d7f352507d3e0147689c7fb33dc769ea4ec",
+   "file": "github/m-de-graaff__Luft-e9285dbcac3b.tar.gz",
+   "bytes": 126062,
+   "sha256": "2039f74d15e9cdb40a42d6f9bcec237b58d30a1496c45f97159226552778d11c",
+   "retrieved": "2026-12-28T18:43:12Z",
+   "project": "https://github.com/m-de-graaff/Luft",
+   "commit": "e9285dbcac3b27829cfa39148a404d7f352507d3e0147689c7fb33dc769ea4ec",
+   "license": "GPL 3 (LICENSE)"
+  },
+  "git:https://github.com/StefanSalewski/tiny-chess": {
+   "url": "https://codeload.github.com/StefanSalewski/tiny-chess/tar.gz/9afc3df8ffadad9b7ca71f20292aaaf5e0250492",
+   "file": "github/StefanSalewski__tiny-chess-9afc3df8ffad.tar.gz",
+   "bytes": 88749,
+   "sha256": "4bd8e739a07352646639bebddc6a6366bb174d155ba0cbd5bf48d63f9bc81a65",
+   "retrieved": "2026-12-28T18:43:12Z",
+   "project": "https://github.com/StefanSalewski/tiny-chess",
+   "commit": "9afc3df8ffadad9b7ca71f20292aaaf5e0250492",
+   "license": "MIT (LICENSE)"
+  },
+  "git:https://github.com/lithander/MinimalChessEngine": {
+   "url": "https://codeload.github.com/lithander/MinimalChessEngine/tar.gz/0f3183742ec21aac617a26ee75d6fcd0883bdd75",
+   "file": "github/lithander__MinimalChessEngine-0f3183742ec2.tar.gz",
+   "bytes": 81517,
+   "sha256": "3de9fbb3667e1ba51e0d4291353977d6a15649e8bf96585f8ca290dbf06d5533",
+   "retrieved": "2026-12-28T18:43:12Z",
+   "project": "https://github.com/lithander/MinimalChessEngine",
+   "commit": "0f3183742ec21aac617a26ee75d6fcd0883bdd75",
+   "license": "MIT (LICENSE)"
+  },
+  "git:https://github.com/Bobingstern/TinyChess": {
+   "url": "https://codeload.github.com/Bobingstern/TinyChess/tar.gz/a0282dc4e80a7b28a51da5fba1437d3a23cde0b8",
+   "file": "github/Bobingstern__TinyChess-a0282dc4e80a.tar.gz",
+   "bytes": 38245,
+   "sha256": "9830ffaefa944d9885879aa18c437dca570de1fa08281b21118776e1dc8a6116",
+   "retrieved": "2026-12-28T18:43:12Z",
+   "project": "https://github.com/Bobingstern/TinyChess",
+   "commit": "a0282dc4e80a7b28a51da5fba1437d3a23cde0b8",
+   "license": "GPL 3 (LICENSE)"
+  },
+  "git:https://github.com/kz04px/4ku": {
+   "url": "https://codeload.github.com/kz04px/4ku/tar.gz/917a08741cef43d6ae00552df214cc66d0c46489",
+   "file": "github/kz04px__4ku-917a08741cef.tar.gz",
+   "bytes": 19848,
+   "sha256": "f2ab19f5f0646fde5cf94163d73541d41c730b6477f8b53427d8a33efd4a66d8",
+   "retrieved": "2026-12-28T18:43:12Z",
+   "project": "https://github.com/kz04px/4ku",
+   "commit": "917a08741cef43d6ae00552df214cc66d0c46489",
+   "license": "MIT (LICENSE)"
+  },
+  "git:https://github.com/MinusKelvin/ice4": {
+   "url": "https://codeload.github.com/MinusKelvin/ice4/tar.gz/fabe3b1a805a1418e56899a3a143a955a399535c",
+   "file": "github/MinusKelvin__ice4-fabe3b1a805a.tar.gz",
+   "bytes": 105971,
+   "sha256": "2eb39dbbedd560175a25e1c3e84f2985ea548f30bc60c457ea9fa4c84f736df6",
+   "retrieved": "2026-12-28T18:43:14Z",
+   "project": "https://github.com/MinusKelvin/ice4",
+   "commit": "fabe3b1a805a1418e56899a3a143a955a399535c",
+   "license": "GPL 3 (LICENSE)"
+  },
+  "git:https://github.com/GediminasMasaitis/4k-dot-c": {
+   "url": "https://codeload.github.com/GediminasMasaitis/4k-dot-c/tar.gz/4c8abe5b9b9f5fc29835ec1bb6724cb4c3b3e709",
+   "file": "github/GediminasMasaitis__4k-dot-c-4c8abe5b9b9f.tar.gz",
+   "bytes": 161308,
+   "sha256": "f2d5720da3b3ace936028d08ce534d9e96d2eeae88b95fb7fe048eb23620b82a",
+   "retrieved": "2026-12-28T18:43:13Z",
+   "project": "https://github.com/GediminasMasaitis/4k-dot-c",
+   "commit": "4c8abe5b9b9f5fc29835ec1bb6724cb4c3b3e709",
+   "license": "MIT (LICENSE)"
+  },
+  "git:https://github.com/citrus610/c4ke": {
+   "url": "https://codeload.github.com/citrus610/c4ke/tar.gz/ca95d3ac5e59f4759534dffb7ab1b28afa922d74",
+   "file": "github/citrus610__c4ke-ca95d3ac5e59.tar.gz",
+   "bytes": 39068,
+   "sha256": "441ee36a30efe9bb35fe66e740dbfea99f3292b5c7d3d00e222cfdac5d8ec3de",
+   "retrieved": "2026-12-28T18:43:13Z",
+   "project": "https://github.com/citrus610/c4ke",
+   "commit": "ca95d3ac5e59f4759534dffb7ab1b28afa922d74",
+   "license": "MIT (LICENSE)"
+  },
+  "git:https://github.com/Diazepawn/M4sseur": {
+   "url": "https://codeload.github.com/Diazepawn/M4sseur/tar.gz/470fa53925c1cafeaaf84db3612abb5eb0ae9e9f",
+   "file": "github/Diazepawn__M4sseur-470fa53925c1.tar.gz",
+   "bytes": 83482,
+   "sha256": "f69bb2a48291903a23c42a1b1edb1e51c8410d3904b76cc567a97d370aae68f7",
+   "retrieved": "2026-12-28T18:43:13Z",
+   "project": "https://github.com/Diazepawn/M4sseur",
+   "commit": "470fa53925c1cafeaaf84db3612abb5eb0ae9e9f",
+   "license": "MIT (LICENSE)"
+  },
+  "git:https://github.com/crippa1337/Pytteliten": {
+   "url": "https://codeload.github.com/crippa1337/Pytteliten/tar.gz/ba711c475cffd96a942fc24ae1e1c6f3ea27ea99",
+   "file": "github/crippa1337__Pytteliten-ba711c475cff.tar.gz",
+   "bytes": 18521,
+   "sha256": "126dc6d5110c96a3c8fce045d4cb33cce62252f480e688247cfaee23bcba8931",
+   "retrieved": "2026-12-28T18:43:13Z",
+   "project": "https://github.com/crippa1337/Pytteliten",
+   "commit": "ba711c475cffd96a942fc24ae1e1c6f3ea27ea99",
+   "license": "MIT (LICENSE)"
+  },
+  "https://nanochess.org/archive/toledo_javascript_chess_3.html": {
+   "url": "https://nanochess.org/archive/toledo_javascript_chess_3.html",
+   "file": "web/nanochess.org/archive__toledo_javascript_chess_3.html",
+   "bytes": 2299,
+   "sha256": "1db33a54aa5105e0aedbe0a8fef25552b95749eb4240f007f2d59eecec4d940e",
+   "retrieved": "2026-12-28T18:43:13Z"
+  },
+  "https://nanochess.org/archive/tiny_chess_2.html": {
+   "url": "https://nanochess.org/archive/tiny_chess_2.html",
+   "file": "web/nanochess.org/archive__tiny_chess_2.html",
+   "bytes": 1392,
+   "sha256": "0236372a80f71293335f4151c5190deda7dc9d26d2df461685867613e36e56dd",
+   "retrieved": "2026-12-28T18:43:13Z"
+  },
+  "https://vole.wtf/kilobytes-gambit/": {
+   "url": "https://vole.wtf/kilobytes-gambit/",
+   "file": "web/vole.wtf/kilobytes-gambit",
+   "bytes": 52405,
+   "sha256": "6480c6d7ec3ff97298cde73ec0b6a5fff75c6733a3256897ef74c33aa85145de",
+   "retrieved": "2026-12-28T18:43:14Z"
+  },
+  "https://web.archive.org/web/20151228100454/http://1kchess.an3.es/play-level-1k": {
+   "url": "https://web.archive.org/web/20151228100454/http://1kchess.an3.es/play-level-1k",
+   "file": "web/web.archive.org/web__20151228100454id___http_____1kchess.an3.es__play-level-1k",
+   "bytes": 8050,
+   "sha256": "446ac90005d483f27eb65d1f3399ee0f982ca14627931e004842c7635289f7e7",
+   "retrieved": "2026-12-29T23:30:00Z"
+  },
+  "git:https://github.com/cuneytinan/FideLite": {
+   "url": "https://codeload.github.com/cuneytinan/FideLite/tar.gz/ee4f904d948a0823ae0742fc6234ec7617b0b7c4",
+   "file": "github/cuneytinan__FideLite-ee4f904d948a.tar.gz",
+   "bytes": 13754946,
+   "sha256": "84df948685158c96386d7550e866ebd035d25dbc72a637bbe516c684aa185d78",
+   "retrieved": "2026-12-28T18:43:16Z",
+   "project": "https://github.com/cuneytinan/FideLite",
+   "commit": "ee4f904d948a0823ae0742fc6234ec7617b0b7c4",
+   "license": "MIT (LICENSE)"
+  },
+  "git:https://github.com/thomasahle/sunfish": {
+   "url": "https://codeload.github.com/thomasahle/sunfish/tar.gz/e396948acbd80cdcbad3dccfb07e878fba9df8f4",
+   "file": "github/thomasahle__sunfish-e396948acbd8.tar.gz",
+   "bytes": 6565494,
+   "sha256": "98cf86915ab7cb19d8895ff0a04acb9e81d0a98ace35cbc8e63c3b72be6fc617",
+   "retrieved": "2026-12-28T18:43:15Z",
+   "project": "https://github.com/thomasahle/sunfish",
+   "commit": "e396948acbd80cdcbad3dccfb07e878fba9df8f4",
+   "license": "GPL 3 (LICENSE.md)"
+  },
+  "git:https://github.com/soumith/sunfish.lua": {
+   "url": "https://codeload.github.com/soumith/sunfish.lua/tar.gz/9207812e714a7a1f299743bcac0832c05d69bcbc",
+   "file": "github/soumith__sunfish.lua-9207812e714a.tar.gz",
+   "bytes": 6224,
+   "sha256": "46ffa8c1f1427bcceecf6424999f02fe5924d4e9ec9092b8470392822b78fffc",
+   "retrieved": "2026-12-28T18:43:14Z",
+   "project": "https://github.com/soumith/sunfish.lua",
+   "commit": "9207812e714a7a1f299743bcac0832c05d69bcbc",
+   "license": "no license file"
+  },
+  "git:https://github.com/foo123/sunfish.js": {
+   "url": "https://codeload.github.com/foo123/sunfish.js/tar.gz/27840ed25d2498ac4a8b78bf6d35207fac073721",
+   "file": "github/foo123__sunfish.js-27840ed25d24.tar.gz",
+   "bytes": 111585,
+   "sha256": "5d8de93f8459a9932df740275f47b3df95eac16f2d81b17b9853647bf4c400a5",
+   "retrieved": "2026-12-28T18:43:15Z",
+   "project": "https://github.com/foo123/sunfish.js",
+   "commit": "27840ed25d2498ac4a8b78bf6d35207fac073721",
+   "license": "GPL 3 (LICENSE)"
+  },
+  "git:https://github.com/jacklinquan/micropython-sunfish": {
+   "url": "https://codeload.github.com/jacklinquan/micropython-sunfish/tar.gz/b1dc29f98411e78eb9b723b36cc6d622cd9c5fb9",
+   "file": "github/jacklinquan__micropython-sunfish-b1dc29f98411.tar.gz",
+   "bytes": 24724,
+   "sha256": "3726b2fb6cd1005a4aba8ff815a267b3ec049a81d0b17fbeadf5f95cbeb36b40",
+   "retrieved": "2026-12-28T18:43:15Z",
+   "project": "https://github.com/jacklinquan/micropython-sunfish",
+   "commit": "b1dc29f98411e78eb9b723b36cc6d622cd9c5fb9",
+   "license": "GPL 3 (LICENSE)"
+  },
+  "git:https://github.com/fizban99/micropython-usunfish": {
+   "url": "https://codeload.github.com/fizban99/micropython-usunfish/tar.gz/a68d26c8422f9579dd56783095f9f84906e9509b",
+   "file": "github/fizban99__micropython-usunfish-a68d26c8422f.tar.gz",
+   "bytes": 581074,
+   "sha256": "0af51dfec3a8da3f452244b4932fef38871c679994097b4c1d1301bd035988d5",
+   "retrieved": "2026-12-28T18:43:15Z",
+   "project": "https://github.com/fizban99/micropython-usunfish",
+   "commit": "a68d26c8422f9579dd56783095f9f84906e9509b",
+   "license": "GPL 3 (LICENSE)"
+  },
+  "git:https://github.com/niutech/chess-badger2040": {
+   "url": "https://codeload.github.com/niutech/chess-badger2040/tar.gz/8263a0f9e2534a42b3a50ae2f68213cbd8cf1294",
+   "file": "github/niutech__chess-badger2040-8263a0f9e253.tar.gz",
+   "bytes": 20684,
+   "sha256": "084c0cbe37f97ad15ea7b4ddc4813d6cfd7d2345470802745d26244ea12bb9fa",
+   "retrieved": "2026-12-28T18:43:15Z",
+   "project": "https://github.com/niutech/chess-badger2040",
+   "commit": "8263a0f9e2534a42b3a50ae2f68213cbd8cf1294",
+   "license": "GPL 3 (LICENSE)"
+  },
+  "git:https://github.com/maksimKorzh/chesskelet-js": {
+   "url": "https://codeload.github.com/maksimKorzh/chesskelet-js/tar.gz/8f3bab2c4faa58897c678d0c813cd2c293e3d617",
+   "file": "github/maksimKorzh__chesskelet-js-8f3bab2c4faa.tar.gz",
+   "bytes": 4818,
+   "sha256": "a07ce07e6eb3fd2c79fbfd6e3c2e2386eaab9a922945f729cae4c5d85c657153",
+   "retrieved": "2026-12-28T18:43:15Z",
+   "project": "https://github.com/maksimKorzh/chesskelet-js",
+   "commit": "8f3bab2c4faa58897c678d0c813cd2c293e3d617",
+   "license": "no license file"
+  },
+  "git:https://github.com/douglasbagnall/p4wn": {
+   "url": "https://codeload.github.com/douglasbagnall/p4wn/tar.gz/fcdda9f5d7ae34bbbacc4caacdc78507b6a20394",
+   "file": "github/douglasbagnall__p4wn-fcdda9f5d7ae.tar.gz",
+   "bytes": 677440,
+   "sha256": "32ec95bc6f536b3b95030362833a4304356deabfe7a107948733fb38699adaf9",
+   "retrieved": "2026-12-28T18:43:16Z",
+   "project": "https://github.com/douglasbagnall/p4wn",
+   "commit": "fcdda9f5d7ae34bbbacc4caacdc78507b6a20394",
+   "license": "no license file"
+  },
+  "git:https://github.com/suryaj13/nano-fish": {
+   "url": "https://codeload.github.com/suryaj13/nano-fish/tar.gz/8d5bdb7f765dc9d03b1b6dd81f8e83f8642680d6",
+   "file": "github/suryaj13__nano-fish-8d5bdb7f765d.tar.gz",
+   "bytes": 1795323,
+   "sha256": "9d418d23c34857e2f46be6b32439c5f01da9d2a4534b32cf6e029f02edfdf538",
+   "retrieved": "2026-12-28T18:43:16Z",
+   "project": "https://github.com/suryaj13/nano-fish",
+   "commit": "8d5bdb7f765dc9d03b1b6dd81f8e83f8642680d6",
+   "license": "no license file"
+  },
+  "git:https://github.com/bolknote/SedChess": {
+   "url": "https://codeload.github.com/bolknote/SedChess/tar.gz/b6923adc627c4543bd3d8d52f68452034f644640",
+   "file": "github/bolknote__SedChess-b6923adc627c.tar.gz",
+   "bytes": 13419,
+   "sha256": "73be2073271189be841bb138ae537da4b7e4334db952f11ee9bd089a8930dc80",
+   "retrieved": "2026-12-28T18:43:16Z",
+   "project": "https://github.com/bolknote/SedChess",
+   "commit": "b6923adc627c4543bd3d8d52f68452034f644640",
+   "license": "no license file"
+  },
+  "git:https://github.com/nst/PSChess": {
+   "url": "https://codeload.github.com/nst/PSChess/tar.gz/8d06b34c7cadf2a5856d1e54072560a971159b3e",
+   "file": "github/nst__PSChess-8d06b34c7cad.tar.gz",
+   "bytes": 114928,
+   "sha256": "99a354acfcec7f12c9a9faa1a9a1a0217fe874be9a79f71e391aa8ef28fd700d",
+   "retrieved": "2026-12-28T18:43:16Z",
+   "project": "https://github.com/nst/PSChess",
+   "commit": "8d06b34c7cadf2a5856d1e54072560a971159b3e",
+   "license": "MIT (LICENSE)"
+  },
+  "git:https://github.com/carlini/regex-chess": {
+   "url": "https://codeload.github.com/carlini/regex-chess/tar.gz/5401b161d38f5dd7e442c47d7a98a7bd54df7735",
+   "file": "github/carlini__regex-chess-5401b161d38f.tar.gz",
+   "bytes": 193850,
+   "sha256": "6b176a20cf74e961f6cd3bbada7eccac56b334b94c04238ed2409dd706a2fdea",
+   "retrieved": "2026-12-28T18:43:16Z",
+   "project": "https://github.com/carlini/regex-chess",
+   "commit": "5401b161d38f5dd7e442c47d7a98a7bd54df7735",
+   "license": "no license file"
+  },
+  "https://nicholas.carlini.com/writing/2025/regex-chess.html": {
+   "url": "https://nicholas.carlini.com/writing/2025/regex-chess.html",
+   "file": "web/nicholas.carlini.com/writing__2025__regex-chess.html",
+   "bytes": 99156,
+   "sha256": "1fb3b675f12ff64cbdd7bc1d120c8ea36d8e88f981d1bb7c76806c4600c71de9",
+   "retrieved": "2026-12-28T18:43:16Z"
+  },
+  "git:https://github.com/smichaelrogers/alpha": {
+   "url": "https://codeload.github.com/smichaelrogers/alpha/tar.gz/3146d6044b0c7370916890e89635679dfc71c3fa",
+   "file": "github/smichaelrogers__alpha-3146d6044b0c.tar.gz",
+   "bytes": 51785,
+   "sha256": "aa470d545e8f729c5fc5911bceff2b3dda7ab1b49de892b4913b6e8221727a8b",
+   "retrieved": "2026-12-28T18:43:17Z",
+   "project": "https://github.com/smichaelrogers/alpha",
+   "commit": "3146d6044b0c7370916890e89635679dfc71c3fa",
+   "license": "MIT (LICENSE)"
+  },
+  "git:https://github.com/Argentus/Mate-in-8": {
+   "url": "https://codeload.github.com/Argentus/Mate-in-8/tar.gz/3e0edc580f8657933226edac8afea3759e65c782",
+   "file": "github/Argentus__Mate-in-8-3e0edc580f86.tar.gz",
+   "bytes": 80395,
+   "sha256": "104184a14abceb612f2699053abde0b014d82104f1b92632182facab175aff5f",
+   "retrieved": "2026-12-28T18:43:17Z",
+   "project": "https://github.com/Argentus/Mate-in-8",
+   "commit": "3e0edc580f8657933226edac8afea3759e65c782",
+   "license": "no license file"
+  },
+  "https://www.quirkster.com/iano/forth/FCP.html": {
+   "url": "https://www.quirkster.com/iano/forth/FCP.html",
+   "file": "web/www.quirkster.com/iano__forth__FCP.html",
+   "bytes": 877,
+   "sha256": "d6f6f40ca9a88ed7731e87b3c0a615df4197cc0839fbb816262252659337b611",
+   "retrieved": "2026-12-28T18:43:17Z"
+  },
+  "git:https://github.com/official-stockfish/Stockfish": {
+   "url": "https://codeload.github.com/official-stockfish/Stockfish/tar.gz/2d917461dfcfd24d128fab9c13b36e981d1b1cd7",
+   "file": "github/official-stockfish__Stockfish-2d917461dfcf.tar.gz",
+   "bytes": 326646,
+   "sha256": "f63636b8958518b96c8dced0386509b235771d49049c595dbdde0fd759387b44",
+   "retrieved": "2026-12-28T18:43:17Z",
+   "project": "https://github.com/official-stockfish/Stockfish",
+   "commit": "2d917461dfcfd24d128fab9c13b36e981d1b1cd7",
+   "license": "GPL 3 (Copying.txt)"
+  },
+  "git:https://github.com/gab8192/Obsidian": {
+   "url": "https://codeload.github.com/gab8192/Obsidian/tar.gz/720614a61ed6201037516d555f0bd2f7e5aeae3c",
+   "file": "github/gab8192__Obsidian-720614a61ed6.tar.gz",
+   "bytes": 93619,
+   "sha256": "65d68bc5dc6c8a6db5f685cbfb15bff9cf65423f10c573859251d6e19991f26d",
+   "retrieved": "2026-12-28T18:43:17Z",
+   "project": "https://github.com/gab8192/Obsidian",
+   "commit": "720614a61ed6201037516d555f0bd2f7e5aeae3c",
+   "license": "GPL 3 (LICENSE)"
+  },
+  "git:https://github.com/jhonnold/berserk": {
+   "url": "https://codeload.github.com/jhonnold/berserk/tar.gz/d3467ac111667e0c0cc23ba8321e2a0fde281800",
+   "file": "github/jhonnold__berserk-d3467ac11166.tar.gz",
+   "bytes": 259629,
+   "sha256": "a814ab9d4a45ba2632c043d4a277c9a0b5ed7d49e2e2d2dddb7437b57864bc42",
+   "retrieved": "2026-12-28T18:43:18Z",
+   "project": "https://github.com/jhonnold/berserk",
+   "commit": "d3467ac111667e0c0cc23ba8321e2a0fde281800",
+   "license": "GPL 3 (LICENSE)"
+  },
+  "git:https://github.com/AndyGrant/Ethereal": {
+   "url": "https://codeload.github.com/AndyGrant/Ethereal/tar.gz/0e47e9b67f345c75eb965d9fb3e2493b6a11d09a",
+   "file": "github/AndyGrant__Ethereal-0e47e9b67f34.tar.gz",
+   "bytes": 951300,
+   "sha256": "46ac749697f33271c24afb0d501092ab4f3b6986b37573f6c42cd728d34766bf",
+   "retrieved": "2026-12-28T18:43:18Z",
+   "project": "https://github.com/AndyGrant/Ethereal",
+   "commit": "0e47e9b67f345c75eb965d9fb3e2493b6a11d09a",
+   "license": "GPL 3 (LICENSE)"
+  },
+  "git:https://github.com/jdart1/arasan-chess": {
+   "url": "https://codeload.github.com/jdart1/arasan-chess/tar.gz/3b2bb50dd8b77e4631ac8cd1da6c338887348250",
+   "file": "github/jdart1__arasan-chess-3b2bb50dd8b7.tar.gz",
+   "bytes": 51943461,
+   "sha256": "3daeb39705b0a2556f23827b7e96f96644ac465cb4f1b9bdfcd758ebe671de4d",
+   "retrieved": "2026-12-28T18:43:21Z",
+   "project": "https://github.com/jdart1/arasan-chess",
+   "commit": "3b2bb50dd8b77e4631ac8cd1da6c338887348250",
+   "license": "MIT (LICENSE)"
+  },
+  "git:https://github.com/peterosterlund2/texel": {
+   "url": "https://codeload.github.com/peterosterlund2/texel/tar.gz/42d9b1b376d187c18f9f4966388aa08e2eb00c57",
+   "file": "github/peterosterlund2__texel-42d9b1b376d1.tar.gz",
+   "bytes": 13298998,
+   "sha256": "4133c0ea1bc81f6ed4b117f7dea06cc0f01412d8ad1273a79aa2184c44d8b9bb",
+   "retrieved": "2026-12-28T18:43:19Z",
+   "project": "https://github.com/peterosterlund2/texel",
+   "commit": "42d9b1b376d187c18f9f4966388aa08e2eb00c57",
+   "license": "GPL 3 (COPYING)"
+  },
+  "git:https://github.com/LeelaChessZero/lc0": {
+   "url": "https://codeload.github.com/LeelaChessZero/lc0/tar.gz/fbe586b620f4658bbfafb65fc707fb15320125ff",
+   "file": "github/LeelaChessZero__lc0-fbe586b620f4.tar.gz",
+   "bytes": 1037127,
+   "sha256": "dd6ba680fb9cbb2a9dca3158ea172679b7283e70d8bf141997568eb883e20e0c",
+   "retrieved": "2026-12-28T18:43:19Z",
+   "project": "https://github.com/LeelaChessZero/lc0",
+   "commit": "fbe586b620f4658bbfafb65fc707fb15320125ff",
+   "license": "GPL 3 (COPYING)"
+  },
+  "git:https://github.com/B4dT0bi/senpai": {
+   "url": "https://codeload.github.com/B4dT0bi/senpai/tar.gz/bfb1b860fe0b7a409c4f1b61549e43bba9005762",
+   "file": "github/B4dT0bi__senpai-bfb1b860fe0b.tar.gz",
+   "bytes": 617801,
+   "sha256": "530c455a987b04a82c2826c235a66923e10ddd7b759ff96d24fbbc7f41c9d468",
+   "retrieved": "2026-12-28T18:43:19Z",
+   "project": "https://github.com/B4dT0bi/senpai",
+   "commit": "bfb1b860fe0b7a409c4f1b61549e43bba9005762",
+   "license": "GPL 3 (licence.txt)"
+  },
+  "https://web.archive.org/web/2019id_/http://www.craftychess.com/downloads/source/crafty-25.2.zip": {
+   "url": "https://web.archive.org/web/2019id_/http://www.craftychess.com/downloads/source/crafty-25.2.zip",
+   "file": "web/web.archive.org/web__2019id___http_____www.craftychess.com__downloads__source__crafty-25.2.zip",
+   "bytes": 433320,
+   "sha256": "337e00bab79c33739fbaa71cd26c65f986886ee0d8ce181f2cb62f2efd317710",
+   "retrieved": "2026-12-28T18:43:22Z"
+  },
+  "https://sourceforge.net/projects/greko/files/greko-12.5.zip/download": {
+   "url": "https://sourceforge.net/projects/greko/files/greko-12.5.zip/download",
+   "file": "web/sourceforge.net/projects__greko__files__greko-12.5.zip__download",
+   "bytes": 196689,
+   "sha256": "95b9a710be7537ea48cda8783c1f4f908abe10bb5230e510e489105859a5351a",
+   "retrieved": "2026-12-28T18:43:20Z"
+  },
+  "https://sourceforge.net/projects/greko/": {
+   "url": "https://sourceforge.net/projects/greko/",
+   "file": "web/sourceforge.net/projects__greko",
+   "bytes": 97462,
+   "sha256": "20324cfd0f4fc08470186de73a3ad57a21937fef5ef866c2a9c76548ab20ad1d",
+   "retrieved": "2026-12-28T18:43:19Z"
+  },
+  "https://deb.debian.org/debian/pool/main/f/fruit/fruit_2.1.dfsg.orig.tar.gz": {
+   "url": "https://deb.debian.org/debian/pool/main/f/fruit/fruit_2.1.dfsg.orig.tar.gz",
+   "file": "web/deb.debian.org/debian__pool__main__f__fruit__fruit_2.1.dfsg.orig.tar.gz",
+   "bytes": 409885,
+   "sha256": "9bf6364a15f697ed8f79757e9f0f4e149987ba33693e3b79f2a210a26b9edcc3",
+   "retrieved": "2026-12-28T18:43:19Z"
+  },
+  "https://deb.debian.org/debian/pool/main/f/fruit/": {
+   "url": "https://deb.debian.org/debian/pool/main/f/fruit/",
+   "file": "web/deb.debian.org/debian__pool__main__f__fruit",
+   "bytes": 2349,
+   "sha256": "dc1c2538832cd39466d976f20f6675f70b8116affdc87db0c717248f21f26677",
+   "retrieved": "2026-12-28T18:43:19Z"
+  },
+  "https://deb.debian.org/debian/pool/main/p/phalanx/phalanx_25.orig.tar.gz": {
+   "url": "https://deb.debian.org/debian/pool/main/p/phalanx/phalanx_25.orig.tar.gz",
+   "file": "web/deb.debian.org/debian__pool__main__p__phalanx__phalanx_25.orig.tar.gz",
+   "bytes": 360147,
+   "sha256": "b3874d5dcd22c64626b2c955b18b27bcba3aa727855361a91eab57a6324b22dd",
+   "retrieved": "2026-12-28T18:43:19Z"
+  },
+  "https://sourceforge.net/projects/phalanx/": {
+   "url": "https://sourceforge.net/projects/phalanx/",
+   "file": "web/sourceforge.net/projects__phalanx",
+   "bytes": 97259,
+   "sha256": "80856fe1c433a9cb36d7d28be89978b257cb71f886f2f70adfa29f20ca9f15e3",
+   "retrieved": "2026-12-28T18:43:19Z"
+  },
+  "https://ftp.gnu.org/gnu/chess/gnuchess-5.08.tar.gz": {
+   "url": "https://ftp.gnu.org/gnu/chess/gnuchess-5.08.tar.gz",
+   "file": "web/ftp.gnu.org/gnu__chess__gnuchess-5.08.tar.gz",
+   "bytes": 279309,
+   "sha256": "c4e49e0dec210f5d131a02ff89588b482787cd702a08456791ba9100b4c6ffc0",
+   "retrieved": "2026-12-28T18:43:19Z"
+  },
+  "https://ftp.gnu.org/gnu/chess/": {
+   "url": "https://ftp.gnu.org/gnu/chess/",
+   "file": "web/ftp.gnu.org/gnu__chess",
+   "bytes": 12105,
+   "sha256": "4ea0f42d38e10334631a4701fb2a177dcc4f7abe4221aa3608877537b5bd6d1f",
+   "retrieved": "2026-12-28T18:43:20Z"
+  },
+  "git:https://github.com/bluefeversoft/vice": {
+   "url": "https://codeload.github.com/bluefeversoft/vice/tar.gz/a89f82dcab34b74481d6504312e3d52bbba44320",
+   "file": "github/bluefeversoft__vice-a89f82dcab34.tar.gz",
+   "bytes": 1054421,
+   "sha256": "18d4bcab05cbad4978bd903792b75cb4e376b88cf9d0391b2990026a2f60395f",
+   "retrieved": "2026-12-28T18:43:21Z",
+   "project": "https://github.com/bluefeversoft/vice",
+   "commit": "a89f82dcab34b74481d6504312e3d52bbba44320",
+   "license": "MIT (LICENSE)"
+  },
+  "git:https://github.com/fluxroot/pulse": {
+   "url": "https://codeload.github.com/fluxroot/pulse/tar.gz/7a06b87b61e90adaeb362e72f0659131141092e9",
+   "file": "github/fluxroot__pulse-7a06b87b61e9.tar.gz",
+   "bytes": 175979,
+   "sha256": "da6e19ae7c55a426f90bc9ab959a75f1e41be33cfba1d4be64a5557b7eec48c0",
+   "retrieved": "2026-12-28T18:43:21Z",
+   "project": "https://github.com/fluxroot/pulse",
+   "commit": "7a06b87b61e90adaeb362e72f0659131141092e9",
+   "license": "MIT (LICENSE)"
+  },
+  "https://ftp.gnu.org/gnu/chess/gnuchess-6.3.0.tar.gz": {
+   "url": "https://ftp.gnu.org/gnu/chess/gnuchess-6.3.0.tar.gz",
+   "file": "web/ftp.gnu.org/gnu__chess__gnuchess-6.3.0.tar.gz",
+   "bytes": 835620,
+   "sha256": "0b37bec2098c2ad695b7443e5d7944dc6dc8284f8d01fcc30bdb94dd033ca23a",
+   "retrieved": "2026-12-28T18:43:20Z"
+  },
+  "https://www.gnu.org/software/chess/": {
+   "url": "https://www.gnu.org/software/chess/",
+   "file": "web/www.gnu.org/software__chess",
+   "bytes": 15220,
+   "sha256": "3405a575b6e924e409ec1c20282e49f0a2fc5597d56b23c6ed57f9ef4bc0d03e",
+   "retrieved": "2026-12-28T18:43:20Z"
+  },
+  "https://deb.debian.org/debian/pool/main/s/sjeng/sjeng_11.2.orig.tar.gz": {
+   "url": "https://deb.debian.org/debian/pool/main/s/sjeng/sjeng_11.2.orig.tar.gz",
+   "file": "web/deb.debian.org/debian__pool__main__s__sjeng__sjeng_11.2.orig.tar.gz",
+   "bytes": 174432,
+   "sha256": "b4538d225bdcacd788df4be00f585d279e51ae899974be23baff44f385b151de",
+   "retrieved": "2026-12-28T18:43:21Z"
+  },
+  "https://deb.debian.org/debian/pool/main/s/sjeng/": {
+   "url": "https://deb.debian.org/debian/pool/main/s/sjeng/",
+   "file": "web/deb.debian.org/debian__pool__main__s__sjeng",
+   "bytes": 8944,
+   "sha256": "e0d16c06755cb474e0cae7895a1beda0a124491fe7154fedfc8142cfda50baf9",
+   "retrieved": "2026-12-28T18:43:21Z"
+  },
+  "http://www.eglebbk.dds.nl/program/chess-download.html": {
+   "url": "http://www.eglebbk.dds.nl/program/chess-download.html",
+   "file": "web/www.eglebbk.dds.nl/program__chess-download.html",
+   "bytes": 14886,
+   "sha256": "cf876a6c8a4e5c19731519ed1a72352dcf312c3edaf2602921ad57cdf5ad5bc4",
+   "retrieved": "2026-12-28T18:43:21Z"
+  },
+  "https://www.chessprogramming.org/1K_ZX_Chess": {
+   "url": "https://www.chessprogramming.org/1K_ZX_Chess",
+   "file": "web/www.chessprogramming.org/1K_ZX_Chess",
+   "bytes": 15729,
+   "sha256": "30a9a79026661fe9e029892ef40d044551374b39480674db1ecff2bcefab90a6",
+   "retrieved": "2026-12-28T18:43:22Z"
+  },
+  "git:https://github.com/reeagbo/Chesskelet": {
+   "url": "https://codeload.github.com/reeagbo/Chesskelet/tar.gz/cb3ea30ac4068178ec777ed6709296e94ee97813",
+   "file": "github/reeagbo__Chesskelet-cb3ea30ac406.tar.gz",
+   "bytes": 42774,
+   "sha256": "d2dd939a64249c70c54b367518922f8cc659fccd2fa01250df2f46bcb19a9be8",
+   "retrieved": "2026-12-28T18:43:21Z",
+   "project": "https://github.com/reeagbo/Chesskelet",
+   "commit": "cb3ea30ac4068178ec777ed6709296e94ee97813",
+   "license": "no license file"
+  },
+  "git:https://github.com/nanochess/Toledo-Atomchess": {
+   "url": "https://codeload.github.com/nanochess/Toledo-Atomchess/tar.gz/6b2cbcc91969c7f44273e6bf4edab68b7f7eb6f7",
+   "file": "github/nanochess__Toledo-Atomchess-6b2cbcc91969.tar.gz",
+   "bytes": 8544,
+   "sha256": "80b6668e4670940e520a22c8a00b4082a9c36732a0001e12afac3ca1688bd916",
+   "retrieved": "2026-12-28T18:43:21Z",
+   "project": "https://github.com/nanochess/Toledo-Atomchess",
+   "commit": "6b2cbcc91969c7f44273e6bf4edab68b7f7eb6f7",
+   "license": "no license file"
+  },
+  "git:https://github.com/nanochess/Atomchess-6502": {
+   "url": "https://codeload.github.com/nanochess/Atomchess-6502/tar.gz/16a29be2fcc55a3034c2fb776dac90de011fe31a",
+   "file": "github/nanochess__Atomchess-6502-16a29be2fcc5.tar.gz",
+   "bytes": 24771,
+   "sha256": "db9e522b4ed508d5e7ca9e5043ef7ce0104944bda3230ca4642c0018b271d3ee",
+   "retrieved": "2026-12-28T18:43:21Z",
+   "project": "https://github.com/nanochess/Atomchess-6502",
+   "commit": "16a29be2fcc55a3034c2fb776dac90de011fe31a",
+   "license": "no license file"
+  },
+  "git:https://github.com/Nicholas-afk/AttoChess": {
+   "url": "https://codeload.github.com/Nicholas-afk/AttoChess/tar.gz/451342817528265088332bf53bd2666b31886b25",
+   "file": "github/Nicholas-afk__AttoChess-451342817528.tar.gz",
+   "bytes": 515349,
+   "sha256": "236c785cee086c9413598a365dca2002237586a5d926bdc3a315f64290516637",
+   "retrieved": "2026-12-28T18:43:22Z",
+   "project": "https://github.com/Nicholas-afk/AttoChess",
+   "commit": "451342817528265088332bf53bd2666b31886b25",
+   "license": "MIT (LICENSE)"
+  },
+  "https://downloads.sourceforge.net/project/smmax/smex%20583%20fide.zip": {
+   "url": "https://downloads.sourceforge.net/project/smmax/smex%20583%20fide.zip",
+   "file": "web/downloads.sourceforge.net/project__smmax__smex_583_fide.zip",
+   "bytes": 1566,
+   "sha256": "f73ca6fdfc56cc10b7b5a145140c277150c778c303f4a6a644134df886b9dd4e",
+   "retrieved": "2026-12-28T18:43:22Z"
+  },
+  "https://downloads.sourceforge.net/project/smmax/smem%20455.zip": {
+   "url": "https://downloads.sourceforge.net/project/smmax/smem%20455.zip",
+   "file": "web/downloads.sourceforge.net/project__smmax__smem_455.zip",
+   "bytes": 1302,
+   "sha256": "d05e32e7e5173cda04bd2886d208cc673eb80fed05ac404b1319cbde5bb1dc37",
+   "retrieved": "2026-12-28T18:43:22Z"
+  },
+  "https://downloads.sourceforge.net/project/smmax/SuperMicro-FIDE-ZX81-1K.zip": {
+   "url": "https://downloads.sourceforge.net/project/smmax/SuperMicro-FIDE-ZX81-1K.zip",
+   "file": "web/downloads.sourceforge.net/project__smmax__SuperMicro-FIDE-ZX81-1K.zip",
+   "bytes": 86817,
+   "sha256": "d33fc285a0e8e995264cc7ff0fd872279ec3de0bd9bfd2225423e40ed1179dbb",
+   "retrieved": "2026-12-28T18:43:22Z"
+  },
+  "https://sourceforge.net/projects/smmax/files/": {
+   "url": "https://sourceforge.net/projects/smmax/files/",
+   "file": "web/sourceforge.net/projects__smmax__files",
+   "bytes": 139515,
+   "sha256": "6dbb1aa328e5d4d8a061836ffc4253e4a10ae9cc93615c7d02d90018237e3f38",
+   "retrieved": "2026-12-28T18:43:22Z"
+  },
+  "https://en.wikipedia.org/wiki/Video_Chess": {
+   "url": "https://en.wikipedia.org/wiki/Video_Chess",
+   "file": "web/en.wikipedia.org/wiki__Video_Chess",
+   "bytes": 114836,
+   "sha256": "fe8a7f744f9012e7c48bc3e0526b030974310234064a1e8fb555c67116e512aa",
+   "retrieved": "2026-12-28T18:43:22Z"
+  },
+  "https://www.benlo.com/microchess/index.html": {
+   "url": "https://www.benlo.com/microchess/index.html",
+   "file": "web/www.benlo.com/microchess__index.html",
+   "bytes": 38740,
+   "sha256": "84f932ab913626190c0a07833520707f07cb7539a102abcf4d9290be97f2d9f2",
+   "retrieved": "2026-12-28T18:43:22Z"
+  },
+  "git:https://github.com/maksimKorzh/6502-chess": {
+   "url": "https://codeload.github.com/maksimKorzh/6502-chess/tar.gz/c62b73e7c2728ae2d952ae0e96248d32600ca0a0",
+   "file": "github/maksimKorzh__6502-chess-c62b73e7c272.tar.gz",
+   "bytes": 21299,
+   "sha256": "293a9a6295579a3b9b5f3b7e0d7151747b2188abc2ac9ac07940e79188067241",
+   "retrieved": "2026-12-28T18:43:23Z",
+   "project": "https://github.com/maksimKorzh/6502-chess",
+   "commit": "c62b73e7c2728ae2d952ae0e96248d32600ca0a0",
+   "license": "no license file"
+  },
+  "https://www.pdp8online.com/games/chess.shtml": {
+   "url": "https://www.pdp8online.com/games/chess.shtml",
+   "file": "web/www.pdp8online.com/games__chess.shtml",
+   "bytes": 17172,
+   "sha256": "e584e03396ee14fe5de022a4db23e2ae560d18fdaa9eb4d812f1745e62c1c4ca",
+   "retrieved": "2026-12-28T18:43:22Z"
+  },
+  "git:https://github.com/ONE-RANDOM-HUMAN/STRO4K": {
+   "url": "https://codeload.github.com/ONE-RANDOM-HUMAN/STRO4K/tar.gz/590218bed83690609e190a778d6e81075e0066bc",
+   "file": "github/ONE-RANDOM-HUMAN__STRO4K-590218bed836.tar.gz",
+   "bytes": 317768,
+   "sha256": "667be1a01a834f8ac6b83d06595987f8227da0d8433ad8f06e11b6d7cba22424",
+   "retrieved": "2026-12-28T18:43:23Z",
+   "project": "https://github.com/ONE-RANDOM-HUMAN/STRO4K",
+   "commit": "590218bed83690609e190a778d6e81075e0066bc",
+   "license": "GPL 3 (LICENSE)"
+  },
+  "git:https://github.com/UlrikHjort/Arduino-UNO-Tiny-Chess-AVR-assembly": {
+   "url": "https://codeload.github.com/UlrikHjort/Arduino-UNO-Tiny-Chess-AVR-assembly/tar.gz/967b84fa7a4713e0b1453ca7952b146053b9324d",
+   "file": "github/UlrikHjort__Arduino-UNO-Tiny-Chess-AVR-assembly-967b84fa7a47.tar.gz",
+   "bytes": 25645,
+   "sha256": "24666851e214c29dd475c54c9a364ef05c152330e4cd61310fa5924b1b2b8f15",
+   "retrieved": "2026-12-28T18:43:23Z",
+   "project": "https://github.com/UlrikHjort/Arduino-UNO-Tiny-Chess-AVR-assembly",
+   "commit": "967b84fa7a4713e0b1453ca7952b146053b9324d",
+   "license": "MIT (LICENSE)"
+  },
+  "git:https://github.com/barryw/caissa": {
+   "url": "https://codeload.github.com/barryw/caissa/tar.gz/7c3ad9f6944e3a51b39b8a628779ef96df39d26c",
+   "file": "github/barryw__caissa-7c3ad9f6944e.tar.gz",
+   "bytes": 687186,
+   "sha256": "27f0837561838dd1e075fff0aeccae5add8a43f098ea520a7b7cbd38f792954f",
+   "retrieved": "2026-12-28T18:43:23Z",
+   "project": "https://github.com/barryw/caissa",
+   "commit": "7c3ad9f6944e3a51b39b8a628779ef96df39d26c",
+   "license": "BSD (LICENSE)"
+  },
+  "git:https://github.com/fabrice35860-web/echecs-8296": {
+   "url": "https://codeload.github.com/fabrice35860-web/echecs-8296/tar.gz/9a26d157e249df772bf363777a108dd3f09ce940",
+   "file": "github/fabrice35860-web__echecs-8296-9a26d157e249.tar.gz",
+   "bytes": 172576,
+   "sha256": "dd6215425f8ae60dc351ab3ba93111c8e6fe68bc570b45a37acaab8a7c086a31",
+   "retrieved": "2026-12-28T18:43:24Z",
+   "project": "https://github.com/fabrice35860-web/echecs-8296",
+   "commit": "9a26d157e249df772bf363777a108dd3f09ce940",
+   "license": "MIT (LICENSE)"
+  },
+  "git:https://github.com/HansTibberio/Meow4k": {
+   "url": "https://codeload.github.com/HansTibberio/Meow4k/tar.gz/b40f66cdd5265344040247bf14dd31cae4dc6f0c",
+   "file": "github/HansTibberio__Meow4k-b40f66cdd526.tar.gz",
+   "bytes": 10422,
+   "sha256": "e5650d37bd31985a66ed37289e939d62ad829517b74f3c712aa605e6b911ca23",
+   "retrieved": "2026-12-28T18:43:23Z",
+   "project": "https://github.com/HansTibberio/Meow4k",
+   "commit": "b40f66cdd5265344040247bf14dd31cae4dc6f0c",
+   "license": "MIT (LICENSE)"
+  },
+  "https://home.hccnet.nl/h.g.muller/max1.html": {
+   "url": "https://home.hccnet.nl/h.g.muller/max1.html",
+   "file": "web/home.hccnet.nl/h.g.muller__max1.html",
+   "bytes": 2525,
+   "sha256": "cd0605646aab34ac3aed8bc4ebade966a2f018de9eaf355c0f4c6a510044e8a4",
+   "retrieved": "2026-12-28T18:43:24Z"
+  },
+  "git:https://github.com/foxieproducts/litch-max": {
+   "url": "https://codeload.github.com/foxieproducts/litch-max/tar.gz/6e62ec332c37b4cc27baa3d45bef63b6d0d0a403",
+   "file": "github/foxieproducts__litch-max-6e62ec332c37.tar.gz",
+   "bytes": 741702,
+   "sha256": "f6bb4b98652e4aed3e1eb1d3ca819b75818b3036b44b61d8e4ab67094cacdfff",
+   "retrieved": "2026-12-28T18:43:24Z",
+   "project": "https://github.com/foxieproducts/litch-max",
+   "commit": "6e62ec332c37b4cc27baa3d45bef63b6d0d0a403",
+   "license": "AGPL 2 (LICENSE)"
+  },
+  "git:https://github.com/b-paul/4kb-bash-engine": {
+   "url": "https://codeload.github.com/b-paul/4kb-bash-engine/tar.gz/a1f0d38ad6ff5c5f86b9979e480d216226cf80bd",
+   "file": "github/b-paul__4kb-bash-engine-a1f0d38ad6ff.tar.gz",
+   "bytes": 2079,
+   "sha256": "34b9463486deb3365b404dc5c36625adaad14ba6c8dbb9c9985626b95703f8d6",
+   "retrieved": "2026-12-28T18:43:24Z",
+   "project": "https://github.com/b-paul/4kb-bash-engine",
+   "commit": "a1f0d38ad6ff5c5f86b9979e480d216226cf80bd",
+   "license": "no license file"
+  },
+  "git:https://github.com/ArchUsr64/tiny_chess": {
+   "url": "https://codeload.github.com/ArchUsr64/tiny_chess/tar.gz/7167445a06d96d5eec1ce6b3a2a5c8ae11b73fca",
+   "file": "github/ArchUsr64__tiny_chess-7167445a06d9.tar.gz",
+   "bytes": 15032,
+   "sha256": "87638388a9088b5987226fca98cf93601753fd852f36cb1c2a6b023bffc748ab",
+   "retrieved": "2026-12-28T18:43:24Z",
+   "project": "https://github.com/ArchUsr64/tiny_chess",
+   "commit": "7167445a06d96d5eec1ce6b3a2a5c8ae11b73fca",
+   "license": "no license file"
+  },
+  "git:https://github.com/Act0r1/pasifal": {
+   "url": "https://codeload.github.com/Act0r1/pasifal/tar.gz/e2c29f49edc17796ee63ca162d424ff3468fe2f7",
+   "file": "github/Act0r1__pasifal-e2c29f49edc1.tar.gz",
+   "bytes": 2029,
+   "sha256": "fa561fc32a5e6e36dea1056ec7d922e3aa35704edda917f88101af17eb4d24f7",
+   "retrieved": "2026-12-28T18:43:24Z",
+   "project": "https://github.com/Act0r1/pasifal",
+   "commit": "e2c29f49edc17796ee63ca162d424ff3468fe2f7",
+   "license": "no license file"
+  },
+  "git:https://github.com/ONE-RANDOM-HUMAN/we4k": {
+   "url": "https://codeload.github.com/ONE-RANDOM-HUMAN/we4k/tar.gz/352f7378a0775c0da86ad11de8cce7a1153047d8",
+   "file": "github/ONE-RANDOM-HUMAN__we4k-352f7378a077.tar.gz",
+   "bytes": 1681792,
+   "sha256": "a8a1138219714e1c283cee9b15761c8d2e1b2e0818063d1e8893b903f4d8b363",
+   "retrieved": "2026-12-28T18:43:25Z",
+   "project": "https://github.com/ONE-RANDOM-HUMAN/we4k",
+   "commit": "352f7378a0775c0da86ad11de8cce7a1153047d8",
+   "license": "GPL 3 (LICENSE)"
+  },
+  "https://wiki.chessdom.org/Current_Engine_Status": {
+   "url": "https://wiki.chessdom.org/Current_Engine_Status",
+   "file": "web/wiki.chessdom.org/Current_Engine_Status",
+   "bytes": 29914,
+   "sha256": "93f228fccf31b7ac2c896670bd13d1d0bdf58e8a5ee0f6d8894c129cf437fec3",
+   "retrieved": "2026-12-28T18:43:25Z"
+  },
+  "git:https://github.com/SebLague/Tiny-Chess-Bot-Challenge-Results": {
+   "url": "https://codeload.github.com/SebLague/Tiny-Chess-Bot-Challenge-Results/tar.gz/fcebda936c5882efdeb61382592bda77f2c1e6c0",
+   "file": "github/SebLague__Tiny-Chess-Bot-Challenge-Results-fcebda936c58.tar.gz",
+   "bytes": 13028356,
+   "sha256": "8e83c16afcc3655ba3f50cb8940bf47f8a9e0e3015956e947a2e4a7373e4531f",
+   "retrieved": "2026-12-28T18:43:28Z",
+   "project": "https://github.com/SebLague/Tiny-Chess-Bot-Challenge-Results",
+   "commit": "fcebda936c5882efdeb61382592bda77f2c1e6c0",
+   "license": "no license file"
+  },
+  "https://www.lexaloffle.com/bbs/?tid=31213": {
+   "url": "https://www.lexaloffle.com/bbs/?tid=31213",
+   "file": "web/www.lexaloffle.com/bbs_tid_31213",
+   "bytes": 343705,
+   "sha256": "65fe5cebf25e3e502ef4b5f51d0c8d1fe7e1e75484cfb57a4aa1ad6eb0917a0e",
+   "retrieved": "2026-12-28T18:43:27Z"
+  },
+  "https://www.lexaloffle.com/bbs/?tid=47884": {
+   "url": "https://www.lexaloffle.com/bbs/?tid=47884",
+   "file": "web/www.lexaloffle.com/bbs_tid_47884",
+   "bytes": 187942,
+   "sha256": "c27afa3372852469bcb4abafdc15ef72c6048cbce737b0f42f705819e0d87dff",
+   "retrieved": "2026-12-28T18:43:26Z"
+  },
+  "git:https://github.com/swingbit/quack-mate": {
+   "url": "https://codeload.github.com/swingbit/quack-mate/tar.gz/6968c9f905ca30f024f70dea1fa9dc331567de2f",
+   "file": "github/swingbit__quack-mate-6968c9f905ca.tar.gz",
+   "bytes": 1538516,
+   "sha256": "9cb2502c4eb205c6cea878378ab4337f0c6985e83c137c88b9e74ce512aca42f",
+   "retrieved": "2026-12-28T18:43:25Z",
+   "project": "https://github.com/swingbit/quack-mate",
+   "commit": "6968c9f905ca30f024f70dea1fa9dc331567de2f",
+   "license": "MIT (LICENSE)"
+  },
+  "git:https://github.com/amitkumar-bit/pocket-knight": {
+   "url": "https://codeload.github.com/amitkumar-bit/pocket-knight/tar.gz/ecef6ebccb0f34ae4ea47ee427c6a3c626193413",
+   "file": "github/amitkumar-bit__pocket-knight-ecef6ebccb0f.tar.gz",
+   "bytes": 2418862,
+   "sha256": "ce1cff59313da1a00f375003b3abd5360f9c02a490bc12026fa01ed3de3988d5",
+   "retrieved": "2026-12-28T18:43:26Z",
+   "project": "https://github.com/amitkumar-bit/pocket-knight",
+   "commit": "ecef6ebccb0f34ae4ea47ee427c6a3c626193413",
+   "license": "MIT (LICENSE)"
+  },
+  "git:https://github.com/vaisazahwa-del/tiny-chess-01": {
+   "url": "https://codeload.github.com/vaisazahwa-del/tiny-chess-01/tar.gz/91ce5f637da612b740b8caad6bf6d7a5229d3e4a",
+   "file": "github/vaisazahwa-del__tiny-chess-01-91ce5f637da6.tar.gz",
+   "bytes": 4938,
+   "sha256": "e2f08866d375c626abf1b1896538b7e68e0c183417bfa6bbd5cf6ad78f1f5138",
+   "retrieved": "2026-12-28T18:43:26Z",
+   "project": "https://github.com/vaisazahwa-del/tiny-chess-01",
+   "commit": "91ce5f637da612b740b8caad6bf6d7a5229d3e4a",
+   "license": "MIT (LICENSE)"
+  },
+  "git:https://github.com/vishwanshurajofficial-create/tiny-chess-lab": {
+   "url": "https://codeload.github.com/vishwanshurajofficial-create/tiny-chess-lab/tar.gz/b982cb83764678bf8fc7427ad34b699d4135a44e",
+   "file": "github/vishwanshurajofficial-create__tiny-chess-lab-b982cb837646.tar.gz",
+   "bytes": 51704,
+   "sha256": "600e60c9a5a70c6b26556ccc1b14b63833c5612aa3fce3d61d921ea5d9dcbd10",
+   "retrieved": "2026-12-28T18:43:26Z",
+   "project": "https://github.com/vishwanshurajofficial-create/tiny-chess-lab",
+   "commit": "b982cb83764678bf8fc7427ad34b699d4135a44e",
+   "license": "no license file"
+  },
+  "git:https://github.com/HendrikSutisna/tiny-chess-01": {
+   "url": "https://codeload.github.com/HendrikSutisna/tiny-chess-01/tar.gz/e1eea5429956e9b2786f17cb0eedf9de9908d0b2",
+   "file": "github/HendrikSutisna__tiny-chess-01-e1eea5429956.tar.gz",
+   "bytes": 6172,
+   "sha256": "0e75545a2fa2ac330bfd161409a2b00dc84c1298146561499e0daea8aaf72762",
+   "retrieved": "2026-12-28T18:43:26Z",
+   "project": "https://github.com/HendrikSutisna/tiny-chess-01",
+   "commit": "e1eea5429956e9b2786f17cb0eedf9de9908d0b2",
+   "license": "MIT (LICENSE)"
+  },
+  "git:https://github.com/mmr9759/tiny-chess-01-v13": {
+   "url": "https://codeload.github.com/mmr9759/tiny-chess-01-v13/tar.gz/37e27e5679ab742f85fd615119b3fbe1fb9aaeef",
+   "file": "github/mmr9759__tiny-chess-01-v13-37e27e5679ab.tar.gz",
+   "bytes": 5182,
+   "sha256": "9b35b6420d7dc00c3f096fc2fb6c98e9adf3299764a259d3e995c62c2c254bca",
+   "retrieved": "2026-12-28T18:43:27Z",
+   "project": "https://github.com/mmr9759/tiny-chess-01-v13",
+   "commit": "37e27e5679ab742f85fd615119b3fbe1fb9aaeef",
+   "license": "MIT (LICENSE)"
+  },
+  "git:https://github.com/thisdopexyz/chess-4kb": {
+   "url": "https://codeload.github.com/thisdopexyz/chess-4kb/tar.gz/8b8b2a541c784e936cd38bddfeb73b09d4a12413",
+   "file": "github/thisdopexyz__chess-4kb-8b8b2a541c78.tar.gz",
+   "bytes": 12026,
+   "sha256": "097d97a73056b2e0033f329ac40b878d20c86ed8ff5a310ff49724aecf4d0e0b",
+   "retrieved": "2026-12-28T18:43:27Z",
+   "project": "https://github.com/thisdopexyz/chess-4kb",
+   "commit": "8b8b2a541c784e936cd38bddfeb73b09d4a12413",
+   "license": "no license file"
+  },
+  "git:https://github.com/rahmatovkomiljon7-cmyk/chess-engine-4096": {
+   "url": "https://codeload.github.com/rahmatovkomiljon7-cmyk/chess-engine-4096/tar.gz/77d44b5c8c5a2dbe892a7554d41a4568ddb60056",
+   "file": "github/rahmatovkomiljon7-cmyk__chess-engine-4096-77d44b5c8c5a.tar.gz",
+   "bytes": 4358,
+   "sha256": "122ad32750a635e68d4aa92ad94ca895cac2c1a23dbf667b66b0821272ce2f6e",
+   "retrieved": "2026-12-28T18:43:27Z",
+   "project": "https://github.com/rahmatovkomiljon7-cmyk/chess-engine-4096",
+   "commit": "77d44b5c8c5a2dbe892a7554d41a4568ddb60056",
+   "license": "MIT (LICENSE)"
+  },
+  "https://nanochess.org/chess7.html": {
+   "url": "https://nanochess.org/chess7.html",
+   "file": "web/nanochess.org/chess7.html",
+   "bytes": 5103,
+   "sha256": "d38cbdd9bc021aee11844001b82bf051ed74ab4a9842d57342fd5bc76b2e48d0",
+   "retrieved": "2026-12-28T18:43:27Z"
+  },
+  "https://nanochess.org/mr_chess.html": {
+   "url": "https://nanochess.org/mr_chess.html",
+   "file": "web/nanochess.org/mr_chess.html",
+   "bytes": 18616,
+   "sha256": "e9488b1643736bc94cc692212959726705f9224f10ba31735bc352b43e2d456c",
+   "retrieved": "2026-12-28T18:43:27Z"
+  },
+  "https://chessprogramming.org/Usurpator": {
+   "url": "https://chessprogramming.org/Usurpator",
+   "file": "web/chessprogramming.org/Usurpator",
+   "bytes": 16794,
+   "sha256": "3c1ef6e92cd61fcb9e3f931504f54658fdde262e651e59780805fcef57bb9090",
+   "retrieved": "2026-12-28T18:43:28Z"
+  },
+  "https://nanochess.org/toledo_nanochess.c": {
+   "url": "https://nanochess.org/toledo_nanochess.c",
+   "file": "web/nanochess.org/toledo_nanochess.c",
+   "bytes": 2019,
+   "sha256": "9dce600ae23e06042a14c915bb29a9516a6304c0070db4e13eecde8cb6a23540",
+   "retrieved": "2026-12-28T18:44:44Z"
+  },
+  "https://nanochess.org/toledo_picochess.c": {
+   "url": "https://nanochess.org/toledo_picochess.c",
+   "file": "web/nanochess.org/toledo_picochess.c",
+   "bytes": 1625,
+   "sha256": "5a20fa2f66a65a1f93c4a4fc4b6ccffef38898a49f784ad03d35bc690c5d2902",
+   "retrieved": "2026-12-28T18:44:44Z"
+  },
+  "https://nanochess.org/toledo_javascript_chess_1.html": {
+   "url": "https://nanochess.org/toledo_javascript_chess_1.html",
+   "file": "web/nanochess.org/toledo_javascript_chess_1.html",
+   "bytes": 2159,
+   "sha256": "0e19bda5b855bf7c37dcf18cc7dc6969ff9ce126e68456449c01d5627351ebf8",
+   "retrieved": "2026-12-28T18:44:44Z"
+  },
+  "http://www.eglebbk.dds.nl/program/download/sjaakii-1.4.1-src.tar.gz": {
+   "url": "http://www.eglebbk.dds.nl/program/download/sjaakii-1.4.1-src.tar.gz",
+   "file": "web/www.eglebbk.dds.nl/program__download__sjaakii-1.4.1-src.tar.gz",
+   "bytes": 306043,
+   "sha256": "acd4e76b3f31d19fe83d39a8eb652b11c47b189ff5f9dc4daaeea631dde492d1",
+   "retrieved": "2026-12-28T18:44:44Z"
+  },
+  "http://users.ox.ac.uk/~uzdm0006/scans/1kchess/assem.html": {
+   "url": "http://users.ox.ac.uk/~uzdm0006/scans/1kchess/assem.html",
+   "file": "web/users.ox.ac.uk/_uzdm0006__scans__1kchess__assem.html",
+   "bytes": 9472,
+   "sha256": "e591b9c5e5450f97d405bc54929829a6fac72b26a6ca6dd82a9d97591c4d4b6a",
+   "retrieved": "2026-12-28T18:44:44Z"
+  },
+  "https://www.benlo.com/files/Microchess6502.txt": {
+   "url": "https://www.benlo.com/files/Microchess6502.txt",
+   "file": "web/www.benlo.com/files__Microchess6502.txt",
+   "bytes": 22564,
+   "sha256": "0dd323338f8ed4f233a1f2c9012ef124030b8940fadf04f48c957b695cf81f31",
+   "retrieved": "2026-12-28T18:44:44Z"
+  },
+  "git:https://github.com/jimablett/Chekmo-II": {
+   "url": "https://codeload.github.com/jimablett/Chekmo-II/tar.gz/75754d8a932996bb76ff355ebf9f0550ba55fae7",
+   "file": "github/jimablett__Chekmo-II-75754d8a9329.tar.gz",
+   "bytes": 26143,
+   "sha256": "1bc1166775f25741a862350f0dde69a8bf603be85a54eba4dd0fa9acaee77830",
+   "retrieved": "2026-12-28T18:44:44Z",
+   "project": "https://github.com/jimablett/Chekmo-II",
+   "commit": "75754d8a932996bb76ff355ebf9f0550ba55fae7",
+   "license": "no license file"
+  },
+  "https://www.lexaloffle.com/bbs/cposts/5/54038.p8.png": {
+   "url": "https://www.lexaloffle.com/bbs/cposts/5/54038.p8.png",
+   "file": "web/www.lexaloffle.com/bbs__cposts__5__54038.p8.png",
+   "bytes": 39306,
+   "sha256": "46c30fb6aa429377dba1cfa9efba5818a5061e262c3c095bb7fb50cb413d138b",
+   "retrieved": "2026-12-28T18:44:44Z"
+  },
+  "https://www.lexaloffle.com/bbs/cposts/je/jewupanuza-0.p8.png": {
+   "url": "https://www.lexaloffle.com/bbs/cposts/je/jewupanuza-0.p8.png",
+   "file": "web/www.lexaloffle.com/bbs__cposts__je__jewupanuza-0.p8.png",
+   "bytes": 17514,
+   "sha256": "7d46411c669ea9176cdf93170dab0683bcfb6d87ef92c647528c148934c561f4",
+   "retrieved": "2026-12-28T18:44:44Z"
+  },
+  "https://www.lexaloffle.com/bbs/cposts/ho/hotonumoko-0.p8.png": {
+   "url": "https://www.lexaloffle.com/bbs/cposts/ho/hotonumoko-0.p8.png",
+   "file": "web/www.lexaloffle.com/bbs__cposts__ho__hotonumoko-0.p8.png",
+   "bytes": 17757,
+   "sha256": "4203c4b0d1686fed48c4c0e7894f9a95c0791fd9fa6938f3b2a068cd5c2497d4",
+   "retrieved": "2026-12-28T18:44:44Z"
+  },
+  "https://nanochess.org/archive/atomchess_cga.zip": {
+   "url": "https://nanochess.org/archive/atomchess_cga.zip",
+   "file": "web/nanochess.org/archive__atomchess_cga.zip",
+   "bytes": 21373,
+   "sha256": "17242617edaadf395ea387b1336f9dbd6bc0fd8a36e522b3d03aef95d328d3ea",
+   "retrieved": "2026-12-28T18:44:44Z"
+  },
+  "https://nanochess.org/archive/atomchess_intellivision.zip": {
+   "url": "https://nanochess.org/archive/atomchess_intellivision.zip",
+   "file": "web/nanochess.org/archive__atomchess_intellivision.zip",
+   "bytes": 6345,
+   "sha256": "b9db265b4f69f8edec18083db5c4f20bd25aa48917ebdcecb10ffe75be2429c4",
+   "retrieved": "2026-12-28T18:44:44Z"
+  },
+  "https://www.chessprogramming.org/Tiny_Chess_86": {
+   "url": "https://www.chessprogramming.org/Tiny_Chess_86",
+   "file": "web/www.chessprogramming.org/Tiny_Chess_86",
+   "bytes": 15897,
+   "sha256": "a3dccf20470ef6b2fa930c6a1984e57cf8f16ad9a90a6c07a711012efbe3a763",
+   "retrieved": "2026-12-28T18:44:45Z"
+  },
+  "https://home.hccnet.nl/h.g.muller/umax4_8w.c": {
+   "url": "https://home.hccnet.nl/h.g.muller/umax4_8w.c",
+   "file": "web/home.hccnet.nl/h.g.muller__umax4_8w.c",
+   "bytes": 25577,
+   "sha256": "b15f7530f430689b90b33155ebffd7bb70204d63953282b6718d934cd295a07d",
+   "retrieved": "2026-12-28T18:46:03Z"
+  },
+  "https://raw.githubusercontent.com/thomasahle/sunfish/83d675df2f51cd2c66cc765919da7425500a29b6/sunfish.py": {
+   "url": "https://raw.githubusercontent.com/thomasahle/sunfish/83d675df2f51cd2c66cc765919da7425500a29b6/sunfish.py",
+   "file": "web/raw.githubusercontent.com/thomasahle__sunfish__83d675df2f51cd2c66cc765919da7425500a29b6__sunfish.py",
+   "bytes": 18967,
+   "sha256": "421720569e3e6446368036a70ff2a476b3522c970307f4a0698397b341e007cb",
+   "retrieved": "2026-12-28T18:46:03Z"
+  },
+  "https://gist.githubusercontent.com/fogus/1478126/raw": {
+   "url": "https://gist.githubusercontent.com/fogus/1478126/raw",
+   "file": "web/gist.githubusercontent.com/fogus__1478126__raw",
+   "bytes": 62729,
+   "sha256": "328536a0ed330f1c3e56c4bce3ca6e43d2317af9c3c1769bea0189c4ddd85f8d",
+   "retrieved": "2026-12-28T18:46:03Z"
+  },
+  "http://devwebcl.atarionline.pl/cc65/firstchess.c": {
+   "url": "http://devwebcl.atarionline.pl/cc65/firstchess.c",
+   "file": "web/devwebcl.atarionline.pl/cc65__firstchess.c",
+   "bytes": 26965,
+   "sha256": "dac95a321a41ad86d6d74dab5d5105d39192b9c9468e9a1302b8b1ce58fbb491",
+   "retrieved": "2026-12-28T18:46:04Z"
+  },
+  "http://devwebcl.atarionline.pl/cc65/": {
+   "url": "http://devwebcl.atarionline.pl/cc65/",
+   "file": "web/devwebcl.atarionline.pl/cc65",
+   "bytes": 4763,
+   "sha256": "decd52e61ae19eaf48b97073d14a017a76c1e51444facc44b86a575fba694bb3",
+   "retrieved": "2026-12-28T18:47:03Z"
+  },
+  "https://github.com/official-stockfish/networks/raw/master/nn-36f9fbc7c134.nnue": {
+   "url": "https://github.com/official-stockfish/networks/raw/master/nn-36f9fbc7c134.nnue",
+   "file": "web/github.com/official-stockfish__networks__raw__master__nn-36f9fbc7c134.nnue",
+   "bytes": 138360528,
+   "sha256": "36f9fbc7c134e5ab557ab187d80c688d64079380a2994bc875cd9733206df261",
+   "retrieved": "2026-12-28T18:47:09Z"
+  },
+  "https://github.com/gab8192/Obsidian-nets/releases/download/nets/net89perm.bin": {
+   "url": "https://github.com/gab8192/Obsidian-nets/releases/download/nets/net89perm.bin",
+   "file": "web/github.com/gab8192__Obsidian-nets__releases__download__nets__net89perm.bin",
+   "bytes": 30905920,
+   "sha256": "b7aba52339040fd65f66b18e8e84a079f8bad19746a1633a65818ccfec358b8f",
+   "retrieved": "2026-12-28T18:47:04Z"
+  },
+  "https://github.com/jhonnold/berserk-networks/releases/download/networks/berserk-a143ac0f6746.nn": {
+   "url": "https://github.com/jhonnold/berserk-networks/releases/download/networks/berserk-a143ac0f6746.nn",
+   "file": "web/github.com/jhonnold__berserk-networks__releases__download__networks__berserk-a143ac0f6746.nn",
+   "bytes": 45615904,
+   "sha256": "a143ac0f674642841ce0fd735585f6b0545879a2bd93317f9436996eeb04214d",
+   "retrieved": "2026-12-28T18:47:05Z"
+  },
+  "git:https://github.com/jdart1/Fathom": {
+   "url": "https://codeload.github.com/jdart1/Fathom/tar.gz/c9c6fef0dddc05d2e242c183acf5833149ab676d",
+   "file": "github/jdart1__Fathom-c9c6fef0dddc.tar.gz",
+   "bytes": 40563,
+   "sha256": "ba4553045d796f0521a8554ef21bad44b20fd4a7657eb08ff85d17c9f27ff8ac",
+   "retrieved": "2026-12-28T18:47:03Z",
+   "project": "https://github.com/jdart1/Fathom",
+   "commit": "c9c6fef0dddc05d2e242c183acf5833149ab676d",
+   "license": "MIT (LICENSE)"
+  },
+  "git:https://github.com/LeelaChessZero/lczero-common": {
+   "url": "https://codeload.github.com/LeelaChessZero/lczero-common/tar.gz/c47d3683972d9ef293b0c0bc7675f7c2c5ce2274",
+   "file": "github/LeelaChessZero__lczero-common-c47d3683972d.tar.gz",
+   "bytes": 4031,
+   "sha256": "266fc540242ad74dace306e0567ad90fece7879714b4a352fe726a76b6668f65",
+   "retrieved": "2026-12-28T18:47:03Z",
+   "project": "https://github.com/LeelaChessZero/lczero-common",
+   "commit": "c47d3683972d9ef293b0c0bc7675f7c2c5ce2274",
+   "license": "no license file"
+  },
+  "https://www.chessprogramming.org/Crafty": {
+   "url": "https://www.chessprogramming.org/Crafty",
+   "file": "web/www.chessprogramming.org/Crafty",
+   "bytes": 68062,
+   "sha256": "60239156ef59db14f850583c448f285e0ce2ed346b63da4d288fd8b88ab59ef6",
+   "retrieved": "2026-12-28T18:47:23Z"
+  },
+  "https://benlo.com/microchess/Kim-1Microchess.html": {
+   "url": "https://benlo.com/microchess/Kim-1Microchess.html",
+   "file": "web/benlo.com/microchess__Kim-1Microchess.html",
+   "bytes": 87021,
+   "sha256": "fa4758951d9d8591928c0bd149114bbeaa768b67c3944a651992de7d4f0921f8",
+   "retrieved": "2026-12-29"
+  },
+  "git:https://github.com/SebLague/Chess-Challenge": {
+   "url": "https://codeload.github.com/SebLague/Chess-Challenge/tar.gz/859910f51f13c532865e9bf545020db143665dc7",
+   "file": "github/SebLague__Chess-Challenge-859910f51f13.tar.gz",
+   "bytes": 3561816,
+   "sha256": "1131fa02ba92d1000db7adfb5020f2d1815a6cf7f6e5f089d7fd409bd9e34780",
+   "retrieved": "2026-12-30T16:05:24Z",
+   "project": "https://github.com/SebLague/Chess-Challenge",
+   "commit": "859910f51f13c532865e9bf545020db143665dc7",
+   "license": "MIT (LICENSE)"
+  },
+  "https://www.ioccc.org/1992/vern/Makefile": {
+   "url": "https://www.ioccc.org/1992/vern/Makefile",
+   "file": "web/www.ioccc.org/1992__vern__Makefile",
+   "bytes": 3596,
+   "sha256": "04ff2147790eb3f1339655420bcfe4ea8e166850ae485135bdd7000eb80601c7",
+   "retrieved": "2026-12-30T16:05:25Z"
+  },
+  "git:https://github.com/piercehanlon/kanon": {
+   "url": "https://github.com/piercehanlon/kanon/archive/6cb3aa09b1816ca7c222203dfe6dc7c166b950dc.tar.gz",
+   "file": "github/kanon-6cb3aa09b181.tar.gz",
+   "bytes": 71353,
+   "sha256": "7b99f27540c592aa4940dbbe1404c67ba0a6c573396602206393bf0e488bab6e",
+   "retrieved": "2026-12-31T04:00:08Z",
+   "project": "https://github.com/piercehanlon/kanon",
+   "commit": "6cb3aa09b1816ca7c222203dfe6dc7c166b950dc",
+   "license": "MIT (LICENSE)"
+  }
+ }
+}

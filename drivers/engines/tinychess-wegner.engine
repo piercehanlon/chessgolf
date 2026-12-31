@@ -1,0 +1,54 @@
+format = 1
+name = tinychess-wegner
+title = tinychess (Wegner)
+family = c
+connection = text
+source = git:https://github.com/zwegner/tinychess
+sha256 = 8a1ab585c0e7ca0b19088eb45805dbc28f6b100a9cd44aecbec2137f1e99fb9a
+
+count = tinychess.c
+keep = engine
+
+# The source is written in the old form of C, without types for main() and
+# without headers, so the version of the language is named.
+build = gcc -O2 -std=gnu89 -o engine tinychess.c
+# It prints with write(), so no output is held back.
+run = ./engine
+
+color = both
+# Typed moves of both sides are taken while no side is the computer's (main, "O").
+setup = yes
+# The search has a fixed depth (R=4). No time is read.
+clock = no
+
+# The board is eight lines of eight signs, rank 8 first (main, the print loop):
+# 32 times the side plus a sign of "-0.\"21+", which gives "-" for an empty
+# square, capital letters for White and small letters for Black.
+text.board = rows
+text.row = ????????
+text.empty = -
+text.pieces = PNBRQKpnbrqk
+text.king = K k
+text.letters.q = Q q
+text.letters.r = R r
+text.letters.b = B b
+text.letters.n = N n
+
+# A typed move is two squares, such as e2e4 (main reads four signs). A pawn on
+# the last row always becomes a queen (J, "b[E]=5").
+text.type = {from}{to}
+promo.name = no
+# The author's command "G" makes the computer move, and it then keeps answering
+# for that side. His command "C0" sets the computer to neither side again. The
+# program reads at most nine bytes at a time (main, "read(0,t,9)"), so "G" and
+# eight bytes that it ignores are one command, and "C0" is the next one.
+text.go = G........C0
+
+# It prints no words about results. With no move to make, it leaves (main,
+# "exit(s()*y)").
+# Seen: after a computer move the printed board shows pieces that changed sides.
+# Moves typed with no computer side are shown correctly. The first cause is in
+# F(), "k[w+1]=k[w++]", which C gives no meaning: GCC and Clang count w up
+# before they use it on the left. GCC at two levels of optimization, Clang and
+# the settings for signs, wrap-around and aliasing give the same, and the program
+# also reads outside its arrays, so the settings are left as they are.

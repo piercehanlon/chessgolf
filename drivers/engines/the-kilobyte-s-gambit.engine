@@ -1,0 +1,58 @@
+format = 1
+name = the-kilobyte-s-gambit
+title = The Kilobyte's Gambit
+family = web
+source = https://vole.wtf/kilobytes-gambit/
+sha256 = 6480c6d7ec3ff97298cde73ec0b6a5fff75c6733a3256897ef74c33aa85145de
+# The saved page is one file without its real name.
+source-name = index.html
+
+# The user plays White and the script answers for Black (`W`: `if (c === 8) ... Y(3)`).
+color = black
+# The engine: its comment names Oscar Toledo G. and the changes by VOLE.wtf.
+script = index.html 3
+# Data for search sites, not run.
+other-script = index.html 1
+# Marks the page as able to animate.
+other-script = index.html 2
+# A file of the site that is not in the saved copy (jQuery is taken from it).
+other-script = index.html 4
+# The display: clicks, the moving pieces and the pictures on the board. It calls
+# the engine's own functions and chooses no move.
+other-script = index.html 5
+# An empty stand-in for the statistics.
+other-script = index.html 6
+other-script = index.html 7
+keep = index.html
+setup = no
+clock = no
+web.page.black = index.html
+# The page takes jQuery from `/_common/common.js`, a file of the site that is not
+# in the saved copy. The engine script uses none of it; the display script does,
+# and only the display script shows the moves and asks the engine for its answer.
+# This script of ours gives the few calls that it makes. It knows no chess.
+web.helper = jquery-stand-in.js
+# The two clicks a user makes to reach the board: "Next" and "Start Game".
+web.start.1 = header a[href="#help"]
+web.start.2 = #help a[href="#game"]
+# The page takes a click only while the link "Restart Game" is shown
+# (`css('display') !== 'none'`).
+web.ready = #game a[href="#game"]
+# A piece is lifted, slides for 450 ms and is then put down.
+web.settle = 1000
+# Pieces are pictures chosen by `data-p` on a `span` (`placePieces`), and the
+# clicks go to a `div` of the same row (`data-t`, 0 = rank 8) and file.
+web.square = #board span:not([id])[data-t="{row}"][data-l="{file}"]
+web.click = #board div[data-t="{row}"][data-l="{file}"]
+web.read = data-p
+web.empty = 0
+# `I[..]%48`: 1 to 6 are Black's pawn, king, knight, bishop, rook and queen,
+# 9 to 14 are White's.
+web.white = 9 10 11 12 13 14
+web.king = 2 10
+web.letter.q = 6 14
+web.letter.r = 5 13
+web.letter.b = 4 12
+web.letter.n = 3 11
+# The page always makes a queen.
+promo.name = no

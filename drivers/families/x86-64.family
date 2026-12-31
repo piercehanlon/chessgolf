@@ -1,0 +1,28 @@
+format = 1
+name = x86-64
+title = x86-64 machine code for Linux
+
+# Engines written in assembly for the processor, for Linux, without a C library.
+# They speak UCI. Each engine file gives its own build lines, because a flat
+# program and an object file with a linker are built differently.
+connection = uci
+setup = yes
+clock = yes
+
+# The assembler, shown to the build as /tools/nasm.
+tool = nasm
+
+# Small UCI programs often read only a clock and no "movetime". The driver then
+# sends the time of the move as the clock of both sides. Such an engine decides
+# how much of that it uses, usually a small part.
+uci.go = go wtime {movetime} btime {movetime} winc 0 binc 0
+
+# Address space. The engines here use no more than 100 MB of it for tables and
+# stacks.
+memory = 1024
+processes = 16
+
+# A processor without AVX-512: an engine that needs it is started through
+# drivers/x86-64/avx512run.c, with "host = x86-64". This carries out the refused
+# instructions one by one and makes such an engine slower than on a processor
+# with AVX-512, so no strength measured this way is fair.

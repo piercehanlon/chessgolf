@@ -1,0 +1,6 @@
+toledo-chess-ioccc-2005 | game-024 | impossible b4c3 | replayed with our build and without optimization: the same answers, then b4c3 | b4 is a white pawn
+toledo-chess-ioccc-2005 | game-043 | impossible f8c5 | replayed with our build and without optimization: the same answers, then f8c5 | c5 is its own pawn
+toledo-chess-ioccc-2005 | game-074 | impossible h4h3 | replayed with our build and without optimization: the same answers, then h4h3 | h4 is a white pawn
+toledo-chess-ioccc-2005 | game-095 | impossible e4e3 | replayed with our build and without optimization: the same answers, then e4e3 | e4 is a white pawn
+toledo-chess-ioccc-2005 | game-154 | impossible b4b3 | replayed with our build and without optimization: the same answers, then b4b3 | b4 is a white pawn
+toledo-chess-ioccc-2005 | game-156 | illegal e8c8 | replayed with our build and without optimization: the same answers, then e8c8 | its king is in check from the queen on a4

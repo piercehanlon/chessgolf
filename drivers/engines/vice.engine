@@ -1,0 +1,51 @@
+format = 1
+name = vice
+title = Vice
+family = c
+connection = uci
+source = git:https://github.com/bluefeversoft/vice
+sha256 = 18d4bcab05cbad4978bd903792b75cb4e376b88cf9d0391b2990026a2f60395f
+
+# The makefile compiles every .c file of Vice11/src. tinycthread is a thread
+# library that comes with the source, so it counts too.
+count = Vice11/src/attack.c
+count = Vice11/src/bitboards.c
+count = Vice11/src/board.c
+count = Vice11/src/data.c
+count = Vice11/src/defs.h
+count = Vice11/src/evaluate.c
+count = Vice11/src/hashkeys.c
+count = Vice11/src/init.c
+count = Vice11/src/io.c
+count = Vice11/src/makemove.c
+count = Vice11/src/misc.c
+count = Vice11/src/movegen.c
+count = Vice11/src/perft.c
+count = Vice11/src/polybook.c
+count = Vice11/src/polykeys.c
+count = Vice11/src/polykeys.h
+count = Vice11/src/pvtable.c
+count = Vice11/src/search.c
+count = Vice11/src/tinycthread.c
+count = Vice11/src/tinycthread.h
+count = Vice11/src/uci.c
+count = Vice11/src/validate.c
+count = Vice11/src/vice.c
+keep = vice
+
+# The book, performance.bin, is neither counted nor copied: it works without it.
+# The options are those of the makefile. With today's C library, tinycthread.h
+# renames a name that stdlib.h later declares, and the build stops. Reading
+# stdlib.h first avoids that. The file belongs to the standard library.
+free-setting = -include stdlib.h
+build = gcc -include stdlib.h -O2 -Wall -Wextra -pthread -o vice Vice11/src/attack.c Vice11/src/bitboards.c Vice11/src/board.c Vice11/src/data.c Vice11/src/evaluate.c Vice11/src/hashkeys.c Vice11/src/init.c Vice11/src/io.c Vice11/src/makemove.c Vice11/src/misc.c Vice11/src/movegen.c Vice11/src/perft.c Vice11/src/polybook.c Vice11/src/polykeys.c Vice11/src/pvtable.c Vice11/src/search.c Vice11/src/tinycthread.c Vice11/src/uci.c Vice11/src/validate.c Vice11/src/vice.c
+run = ./vice
+
+color = both
+# "position" takes a FEN or the moves of both sides (ParsePosition()).
+setup = yes
+# "go" reads movetime, wtime, btime and the increments (ParseGo()).
+clock = yes
+
+# No ruling words. It prints no result (search.c). It searches with four
+# threads and a table of 256 MB (main()).

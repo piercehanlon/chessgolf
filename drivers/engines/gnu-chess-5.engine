@@ -1,0 +1,83 @@
+format = 1
+name = gnu-chess-5
+title = GNU Chess 5
+family = c
+connection = xboard
+source = https://ftp.gnu.org/gnu/chess/gnuchess-5.08.tar.gz
+sha256 = c4e49e0dec210f5d131a02ff89588b482787cd702a08456791ba9100b4c6ffc0
+
+# gnuchess_SOURCES of src/Makefile.am. lexpgn.c counts and not lexpgn.l, since it
+# is the file that the compiler reads. It comes with the source.
+count = src/atak.c
+count = src/book.c
+count = src/cmd.c
+count = src/epd.c
+count = src/eval.c
+count = src/genmove.c
+count = src/getopt.c
+count = src/getopt1.c
+count = src/hash.c
+count = src/hung.c
+count = src/init.c
+count = src/input.c
+count = src/iterate.c
+count = src/main.c
+count = src/move.c
+count = src/null.c
+count = src/output.c
+count = src/players.c
+count = src/pgn.c
+count = src/ponder.c
+count = src/quiesce.c
+count = src/random.c
+count = src/repeat.c
+count = src/search.c
+count = src/solve.c
+count = src/sort.c
+count = src/swap.c
+count = src/test.c
+count = src/ttable.c
+count = src/util.c
+count = src/common.h
+count = src/book.h
+count = src/eval.h
+count = src/getopt.h
+count = src/inlines.h
+count = src/version.h
+count = src/lexpgn.h
+count = src/lexpgn.c
+keep = gnuchess-bin
+
+# The author builds with "./configure; make". Without configure: the two headers
+# that it writes are made empty, and the version that it would define is given on
+# the command line. The readline library is left out, which the author's option
+# --without-readline does. The book is neither counted nor made: it works without.
+# The version number is text that the program prints, so it counts.
+setting = -DVERSION="5.08"
+# Where the compiler finds config.h.
+free-setting = -Isrc
+# configure writes GCint.h to declare the standard integer types; the same
+# declarations come from the standard library's stdint.h, read first.
+free-setting = -include stdint.h
+# The header common.h defines a variable, which every file that includes it then
+# defines again. Compilers of the program's time merged these; this option does.
+free-setting = -fcommon
+build = touch src/config.h src/GCint.h
+build = gcc -O2 -std=gnu89 -fcommon -Isrc -include stdint.h -DVERSION='"5.08"' -o gnuchess-bin src/atak.c src/book.c src/cmd.c src/epd.c src/eval.c src/genmove.c src/getopt.c src/getopt1.c src/hash.c src/hung.c src/init.c src/input.c src/iterate.c src/main.c src/move.c src/null.c src/output.c src/players.c src/pgn.c src/ponder.c src/quiesce.c src/random.c src/repeat.c src/search.c src/solve.c src/sort.c src/swap.c src/test.c src/ttable.c src/util.c src/lexpgn.c -pthread
+compiler = gcc --version
+run = ./gnuchess-bin xboard
+
+color = both
+# "force" lets both sides be entered, and "setboard" takes a FEN (cmd.c).
+setup = yes
+# It takes "level", "st" and "time" (cmd.c).
+clock = yes
+# The result lines of iterate.c. The engine prints them when it is to move or has
+# moved.
+say.checkmate = 1-0 {computer loses as black}
+say.checkmate = 0-1 {computer loses as white}
+say.checkmate = 0-1 {computer wins as black}
+say.checkmate = 1-0 {computer wins as white}
+say.stalemate = 1/2-1/2 {stalemate}
+say.fifty = 1/2-1/2 {Draw by 50 move rule}
+say.repetition = 1/2-1/2 {Draw by 3-fold repetion}

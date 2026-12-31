@@ -1,0 +1,40 @@
+super-micro-chess | birdie-castle-few-black-short-4 | stopped fault: refused f5e6 | asked again: refused f5e6 | legal, but this engine never makes the double step that comes before it
+super-micro-chess | extra position 0, every legal move allows mate at once | no move, legal g2g3 | asked again from a fresh start: no move | position startpos moves g1f3 c7c5 h2h3 d7d5 f3h2 f7f5 f2f3 e7e5 h2g4 f5g4 b2b3 d8h4
+super-micro-chess | extra position 1, every legal move allows mate at once | no move, legal e8d8 | asked again from a fresh start: no move | position startpos moves e2e4 h7h6 d2d4 b8a6 c2c3 e7e6 g1f3 f8b4 c3b4 f7f6 b4b5 b7b6 b5a6 h6h5 e4e5 d7d6 f3h4 d6d5 h4g6 h8h6 c1h6 c7c6 h6g7 a8b8 d1h5 c6c5 e5f6 d8c7 g6e5 c7f7 h5f7
+super-micro-chess | extra position 2, every legal move allows mate at once | no move, legal b2b3 b2a1 | asked again from a fresh start: no move | position startpos moves g1f3 g8f6 f3g5 b8c6 b2b3 d7d5 h2h4 e7e5 g2g4 c8g4 h1h2 e8d7 e2e3 g4d1 f2f4 d1c2 a2a3 e5f4 b1c3 f4e3 f1d3 c2d3 c1b2 e3d2 e1d2 c6e5 c3d1 d5d4 h4h5 d7d6 a1b1 d3b1 g5f3 e5f3 d2c1 f3h2 b2c3 d4c3 d1f2 c3c2 b3b4 f6h5 f2h1 d8g5 c1b2 c2c1q
+super-micro-chess | extra position 3, every legal move allows mate at once | no move, legal b2b3 b2b1 | asked again from a fresh start: no move | position startpos moves e2e4 a7a5 b1a3 d7d5 g2g4 d5e4 d2d4 c7c5 f2f4 d8d4 f1d3 e4d3 b2b4 a5b4 c2c4 b4a3 e1d2 d4f4 d2e1 f4e4 g1e2 e4h1 e1d2 h1d1 d2d1 c8g4 c1a3 a8a3 a1b1 g4e2 d1c1 a3a2 b1b7 d3d2 c1b1 a2a8 b7b4 d2d1q b1b2 d1d2
+super-micro-chess | extra position 4, every legal move allows mate at once | no move, legal f1d3 | asked again from a fresh start: no move | position startpos moves e2e4 g8f6 b1a3 f6e4 g2g4 d7d5 c2c3 e7e5 d2d3 f8a3 e1e2 c8g4 e2e3 a3c5 d3d4 d8g5 e3d3 e4f2 d3c2 g4d1 c2b1 g5f5
+super-micro-chess | extra position 5, every legal move allows mate at once | no move, legal g2g3 | asked again from a fresh start: no move | position startpos moves b2b3 d7d5 f2f3 e7e5 h2h3 d8h4
+super-micro-chess | extra position 6, every legal move allows mate at once | no move, legal d5d4 g5g4 | asked again from a fresh start: no move | position startpos moves a2a3 g7g5 a3a4 g8h6 a4a5 b7b5 a5a6 b8c6 b2b3 e7e5 c2c3 d8e7 c3c4 d7d6 c4b5 h8g8 b5c6 c8a6 a1a6 e8c8 a6a7 g8g6 a7b7 h6g4 b7a7 f8g7 a7a6 d8f8 a6a7 g4h6 a7b7 g7f6 b7a7 h6g8 a7b7 g6h6 b7a7 c8b8 a7b7 b8c8 b7a7 h6h5 a7b7 h7h6 b7a7 d6d5 c1a3 e7d7 c6d7 c8d7 a3f8 e5e4 e2e3 d7c6 d1h5 c6b6 a7a4 f6d8 h5f7 g8e7 f8e7 c7c6 e7d8 b6c5 d8c7 h6h5 f7h5
+super-micro-chess | extra position 7, every legal move allows mate at once | no move, legal g5h5 | asked again from a fresh start: no move | position startpos moves e2e3 e7e5 e1e2 c7c5 e2f3 d8f6 f3g4 f6f2 h2h3 f7f5 g4g5 f8e7
+super-micro-chess | extra position 8, every legal move allows mate at once | no move, legal c8c7 | asked again from a fresh start: no move | position startpos moves e2e4 d7d6 d2d4 c7c5 d4c5 f7f6 c5d6 a7a5 b1c3 c8f5 e4f5 d8d6 d1h5 e8d7 c1e3 d6c6 e1c1 c6d5 d1d5 d7c8 h5e8
+super-micro-chess | extra position 9, every legal move allows mate at once | no move, legal d2e1 | asked again from a fresh start: no move | position startpos moves h2h3 e7e5 h1h2 d7d5 h2h1 c8f5 g2g3 b8c6 e2e3 f8c5 d2d3 g8f6 d1f3 d8d7 b1c3 c6b4 f3d1 e8g8 e3e4 d5e4 c3a4 d7a4 d1h5 f6h5 a2a3 b4c2 e1d2 c2a1 h3h4 a4c2
+super-micro-chess | extra position 10, every legal move allows mate at once | no move, legal e7d6 | asked again from a fresh start: no move | position startpos moves g1f3 f7f6 b1c3 h7h6 e2e3 e7e6 f3h4 f8c5 d1h5 g7g6 h4g6 b8c6 g6e5 e8e7 h5f7
+super-micro-chess | extra position 11, every legal move allows mate at once | no move, legal a3c2 | asked again from a fresh start: no move | position startpos moves c2c3 e7e5 b1a3 b8c6 d1a4 d7d5 h2h3 c8d7 a4d4 e5d4 f2f3 d8h4 e1d1 h4f2 e2e3 f2f1 d1c2 d7f5 c2b3 f1d1
+super-micro-chess | extra position 12, every legal move allows mate at once | no move, legal g2g3 | asked again from a fresh start: no move | position startpos moves c2c3 e7e5 h2h4 d7d5 f2f3 f8e7 a2a3 e7h4 h1h4 d8h4
+super-micro-chess | birdie-mate-next-white-1 | stopped  | asked again: 'nothing' | not legal; 1 legal moves here
+    position startpos moves g1f3 c7c5 h2h3 d7d5 f3h2 f7f5 f2f3 e7e5 h2g4 f5g4 b2b3 d8h4
+super-micro-chess | birdie-mate-next-black-1 | stopped  | asked again: 'nothing' | not legal; 1 legal moves here
+    position startpos moves e2e4 h7h6 d2d4 b8a6 c2c3 e7e6 g1f3 f8b4 c3b4 f7f6 b4b5 b7b6 b5a6 h6h5 e4e5 d7d6 f3h4 d6d5 h4g6 h8h6 c1h6 c7c6 h6g7 a8b8 d1h5 c6c5 e5f6 d8c7 g6e5 c7f7 h5f7
+super-micro-chess | birdie-mate-next-white-2 | stopped  | asked again: 'nothing' | not legal; 2 legal moves here
+    position startpos moves g1f3 g8f6 f3g5 b8c6 b2b3 d7d5 h2h4 e7e5 g2g4 c8g4 h1h2 e8d7 e2e3 g4d1 f2f4 d1c2 a2a3 e5f4 b1c3 f4e3 f1d3 c2d3 c1b2 e3d2 e1d2 c6e5 c3d1 d5d4 h4h5 d7d6 a1b1 d3b1 g5f3 e5f3 d2c1 f3h2 b2c3 d4c3 d1f2 c3c2 b3b4 f6h5 f2h1 d8g5 c1b2 c2c1q
+super-micro-chess | birdie-mate-next-white-3 | stopped  | asked again: 'nothing' | not legal; 2 legal moves here
+    position startpos moves e2e4 a7a5 b1a3 d7d5 g2g4 d5e4 d2d4 c7c5 f2f4 d8d4 f1d3 e4d3 b2b4 a5b4 c2c4 b4a3 e1d2 d4f4 d2e1 f4e4 g1e2 e4h1 e1d2 h1d1 d2d1 c8g4 c1a3 a8a3 a1b1 g4e2 d1c1 a3a2 b1b7 d3d2 c1b1 a2a8 b7b4 d2d1q b1b2 d1d2
+super-micro-chess | birdie-mate-next-white-4 | stopped  | asked again: 'nothing' | not legal; 1 legal moves here
+    position startpos moves e2e4 g8f6 b1a3 f6e4 g2g4 d7d5 c2c3 e7e5 d2d3 f8a3 e1e2 c8g4 e2e3 a3c5 d3d4 d8g5 e3d3 e4f2 d3c2 g4d1 c2b1 g5f5
+super-micro-chess | birdie-mate-next-white-7 | stopped  | asked again: 'nothing' | not legal; 1 legal moves here
+    position startpos moves b2b3 d7d5 f2f3 e7e5 h2h3 d8h4
+super-micro-chess | birdie-mate-next-black-4 | stopped  | asked again: 'nothing' | not legal; 2 legal moves here
+    position startpos moves a2a3 g7g5 a3a4 g8h6 a4a5 b7b5 a5a6 b8c6 b2b3 e7e5 c2c3 d8e7 c3c4 d7d6 c4b5 h8g8 b5c6 c8a6 a1a6 e8c8 a6a7 g8g6 a7b7 h6g4 b7a7 f8g7 a7a6 d8f8 a6a7 g4h6 a7b7 g7f6 b7a7 h6g8 a7b7 g6h6 b7a7 c8b8 a7b7 b8c8 b7a7 h6h5 a7b7 h7h6 b7a7 d6d5 c1a3 e7d7 c6d7 c8d7 a3f8 e5e4 e2e3 d7c6 d1h5 c6b6 a7a4 f6d8 h5f7 g8e7 f8e7 c7c6 e7d8 b6c5 d8c7 h6h5 f7h5
+super-micro-chess | birdie-mate-next-white-9 | stopped  | asked again: 'nothing' | not legal; 1 legal moves here
+    position startpos moves e2e3 e7e5 e1e2 c7c5 e2f3 d8f6 f3g4 f6f2 h2h3 f7f5 g4g5 f8e7
+super-micro-chess | birdie-mate-next-black-6 | stopped  | asked again: 'nothing' | not legal; 1 legal moves here
+    position startpos moves e2e4 d7d6 d2d4 c7c5 d4c5 f7f6 c5d6 a7a5 b1c3 c8f5 e4f5 d8d6 d1h5 e8d7 c1e3 d6c6 e1c1 c6d5 d1d5 d7c8 h5e8
+super-micro-chess | birdie-mate-next-white-13 | stopped  | asked again: 'nothing' | not legal; 1 legal moves here
+    position startpos moves h2h3 e7e5 h1h2 d7d5 h2h1 c8f5 g2g3 b8c6 e2e3 f8c5 d2d3 g8f6 d1f3 d8d7 b1c3 c6b4 f3d1 e8g8 e3e4 d5e4 c3a4 d7a4 d1h5 f6h5 a2a3 b4c2 e1d2 c2a1 h3h4 a4c2
+super-micro-chess | birdie-mate-next-black-7 | stopped  | asked again: 'nothing' | not legal; 1 legal moves here
+    position startpos moves g1f3 f7f6 b1c3 h7h6 e2e3 e7e6 f3h4 f8c5 d1h5 g7g6 h4g6 b8c6 g6e5 e8e7 h5f7
+super-micro-chess | birdie-mate-next-white-14 | stopped  | asked again: 'nothing' | not legal; 1 legal moves here
+    position startpos moves c2c3 e7e5 b1a3 b8c6 d1a4 d7d5 h2h3 c8d7 a4d4 e5d4 f2f3 d8h4 e1d1 h4f2 e2e3 f2f1 d1c2 d7f5 c2b3 f1d1
+super-micro-chess | birdie-mate-next-white-16 | stopped  | asked again: 'nothing' | not legal; 1 legal moves here
+    position startpos moves c2c3 e7e5 h2h4 d7d5 f2f3 f8e7 a2a3 e7h4 h1h4 d8h4

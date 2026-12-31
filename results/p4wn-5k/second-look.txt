@@ -1,0 +1,13 @@
+p4wn-5k | game-043 | after the end h7h8 | asked again: 'h7h8', three times | checkmate; the king stays on the line of the rook
+    The engine plays at random at the start, so the game cannot be replayed. Its own script was given the recorded moves without its page, and then asked again (p4wn_mate.js).
+    . . . . . . . .
+    . . . . . K . k
+    . . B . . . . .
+    . . . . . . . .
+    . . . . . . . .
+    N . . . . . . R
+    . . N . . . . .
+    . . . . . . . .
+    side 8 game over flag 0 its answer h7h8 score -1008
+    side 8 game over flag 0 its answer h7h8 score -1008
+    side 8 game over flag 0 its answer h7h8 score -1008

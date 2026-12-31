@@ -1,0 +1,26 @@
+format = 1
+name = chal
+title = Chal
+family = c
+connection = uci
+source = git:https://github.com/nogiator/c_chess_engine
+sha256 = 9c0ccf393cb6df2b8eb859a2866c8d36601111972a07d6ce4de1ce99262fb178
+
+count = src/chal.c
+keep = chal
+
+# The author's Makefile: gcc with -O2 and -std=gnu99, linked with the math
+# library. Its -DVERSION only sets a text that src/chal.c does not use.
+build = gcc -O2 -std=gnu99 -o chal src/chal.c -lm
+run = ./chal
+
+color = both
+# "position" takes a FEN or the moves of both sides (uci_loop()).
+setup = yes
+clock = yes
+# "go" reads depth, wtime, btime, winc, binc and movestogo but not movetime
+# (uci_loop()). With only a movetime it searches without a time limit, so the
+# time is given as the clock of one move.
+uci.go = go wtime {movetime} btime {movetime} movestogo 1
+
+# No ruling words. With no legal move it answers "bestmove 0000" (search_root()).

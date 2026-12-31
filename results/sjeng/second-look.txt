@@ -1,0 +1,10 @@
+sjeng | eagle-repetition-castling-rights | stopped wrong ruling: repetition | asked again: '(none)' | not legal; 29 legal moves here
+    position startpos moves e2e4 e7e5 e1e2 e8e7 e2e1 e7e8 e1e2 e8e7 e2e1 e7e8
+sjeng | eagle-repetition-castling-rook | stopped wrong ruling: repetition | asked again: '(none)' | not legal; 20 legal moves here
+    position startpos moves h2h4 h7h5 h1h2 h8h7 h2h1 h7h8 h1h2 h8h7 h2h1 h7h8
+sjeng | eagle-repetition-castling-one-side | stopped wrong ruling: repetition | asked again: '(none)' | not legal; 22 legal moves here
+    position startpos moves g1f3 b8c6 h1g1 g8f6 g1h1 c6b8 h1g1 h8g8 g1h1 g8h8 h1g1 h8g8 g1h1 g8h8
+sjeng | eagle-repetition-en-passant-legal-white | stopped wrong ruling: repetition | asked again: '(none)' | not legal; 30 legal moves here
+    position startpos moves e2e4 a7a6 e4e5 d7d5 f1c4 g8h6 c4f1 h6g8 f1c4 g8h6 c4f1 h6g8
+sjeng | eagle-repetition-en-passant-legal-black | stopped wrong ruling: repetition | asked again: '(none)' | not legal; 29 legal moves here
+    position startpos moves h2h3 d7d5 a2a3 d5d4 e2e4 c8f5 f1a6 f5c8 a6f1 c8f5 f1a6 f5c8 a6f1

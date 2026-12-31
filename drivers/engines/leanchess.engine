@@ -1,0 +1,45 @@
+format = 1
+name = leanchess
+title = LeanChess
+family = x86-16
+source = git:https://github.com/leanchess/leanchess
+sha256 = 0644cd8d5f926d9ce06435b9d3538ee9b66afd55368cd5f33ff665f94811e756
+
+# Dmitry Shechtman's DOS program, "Barebone" edition (leanchess.github.io, table
+# of editions: the ASM link of DOS Barebone is master/LC.ASM). The author builds
+# it with TASM and TLINK (README.md), which we do not have.
+count = LC.ASM
+keep = lc.com
+keep = host/pc16.py
+tool = unicorn
+tool = nasm
+# host/tasm.inc is ours: nasm macros for the TASM directives of the file
+# (offset, xlat, .model, .186, code, assume, end). It emits no code and only
+# lets another assembler read the same language, so it is not counted. The
+# result is 448 bytes: 292 of code and tables (the author lists 288) and the 156
+# zero bytes of "db 156 dup(?)", which TASM leaves out.
+free-setting = -p host/tasm.inc
+build = /tools/nasm/usr/bin/nasm -f bin -p host/tasm.inc LC.ASM -o lc.com
+
+# It writes its board with int 21h AH=09h as one string, with tabs, on a 40
+# column screen (main_loop and disp_loop). An empty square is a zero byte, which
+# zero= shows as a point.
+run = env PYTHONPATH=/tools/unicorn/usr/lib/python3/dist-packages LD_LIBRARY_PATH=/tools/unicorn/usr/lib/x86_64-linux-gnu python3 -B host/pc16.py file=lc.com mode=com zero=.
+
+# The player is White. The computer plays Black after each typed move (play:
+# read two squares, then move_sub twice) and prints no board between the two
+# (website: "LeanChess always plays black").
+color = black
+setup = no
+
+# No pawn promotion (website, "How Lean is It?").
+promo.name = no
+
+# Four characters, not checked (read_sub).
+text.type = {from}{to}
+
+# Each rank stands after 16 blanks on a line of its own.
+text.row = *????????
+# A bishop is shown as O (disp_piece; website, "Why Os for Bishops?").
+text.pieces = PNORQKpnorqk
+text.letters.b = O o

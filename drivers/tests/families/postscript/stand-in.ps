@@ -1,0 +1,16 @@
+%!
+% A stand-in that knows no chess. It reads typed lines and prints set answers.
+% HOW comes from the command line: -sHOW=ok, illegal, wrong-ruling, silence,
+% crash or flood.
+/line 128 string def
+{
+    (>) print flush
+    (%lineedit) (r) file line readline
+    % At the end of the input, opening %lineedit fails and the program ends.
+    pop pop
+    HOW (ok) eq { (move e7e5) = flush } if
+    HOW (illegal) eq { (move a1a8) = flush } if
+    HOW (wrong-ruling) eq { (black check mate) = (move e7e5) = flush } if
+    HOW (crash) eq { stand_in_crash } if
+    HOW (flood) eq { { (flood) = } loop } if
+} loop

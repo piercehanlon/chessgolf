@@ -1,0 +1,4 @@
+super-micro-chess-for-dos-simple-rules ILLEGAL OR UNCLEAR: 3 | game: 1316 legal moves, 0 without a move, 0 asked after the end; par: 1 legal moves, 0 without a move, 0 asked after the end
+    game-028 f2e1q illegal
+    game-034 g2e4 illegal
+    game-058 d1h1 illegal

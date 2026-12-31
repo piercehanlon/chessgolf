@@ -1,0 +1,68 @@
+format = 1
+name = pulse
+title = Pulse
+family = cpp
+source = git:https://github.com/fluxroot/pulse
+sha256 = da6e19ae7c55a426f90bc9ab959a75f1e41be33cfba1d4be64a5557b7eec48c0
+
+# The C++ program of the download, that is, every file that
+# pulse-cpp/src/CMakeLists.txt compiles and every header that they include.
+# threadpool.h is included by a test only. The Java, Kotlin and Go programs are
+# other programs.
+count = pulse-cpp/src/main.cpp
+count = pulse-cpp/src/bitboard.cpp
+count = pulse-cpp/src/evaluation.cpp
+count = pulse-cpp/src/notation.cpp
+count = pulse-cpp/src/movegenerator.cpp
+count = pulse-cpp/src/movelist.cpp
+count = pulse-cpp/src/perft.cpp
+count = pulse-cpp/src/position.cpp
+count = pulse-cpp/src/pulse.cpp
+count = pulse-cpp/src/search.cpp
+count = pulse-cpp/src/model/castling.cpp
+count = pulse-cpp/src/model/color.cpp
+count = pulse-cpp/src/model/file.cpp
+count = pulse-cpp/src/model/move.cpp
+count = pulse-cpp/src/model/piece.cpp
+count = pulse-cpp/src/model/piecetype.cpp
+count = pulse-cpp/src/model/rank.cpp
+count = pulse-cpp/src/model/square.cpp
+count = pulse-cpp/src/model/value.cpp
+count = pulse-cpp/src/bitboard.h
+count = pulse-cpp/src/evaluation.h
+count = pulse-cpp/src/model/castling.h
+count = pulse-cpp/src/model/castlingtype.h
+count = pulse-cpp/src/model/color.h
+count = pulse-cpp/src/model/depth.h
+count = pulse-cpp/src/model/file.h
+count = pulse-cpp/src/model/move.h
+count = pulse-cpp/src/model/movetype.h
+count = pulse-cpp/src/model/piece.h
+count = pulse-cpp/src/model/piecetype.h
+count = pulse-cpp/src/model/rank.h
+count = pulse-cpp/src/model/square.h
+count = pulse-cpp/src/model/value.h
+count = pulse-cpp/src/movegenerator.h
+count = pulse-cpp/src/movelist.h
+count = pulse-cpp/src/notation.h
+count = pulse-cpp/src/perft.h
+count = pulse-cpp/src/position.h
+count = pulse-cpp/src/protocol.h
+count = pulse-cpp/src/pulse.h
+count = pulse-cpp/src/search.h
+keep = engine
+
+# The language version and the Release options of the CMake files.
+# The sources have no assert, so NDEBUG changes nothing.
+free-setting = -DNDEBUG
+# protocol.h uses uint64_t without including <cstdint>, which GCC 15 no longer
+# brings in by itself. We add the standard header on the command line and count
+# the words.
+setting = -include cstdint
+build = g++ -std=c++17 -O3 -DNDEBUG -pthread -include cstdint -o engine pulse-cpp/src/main.cpp pulse-cpp/src/bitboard.cpp pulse-cpp/src/evaluation.cpp pulse-cpp/src/notation.cpp pulse-cpp/src/movegenerator.cpp pulse-cpp/src/movelist.cpp pulse-cpp/src/perft.cpp pulse-cpp/src/position.cpp pulse-cpp/src/pulse.cpp pulse-cpp/src/search.cpp pulse-cpp/src/model/castling.cpp pulse-cpp/src/model/color.cpp pulse-cpp/src/model/file.cpp pulse-cpp/src/model/move.cpp pulse-cpp/src/model/piece.cpp pulse-cpp/src/model/piecetype.cpp pulse-cpp/src/model/rank.cpp pulse-cpp/src/model/square.cpp pulse-cpp/src/model/value.cpp
+
+color = both
+
+# Without a legal move it prints "bestmove nomove" (sendBestMove in
+# pulse-cpp/src/pulse.cpp). No document or comment explains the word, so it is
+# not translated.

@@ -1,0 +1,62 @@
+format = 1
+name = boychesser
+title = Boychesser
+family = csharp
+# The bot is one file of the contest's results repository. It is given the legal moves by
+# the contest framework, so the engine is the bot together with the framework's chess code,
+# which is taken from the framework's own repository into the folder fw/.
+source = git:https://github.com/SebLague/Tiny-Chess-Bot-Challenge-Results
+sha256 = 8e83c16afcc3655ba3f50cb8940bf47f8a9e0e3015956e947a2e4a7373e4531f
+more-source = git:https://github.com/SebLague/Chess-Challenge 1131fa02ba92d1000db7adfb5020f2d1815a6cf7f6e5f089d7fd409bd9e34780 fw
+
+# The bot: Bot_614 in BotMetaData.json, by MinusKelvin, Analog Hors and others.
+count = Bots/Bot_614.cs
+
+# The framework's chess code: what the bot sees (API/), the board, move generation and the
+# files these need to compile. MoveGenerator.cs and Result/ are used by Board.cs, MoveUtility.cs
+# and Arbiter.cs. The window, the drawing, the match runner, the token counter and the PGN
+# files are not needed and not copied.
+count = fw/Chess-Challenge/src/API/BitboardHelper.cs
+count = fw/Chess-Challenge/src/API/Board.cs
+count = fw/Chess-Challenge/src/API/IChessBot.cs
+count = fw/Chess-Challenge/src/API/Move.cs
+count = fw/Chess-Challenge/src/API/Piece.cs
+count = fw/Chess-Challenge/src/API/PieceList.cs
+count = fw/Chess-Challenge/src/API/PieceType.cs
+count = fw/Chess-Challenge/src/API/Square.cs
+count = fw/Chess-Challenge/src/API/Timer.cs
+count = fw/Chess-Challenge/src/Framework/Application/Helpers/API Helpers/APIMoveGen.cs
+count = fw/Chess-Challenge/src/Framework/Application/Helpers/API Helpers/BitboardDebugState.cs
+count = fw/Chess-Challenge/src/Framework/Application/Helpers/API Helpers/MoveHelper.cs
+count = fw/Chess-Challenge/src/Framework/Chess/Board/Board.cs
+count = fw/Chess-Challenge/src/Framework/Chess/Board/Coord.cs
+count = fw/Chess-Challenge/src/Framework/Chess/Board/GameState.cs
+count = fw/Chess-Challenge/src/Framework/Chess/Board/Move.cs
+count = fw/Chess-Challenge/src/Framework/Chess/Board/PieceHelper.cs
+count = fw/Chess-Challenge/src/Framework/Chess/Board/PieceList.cs
+count = fw/Chess-Challenge/src/Framework/Chess/Board/RepetitionTable.cs
+count = fw/Chess-Challenge/src/Framework/Chess/Board/Zobrist.cs
+count = fw/Chess-Challenge/src/Framework/Chess/Helpers/BoardHelper.cs
+count = fw/Chess-Challenge/src/Framework/Chess/Helpers/FenUtility.cs
+count = fw/Chess-Challenge/src/Framework/Chess/Helpers/MoveUtility.cs
+count = fw/Chess-Challenge/src/Framework/Chess/Move Generation/Bitboards/BitBoardUtility.cs
+count = fw/Chess-Challenge/src/Framework/Chess/Move Generation/Bitboards/Bits.cs
+count = fw/Chess-Challenge/src/Framework/Chess/Move Generation/Magics/Magic.cs
+count = fw/Chess-Challenge/src/Framework/Chess/Move Generation/Magics/MagicHelper.cs
+count = fw/Chess-Challenge/src/Framework/Chess/Move Generation/Magics/PrecomputedMagics.cs
+count = fw/Chess-Challenge/src/Framework/Chess/Move Generation/MoveGenerator.cs
+count = fw/Chess-Challenge/src/Framework/Chess/Move Generation/PrecomputedMoveData.cs
+count = fw/Chess-Challenge/src/Framework/Chess/Result/Arbiter.cs
+count = fw/Chess-Challenge/src/Framework/Chess/Result/GameResult.cs
+
+# Our UCI host and project file, which hold no chess (drivers/csharp-bot/Host.cs). The
+# framework has no UCI program of its own. It gives the bot the time for a move as its clock.
+host = csharp-bot
+keep = out/engine.dll
+keep = out/engine.runtimeconfig.json
+
+# A release build without a network and without packages. The two GC settings keep the compiler
+# within the address space that build.py allows.
+build = env DOTNET_CLI_HOME=/tmp DOTNET_CLI_TELEMETRY_OPTOUT=1 DOTNET_NOLOGO=1 DOTNET_GENERATE_ASPNET_CERTIFICATE=false DOTNET_EnableWriteXorExecute=0 DOTNET_GCHeapHardLimit=0x10000000 DOTNET_GCRegionRange=0x20000000 DOTNET_PROCESSOR_COUNT=2 NUGET_PACKAGES=/tmp/nuget NUGET_SCRATCH=/tmp/nuget-scratch MSBUILDDISABLENODEREUSE=1 /tools/dotnet-9.0.321/dotnet build -c Release -m:1 -p:UseSharedCompilation=false --disable-build-servers -o out host/Host.csproj
+
+color = both

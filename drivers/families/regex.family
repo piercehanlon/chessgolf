@@ -1,0 +1,11 @@
+format = 1
+name = regex
+title = Regular expressions
+
+# An engine that is a list of replacements, applied by a small program in a
+# language that has regular expressions. It reads typed lines and prints its
+# board. Such lists are large, and each turn runs through the whole list. The
+# engine file gives the run line, the form of a typed move and the board.
+connection = text
+memory = 1024
+processes = 16

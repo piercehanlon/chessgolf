@@ -1,0 +1,25 @@
+format = 1
+name = kanon
+title = kanon-e-807
+connection = text
+source = kanon.c
+sha256 = 7f63814a56e31b650e56b1a4fe2d835f8bc0dfd55ef7a3bfd86b8b0bdd1d765b
+count = kanon.c
+keep = kanon
+# Seen: builds without errors.
+build = gcc -std=gnu89 -O2 -w -o kanon kanon.c
+run = ./kanon
+color = both
+setup = yes
+clock = no
+memory = 256
+processes = 16
+# It keeps the board itself and gets only the moves. An empty line makes it move.
+text.type = {from}{to}{promo}
+text.go =
+text.move = *{move}
+# "=" stands for a draw and "#" for checkmate. A draw by repetition or 50 moves
+# comes with the move on the same line, as in "=e2e4".
+sign.checkmate = #
+say.stalemate = =*
+sign.stalemate = =

@@ -1,0 +1,11 @@
+format = 1
+name = java-stand-in
+title = Java stand-in
+family = java
+
+# A second program on the java profile: only what differs is here.
+run = java -Xms16m -Xmx64m -Xss16m -jar play.jar 320 320 rnbqkbnr pppppppp ........ ........ ........ ........ PPPPPPPP RNBQKBNR how={how}
+
+color = black
+keep = play.jar
+say.checkmate = status: checkmate

@@ -1,0 +1,93 @@
+format = 1
+name = sjaakii
+title = SjaakII
+family = cpp
+source = http://www.eglebbk.dds.nl/program/download/sjaakii-1.4.1-src.tar.gz
+sha256 = acd4e76b3f31d19fe83d39a8eb652b11c47b189ff5f9dc4daaeea631dde492d1
+
+# The files of cmake/FileList.cmake and src/xboard.cc, with every header they
+# include. variants.txt is not counted or copied: we set no data folder, and
+# standard chess is built in (include/variants.h). The test suite header is
+# counted because src/xboard.cc includes it.
+count = include/aligned_malloc.h
+count = include/ansi.h
+count = include/assert.h
+count = include/betza_string.h
+count = include/bitboard.h
+count = include/bits128.h
+count = include/bits32.h
+count = include/bits64.h
+count = include/bits.h
+count = include/board.h
+count = include/board_rules.h
+count = include/bool.h
+count = include/cfgpath.h
+count = include/chase.h
+count = include/compilerdef.h
+count = include/evalhash.h
+count = include/eval_param.h
+count = include/eval_types.h
+count = include/evaluate.h
+count = include/fen.h
+count = include/game.h
+count = include/genrand.h
+count = include/hashkey.h
+count = include/hashtable.h
+count = include/history.h
+count = include/keypressed.h
+count = include/killer.h
+count = include/mate.h
+count = include/moveflag.h
+count = include/movegen.h
+count = include/move.h
+count = include/movelist.h
+count = include/movestring.h
+count = include/piece_rules.h
+count = include/pieces.h
+count = include/piece_types.h
+count = include/prefetch.h
+count = include/pst.h
+count = include/san.h
+count = include/score.h
+count = include/search.h
+count = include/see.h
+count = include/sjaak.h
+count = include/softexp.h
+count = include/squares.h
+count = include/test_suite.h
+count = include/timer.h
+count = include/variants.h
+count = include/xstring.h
+count = src/eval/pst.cc
+count = src/hash/evalhash.c
+count = src/hash/hashkey.c
+count = src/hash/hashtable.c
+count = src/misc/aligned_malloc.c
+count = src/misc/ansi.c
+count = src/misc/cfgpath.c
+count = src/misc/genrand.c
+count = src/misc/keypressed.c
+count = src/misc/snprintf.c
+count = src/misc/softexp.c
+count = src/rules/game.cc
+count = src/rules/move.cc
+count = src/rules/san.cc
+count = src/rules/squares.cc
+count = src/timer/timer.c
+count = src/xboard.cc
+keep = sjaakii
+
+# The optimization of cmake's WANT_OPT, with the processor level that has the
+# SSE 4.2 of WANT_SSE42. The C files are compiled as C, as cmake does. The
+# version string and the data folder that cmake defines are left out.
+build = gcc -O3 -march=x86-64-v2 -Iinclude -c src/hash/evalhash.c src/hash/hashkey.c src/hash/hashtable.c src/misc/aligned_malloc.c src/misc/ansi.c src/misc/cfgpath.c src/misc/genrand.c src/misc/keypressed.c src/misc/snprintf.c src/misc/softexp.c src/timer/timer.c 
+build = g++ -O3 -march=x86-64-v2 -Iinclude -o sjaakii src/eval/pst.cc src/rules/game.cc src/rules/move.cc src/rules/san.cc src/rules/squares.cc src/xboard.cc  evalhash.o hashkey.o hashtable.o aligned_malloc.o ansi.o cfgpath.o genrand.o keypressed.o snprintf.o softexp.o timer.o  -lm
+# Where the include files are.
+free-setting = -Iinclude
+compiler = g++ --version
+# -uci is the author's switch for the UCI protocol, read in main of src/xboard.cc.
+# In a position without a legal move it goes on thinking until it is told to
+# stop, and then answers "bestmove" with no move. That is the engine.
+run = ./sjaakii -uci
+
+color = both

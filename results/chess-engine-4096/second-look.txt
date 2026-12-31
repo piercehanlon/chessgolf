@@ -1,0 +1,10 @@
+chess-engine-4096 | eagle-checkmate-fools-white | after the end a1a1 | asked again: 'a1a1' | the game is over here
+    position fen rnb1kbnr/pppp1ppp/8/4p3/6Pq/5P2/PPPPP2P/RNBQKBNR w KQkq - 1 3
+chess-engine-4096 | eagle-checkmate-scholars-black | after the end a1a1 | asked again: 'a1a1' | the game is over here
+    position fen r1bqkb1r/pppp1Qpp/2n2n2/4p3/2B1P3/8/PPPP1PPP/RNB1K1NR b KQkq - 0 4
+chess-engine-4096 | eagle-checkmate-smothered-black | after the end a1a1 | asked again: 'a1a1' | the game is over here
+    position fen r1bqkb1r/pp1npppp/2pN1n2/8/3P4/8/PPP1QPPP/R1B1KBNR b KQkq - 4 6
+chess-engine-4096 | eagle-checkmate-knight-white | after the end a1a1 | asked again: 'a1a1' | the game is over here
+    position fen r1bqkbnr/pppp1ppp/8/4p3/4P3/2N2nP1/PPPPNP1P/R1BQKB1R w KQkq - 1 5
+chess-engine-4096 | eagle-checkmate-legal-black | after the end a1a1 | asked again: 'a1a1' | the game is over here
+    position fen rn1q1bnr/ppp1kB1p/3p2p1/3NN3/4P3/8/PPPP1PPP/R1BbK2R b KQ - 2 7

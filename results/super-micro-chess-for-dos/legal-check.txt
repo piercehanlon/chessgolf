@@ -1,0 +1,1 @@
+super-micro-chess-for-dos no illegal move. 0 | game: 2246 legal moves, 0 without a move, 0 asked after the end; par: 2 legal moves, 0 without a move, 0 asked after the end

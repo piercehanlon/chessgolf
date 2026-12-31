@@ -1,0 +1,14 @@
+format = 1
+name = lua-stand-in
+title = Lua stand-in
+family = lua
+
+run = stdbuf -oL /tools/lua51/usr/bin/lua5.1 stand-in.lua {how}
+
+color = black
+setup = no
+clock = no
+text.type = {from}{to}
+text.prompt = Your move:*
+text.move = My move:*{move}
+say.black-wins = You lost

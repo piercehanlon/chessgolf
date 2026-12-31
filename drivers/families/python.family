@@ -1,0 +1,9 @@
+format = 1
+name = python
+title = Python
+
+# Python engines usually speak UCI. Only the standard library is there, and
+# the sandbox sets PYTHONUNBUFFERED. The engine file gives the run line.
+connection = uci
+memory = 1024
+processes = 64

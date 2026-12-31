@@ -1,0 +1,11 @@
+toledo-picochess ILLEGAL OR UNCLEAR: 12 | albatross: 44 legal moves, 0 without a move, 0 asked after the end; birdie: 109 legal moves, 12 without a move, 0 asked after the end; eagle: 57 legal moves, 96 without a move, 92 asked after the end; game: 2644 legal moves, 0 without a move, 0 asked after the end; par: 48 legal moves, 0 without a move, 0 asked after the end
+    par-follows-promotion-black-knight g1h3 illegal
+    par-follows-promotion-black-knight g1h3 illegal
+    par-follows-promotion-white-knight f8d6 illegal
+    par-follows-promotion-white-knight f8d6 illegal
+    par-opponent-promotes-black-knight-capture h6h7 illegal
+    par-opponent-promotes-black-knight-capture h6h7 illegal
+    par-opponent-promotes-black-knight b7b8 illegal
+    par-opponent-promotes-black-knight b7b8 illegal
+    par-opponent-promotes-white-knight-capture a4a1 illegal
+    par-opponent-promotes-white-knight-capture a4a1 illegal

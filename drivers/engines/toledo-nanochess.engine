@@ -1,0 +1,49 @@
+format = 1
+name = toledo-nanochess
+title = Toledo Nanochess
+family = c
+connection = text
+source = https://nanochess.org/toledo_nanochess.c
+sha256 = 9dce600ae23e06042a14c915bb29a9516a6304c0070db4e13eecde8cb6a23540
+
+count = toledo_nanochess.c
+keep = toledo
+
+# This is the version without the WinBoard adapter.
+# Seen: it builds with these settings and GCC, with warnings.
+build = gcc -O2 -std=gnu89 -o toledo toledo_nanochess.c
+# It writes with putchar and never flushes, so output must not be buffered.
+# Seen: with stdbuf each board arrives when it is printed.
+run = stdbuf -o0 ./toledo
+
+color = both
+setup = yes
+clock = no
+memory = 512
+
+# The board is printed as eight lines of eight squares and one blank.
+# Seen: as described, and a blank line follows some boards.
+text.board = rows
+text.row = ????????
+text.empty = .
+text.pieces = PKNBRQpknbrq
+# Capitals are White (the pieces that start at the bottom).
+text.king = K k
+text.letters.q = Q q
+text.letters.r = R r
+text.letters.b = B b
+text.letters.n = N n
+
+# "Use D2D4 algebraic style for movements."
+text.type = {from}{to}{promo}
+# "On promotion add a number for final piece (3=N, 4=B, 5=R, 6=Q)"
+text.promo.q = 6
+text.promo.r = 5
+text.promo.b = 4
+text.promo.n = 3
+# "Press Enter alone for computer to play."
+text.go =
+
+# No ruling words. Seen: it prints nothing but the board. At checkmate and at
+# stalemate it prints the same board again when asked to move, and at a
+# threefold repetition and after 50 moves it just moves.

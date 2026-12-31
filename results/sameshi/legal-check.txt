@@ -1,0 +1,11 @@
+sameshi ILLEGAL OR UNCLEAR: 65 | game: 2912 legal moves, 0 without a move, 0 asked after the end; par: 1 legal moves, 0 without a move, 0 asked after the end
+    game-001 b6b4 illegal
+    game-004 b6b4 illegal
+    game-006 b6b4 illegal
+    game-008 b6b4 illegal
+    game-010 b6b4 illegal
+    game-011 b6b4 illegal
+    game-012 c6c4 illegal
+    game-013 e6e4 illegal
+    game-016 d6d4 illegal
+    game-018 d6d4 illegal

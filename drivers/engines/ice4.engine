@@ -1,0 +1,32 @@
+format = 1
+name = ice4
+title = ice4
+family = cpp
+source = git:https://github.com/MinusKelvin/ice4
+sha256 = 2eb39dbbedd560175a25e1c3e84f2985ea548f30bc60c457ea9fa4c84f736df6
+
+# src/main.cpp includes src/everything.cpp, which includes the other six. The
+# Rust program beside them only makes a smaller source and is not used.
+count = src/main.cpp
+count = src/everything.cpp
+count = src/consts.cpp
+count = src/eval.cpp
+count = src/tables.cpp
+count = src/board.cpp
+count = src/search.cpp
+count = src/uci.cpp
+keep = engine
+
+# The options of the Makefile's ice4-ob line without -g and -DOPENBENCH. Without
+# OPENBENCH it is the engine that the author enters in competitions.
+build = g++ -O3 -pthread -o engine src/main.cpp
+
+color = both
+
+# Without OPENBENCH "go" reads "wtime <ms> btime <ms>" right after "go"
+# (src/uci.cpp), and never "go movetime". The engine thinks for up to two fifths
+# of the time given.
+uci.go = go wtime {movetime} btime {movetime}
+
+# Without a legal move it still prints a move from unused memory (BEST_MOVE in
+# src/search.cpp), or an earlier one. The author explains no sign.

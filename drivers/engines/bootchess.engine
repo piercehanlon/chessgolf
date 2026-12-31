@@ -1,0 +1,35 @@
+format = 1
+name = bootchess
+title = BootChess
+family = x86-16
+source = git:https://github.com/Alex-PaulinePoudade/Chess
+sha256 = 379101592cdb989360f32a0861d2b431731e2e1cbfd2b74783000293c97b1b60
+
+# Olivier Poudade's program, built with fasm as its header says, with the
+# settings that the file has as published: a DOS .com file.
+count = BootChess.asm
+keep = bootchess.com
+keep = host/pc16.py
+tool = unicorn
+tool = fasm
+build = /tools/fasm/usr/bin/fasm BootChess.asm bootchess.com
+# fasm has no --version: its first line when called bare names it.
+compiler = /tools/fasm/usr/bin/fasm | head -n 1
+
+# It opens with e2e4 before it shows any board, so the driver would have no
+# board to compare with. first= makes the emulator print the board that the
+# program holds in memory at 2D8h when it is about to check that opening (at
+# its label opn), and wait for the line "go". Both addresses are those of the
+# build above.
+run = env PYTHONPATH=/tools/unicorn/usr/lib/python3/dist-packages LD_LIBRARY_PATH=/tools/unicorn/usr/lib/x86_64-linux-gnu python3 -B host/pc16.py file=bootchess.com mode=com first=19e,2d8
+
+# The computer plays White and moves first. It answers each typed move by
+# itself, and prints no board between the two.
+color = white
+setup = no
+
+# A pawn that reaches the last row stays a pawn (p2q = 0).
+promo.name = no
+
+text.white = go
+text.type = {from}{to}

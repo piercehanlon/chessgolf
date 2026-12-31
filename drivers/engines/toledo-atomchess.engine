@@ -1,0 +1,29 @@
+format = 1
+name = toledo-atomchess
+title = Toledo Atomchess
+family = x86-16
+source = git:https://github.com/nanochess/Toledo-Atomchess
+sha256 = 80b6668e4670940e520a22c8a00b4082a9c36732a0001e12afac3ca1688bd916
+
+# Oscar Toledo G.'s boot sector, built as his readme says.
+count = toledo_atomchess.asm
+keep = atom.img
+keep = host/pc16.py
+tool = unicorn
+tool = nasm
+build = /tools/nasm/usr/bin/nasm -f bin toledo_atomchess.asm -o atom.img
+
+# It reads a move as four keys, such as d2d4, and prints the board after that
+# move and again after its own. It reads the timer at port 40h to choose among
+# equal moves; seed= fixes the sequence that it gets.
+run = env PYTHONPATH=/tools/unicorn/usr/lib/python3/dist-packages LD_LIBRARY_PATH=/tools/unicorn/usr/lib/x86_64-linux-gnu python3 -B host/pc16.py file=atom.img mode=boot seed=1
+
+# The player is White and his moves are not checked. The computer answers each
+# typed move by itself, so it plays Black and we cannot enter both sides.
+color = black
+setup = no
+
+# "No promotion of pawns."
+promo.name = no
+
+text.type = {from}{to}

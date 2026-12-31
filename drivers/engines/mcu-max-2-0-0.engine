@@ -1,0 +1,31 @@
+format = 1
+name = mcu-max-2-0-0
+title = mcu-max 2.0.0
+family = c
+connection = uci
+source = git:https://github.com/Gissio/mcu-max
+sha256 = 20101ebd762f33a345de399fa241b80b1c7a97d603438a18a81ad009e4bbb2a7
+
+# mcu-max is a library. It runs with the author's UCI program,
+# examples/mcu-max-uci/main.c, which reads the commands, divides the time and
+# writes the moves, so it counts too.
+count = src/mcu-max.c
+count = src/mcu-max.h
+count = examples/mcu-max-uci/main.c
+keep = mcu
+
+# The author's CMakeLists.txt names C99 and the folder src for the header.
+# Compiler extensions, which CMake allows by default, are kept (gnu99).
+# Where the header is, only names files.
+free-setting = -Isrc
+build = gcc -O2 -std=gnu99 -Isrc -o mcu examples/mcu-max-uci/main.c src/mcu-max.c
+run = ./mcu
+
+color = both
+# "position" takes a FEN or the moves of both sides (main.c, send_uci_command).
+setup = yes
+# "go" reads movetime, wtime and btime (main.c, send_uci_command).
+clock = yes
+
+# No ruling words. With no legal move it answers "bestmove 0000" (main.c,
+# print_move). A new pawn is always a queen (mcu-max.h).

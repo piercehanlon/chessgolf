@@ -1,0 +1,1 @@
+the-kilobyte-s-gambit no illegal move. 0 | game: 2742 legal moves, 3 without a move, 2 asked after the end; par: 1 legal moves, 0 without a move, 0 asked after the end

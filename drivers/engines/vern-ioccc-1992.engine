@@ -1,0 +1,47 @@
+format = 1
+name = vern-ioccc-1992
+title = vern (IOCCC 1992)
+family = c
+connection = text
+source = https://www.ioccc.org/1992/vern/vern.c
+sha256 = cd220410c81a547640ce3ddbfefc33c036b77009eeedd068d9c41b70e0c00b66
+
+count = vern.c
+keep = vern
+
+# The source is not C until the substitutions of the author's build file have run: the
+# Makefile of the contest entry, https://www.ioccc.org/1992/vern/Makefile, saved beside the
+# source. They bring text such as "#define " into the program, so they count. The blanks
+# after ";", "}", "{" and "|" in them are tabs.
+setting = s/{ /(/g;s/} /)/g;s/;	/#define /
+setting = s/}	/=/g;s/{	/i/g;s/|	/ii/g
+# The same commands as in the Makefile, with its language version and optimization. Its
+# warning options are left out. The source is written in the old form of C.
+build = sed <vern.c 's/{ /(/g;s/} /)/g;s/;	/#define /' | sed 's/}	/=/g;s/{	/i/g;s/|	/ii/g' >vern.tmp.c
+build = cc -std=gnu90 -O3 vern.tmp.c -o vern
+compiler = cc --version
+# The program takes a move as two numbers of two signs, row and column, with row
+# 0 at Black's side: "64 44" is e2e4 (contest page; RZ, "%4s%4s" and strtol with
+# base 8). sed rewrites the typed squares into these numbers and does nothing
+# else. It prints with printf() and also with write(), so its output must not be
+# buffered.
+run = sh -c 'sed -u "s/\(.\)\(.\)\(.\)\(.\)/\2\1 \4\3/;y/12345678abcdefgh/7654321001234567/" | stdbuf -o0 ./vern'
+
+# "You play the white pieces and the program the black pieces." It answers each
+# typed move by itself, so we cannot enter both sides.
+color = black
+setup = no
+# The search depth is fixed (main, "F", 2 without an argument). No time is read.
+clock = no
+
+# A typed move is two squares. A pawn on the last row always becomes a queen.
+text.type = {from}{to}
+promo.name = no
+
+# The board is printed as eight rows with an octal number in front, Black's side at the top
+# (y()). Pieces are the usual letters, White's in capitals, and an empty square is "-".
+text.board = rows
+text.row = *? ? ? ? ? ? ? ?
+text.empty = -
+# It prints "Rats!" when it is checkmated, and no other word about a result.
+say.checkmate = Rats!

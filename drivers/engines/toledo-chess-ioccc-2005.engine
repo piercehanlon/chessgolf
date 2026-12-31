@@ -1,0 +1,39 @@
+format = 1
+name = toledo-chess-ioccc-2005
+title = Toledo chess (IOCCC 2005)
+family = c
+connection = text
+source = https://www.ioccc.org/2005/toledo/toledo.c
+sha256 = f18bcf52fc30a105aa3b25a6523129f3963a92bbc99142f69c47732640956069
+
+count = toledo.c
+keep = toledo
+
+# The source is written in the old form of C, where types can be left out.
+build = gcc -O2 -std=gnu89 -o toledo toledo.c
+# With an argument the computer plays Black; without one it only takes the moves
+# of two people (pain, "1<L&e"). The number of arguments sets how far it looks
+# ahead, and the author's page calls one argument the way to play against it.
+# It never flushes, so output must not be buffered.
+run = stdbuf -o0 ./toledo a
+
+# The person is White and moves first. The computer answers each typed move by
+# itself and only as Black, so we cannot enter both sides.
+color = black
+setup = no
+# The search depth is fixed. No time is read.
+clock = no
+
+# It reads two squares and an optional letter for the new piece, up to the end of
+# the line, such as e7e8n (pain, the branch that reads with getchar()).
+text.type = {from}{to}{promo}
+# Its move is printed as "*E7-E5 (number)".
+text.move = *{move} (*)
+# The sign before a typed move, without the end of a line.
+text.prompt = >
+text.reject = Illegal
+
+# The words that it prints when a side has no move left.
+say.checkmate = I win
+say.checkmate = You win
+say.stalemate = Stalemate

@@ -1,0 +1,95 @@
+format = 1
+name = crafty
+title = Crafty
+family = c
+connection = xboard
+source = https://web.archive.org/web/2019id_/http://www.craftychess.com/downloads/source/crafty-25.2.zip
+sha256 = 337e00bab79c33739fbaa71cd26c65f986886ee0d8ce181f2cb62f2efd317710
+
+# crafty.c includes the other .c files. All .c and .h files of the source count.
+count = analyze.c
+count = annotate.c
+count = attacks.c
+count = autotune.c
+count = bench.c
+count = book.c
+count = boolean.c
+count = chess.h
+count = crafty.c
+count = data.c
+count = data.h
+count = drawn.c
+count = edit.c
+count = epd.c
+count = epd.h
+count = epddefs.h
+count = epdglue.c
+count = epdglue.h
+count = evaluate.c
+count = evaluate.h
+count = evtest.c
+count = hash.c
+count = history.c
+count = init.c
+count = input.c
+count = interrupt.c
+count = iterate.c
+count = learn.c
+count = lock.h
+count = main.c
+count = make.c
+count = movgen.c
+count = next.c
+count = option.c
+count = output.c
+count = ponder.c
+count = quiesce.c
+count = repeat.c
+count = resign.c
+count = root.c
+count = search.c
+count = see.c
+count = setboard.c
+count = tbconfig.h
+count = tbcore.c
+count = tbcore.h
+count = tbprobe.c
+count = tbprobe.h
+count = test.c
+count = thread.c
+count = time.c
+count = unmake.c
+count = utility.c
+count = validate.c
+count = vcinline.h
+keep = crafty-bin
+
+# The author's "make unix-gcc" without its profile data, which needs a trial run
+# first, and without -DTEST and -DCPUS=4, which add a table in the log and more
+# than one thread. x86-64-v3 has the popcount of -mpopcnt.
+# It names the operating system of the build.
+free-setting = -DUNIX
+# The author's option. It adds the reading of endgame tables. None are there.
+setting = -DSYZYGY
+build = gcc -O3 -march=x86-64-v3 -Wno-array-bounds -pipe -pthread -DUNIX -DSYZYGY -o crafty-bin crafty.c -lm
+# As an xboard program: main() then starts in that mode, in which a line that
+# begins with "!" runs nothing (Option()).
+run = ./crafty-bin xboard
+
+color = both
+# "setboard" and "force" (Option()).
+setup = yes
+# It takes "level", "st" and "time" (Option()).
+clock = yes
+
+# The results that it prints in this mode (main.c and
+# resign.c). Seen: every one but the two resignations. "offer draw"
+# is only an offer.
+say.checkmate = 1-0 {White mates}
+say.checkmate = 0-1 {Black mates}
+say.stalemate = 1/2-1/2 {stalemate}
+say.repetition = 1/2-1/2 {Drawn by 3-fold repetition}
+say.fifty = 1/2-1/2 {Drawn by 50-move rule}
+say.dead = 1/2-1/2 {Insufficient material}
+say.resign = 0-1 {White resigns}
+say.resign = 1-0 {Black resigns}

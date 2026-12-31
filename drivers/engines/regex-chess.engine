@@ -1,0 +1,49 @@
+format = 1
+name = regex-chess
+title = Regex Chess
+family = regex
+source = git:https://github.com/carlini/regex-chess
+sha256 = 6b176a20cf74e961f6cd3bbada7eccac56b334b94c04238ed2409dd706a2fdea
+
+# main.py reads regex-chess.json at every start and applies its replacements, so
+# both count. The Python files that made the list are not needed to play.
+count = main.py
+count = regex-chess.json
+keep = main.py
+keep = regex-chess.json
+
+# The author's command: "python3 main.py".
+run = python3 main.py
+
+# The typed side is White, and the engine answers as Black.
+color = black
+setup = no
+clock = no
+
+# "Move notation: [src][dest] (e.g. e2e4) or 'q' to quit"
+text.type = {from}{to}
+text.quit = q
+# There is no way to type the new piece. Its own pawns are not checked here.
+promo.name = no
+
+# The board is eight lines such as "8 ║ ♜ ♞ ♝ ♛ ♚ ♝ ♞ ♜ ║", rank 8 first, and an
+# empty square is a space.
+text.board = rows
+text.row = *║ ? ? ? ? ? ? ? ? ║
+text.empty =
+text.pieces = ♔♕♖♗♘♙♚♛♜♝♞♟
+text.king = ♔ ♚
+text.letters.q = ♕ ♛
+text.letters.r = ♖ ♜
+text.letters.b = ♗ ♝
+text.letters.n = ♘ ♞
+
+# Its answer to a move that it does not allow, followed by "You Lose." and
+# "Game over.". It turns a White pawn into a queen as soon as it reaches the
+# a-file, so it can refuse legal moves this way. That is the engine's own
+# behavior and is left as it is.
+text.reject = *Illegal Move*
+
+# Printed when it finds no move for Black, followed by "You win!". The list has
+# no words for stalemate or any other draw.
+say.checkmate = *Checkmate*

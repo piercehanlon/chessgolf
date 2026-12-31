@@ -1,0 +1,8 @@
+format = 1
+name = web
+title = Web page
+
+# Pages that are played in a browser. The engine file says how the board is read.
+# The connection has no memory limit unless an engine file sets one.
+connection = web
+processes = 512

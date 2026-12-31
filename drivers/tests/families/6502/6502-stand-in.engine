@@ -1,0 +1,16 @@
+format = 1
+name = 6502-stand-in
+title = 6502 stand-in
+family = 6502
+count = stand-in.asm
+keep = emu
+keep = stand-in.bin
+build = sh host/make.sh
+build = ./asm6502 stand-in.asm -o stand-in.bin
+run = ./emu --load 1000=stand-in.bin --start 1000 --serial data=7f70,status=7f71,ready=08,empty=10 --boot '{how};' --type '{from}{to}\r' --go-keys P --ranks 12345678 --files hgfedcba --flip-keys E --flip-ranks 87654321 --flip-files abcdefgh --answer '?? {from} {to}'
+color = both
+setup = yes
+text.go = go
+text.type = {from}{to}{promo}
+text.move = move {move}
+say.checkmate = I WIN

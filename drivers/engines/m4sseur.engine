@@ -1,0 +1,45 @@
+format = 1
+name = m4sseur
+title = M4sseur
+family = cpp
+source = git:https://github.com/Diazepawn/M4sseur
+sha256 = f69bb2a48291903a23c42a1b1edb1e51c8410d3904b76cc567a97d370aae68f7
+
+# src/main.cpp includes all thirteen headers, so the compiler needs every one of
+# them. In our build dump.h, testing.h and training.h are empty after
+# preprocessing: their code is inside #ifdef DUMP, TEST and TRAIN.
+count = src/main.cpp
+count = src/common.h
+count = src/random.h
+count = src/tables.h
+count = src/movelist.h
+count = src/movegen.h
+count = src/position.h
+count = src/dump.h
+count = src/fen.h
+count = src/ttable.h
+count = src/eval.h
+count = src/search.h
+count = src/testing.h
+count = src/training.h
+keep = engine
+
+# The command of the author's lbuild_linux.sh, with x86-64-v3 in place of
+# -march=native, which depends on the computer that builds.
+# The author's own option. It switches off asserts and start-up messages.
+free-setting = -DNDEBUG
+build = g++ src/main.cpp -march=x86-64-v3 -std=c++20 -pthread -O3 -DNDEBUG -o engine
+
+color = both
+
+# The table of this build is 8 GiB (TTSize in src/main.cpp), filled at the start
+# and on "ucinewgame", and there are 8 search threads. Each copy needs that much
+# free memory.
+memory = 10240
+
+# "go" looks for "wtime" or "btime" and thinks for 2.9 seconds and a 33rd of the
+# time given. Without them it thinks for 30 seconds (end of src/main.cpp).
+uci.go = go wtime {movetime} btime {movetime}
+
+# Without a legal move it prints a1a1 or a8a8 (findBestMove in src/search.h). The
+# author explains no sign, so it is not translated.

@@ -1,0 +1,4 @@
+tiny-chess | game-046 | refused g5h6 (en passant) | replayed from the start: the same answers, then refused g5h6 again | legal
+tiny-chess | game-054 | refused g5h6 (en passant) | replayed from the start: the same answers, then refused g5h6 again | legal
+tiny-chess | game-036, game-044, game-068, game-118 | not repeated: it chooses between moves at random, and the replays became other games
+tiny-chess | the other 25 refused moves | not replayed | the same two kinds: en passant and castling

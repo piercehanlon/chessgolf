@@ -1,0 +1,38 @@
+format = 1
+name = smallchesslib
+title = smallchesslib
+family = c
+connection = text
+source = git:https://gitlab.com/drummyfish/smallchesslib
+sha256 = faa244255d76544cd9c4ff2d070e913b89322921f6861e43bbd4738ce46b1bcc
+
+# The engine is the program smolchess.c with its library smallchesslib.h.
+count = smolchess.c
+count = smallchesslib.h
+keep = smolchess
+
+# There is no Makefile. The README names C99. gets() (main) is only declared
+# with the extensions of gnu99. main() mixes two pointer types, which GCC now
+# refuses. The last option only turns that error off.
+build = gcc -O3 -std=gnu99 -Wno-incompatible-pointer-types -o smolchess smolchess.c
+# -x starts the XBoard mode (main). Its other mode takes a player for each color
+# at the start and cannot be set up.
+run = ./smolchess -x
+
+color = both
+# In the XBoard mode it has no "force": it answers the first move that it is
+# given, so the moves of both sides cannot be typed (main). It reads
+# "setboard <FEN>", so it is given the position before each move, and can be set
+# up that way.
+needs = fen
+setup = yes
+# A search depth of 3 is set. It reads "time" but no time for one move (main).
+clock = no
+
+text.position = setboard {fen}
+# The first "go" starts it. After that it moves as soon as a position with its
+# color to move is set, and a further "go" does nothing (main).
+text.go = go
+text.move = move {move}
+
+# No ruling words in this mode: it never prints a result (main).

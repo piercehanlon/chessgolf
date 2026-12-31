@@ -1,0 +1,8 @@
+micro-max-3-2 | par-opponent-promotes-white-knight-capture | illegal a4c4 | asked again: 'a4c4' | not legal; 4 legal moves here
+    position startpos moves d2d4 g7g5 d4d5 h7h6 f2f3 b7b5 e2e4 f7f6 c2c4 f8g7 c4b5 d7d6 f3f4 b8c6 d5c6 g5g4 b2b3 c8d7 c6d7 d8d7 d1g4 c7c5 h2h4 e7e6 a2a4 d7c7 h1h3 a7a6 h4h5 c5c4 b5a6 c7b7 a6a7 d6d5 e4d5 b7b3 g4h4 e8d7 f1c4 b3a4 g2g4 e6e5 d5d6 a8b8 a7b8n
+micro-max-3-2 | par-follows-promotion-white-knight | illegal f8d6 | asked again: 'f8d6' | not legal; 3 legal moves here
+    position startpos moves e2e4 f7f5 d2d3 g8f6 a2a4 e7e6 h2h3 h8g8 e4f5 c7c5 b1c3 d8b6 f2f4 c5c4 f5e6 b6b4 e6d7 e8f7 d7d8n
+micro-max-3-2 | par-follows-promotion-black-knight | illegal f1g2 | asked again: 'f1g2' | not legal; 2 legal moves here
+    position startpos moves f2f3 g7g6 e1f2 h7h5 a2a4 h5h4 b1a3 g6g5 e2e4 c7c5 a4a5 h4h3 f2g3 h3g2 b2b3 g2h1n
+micro-max-3-2 | par-follows-promotion-white-knight-later | stopped fault: refused c8d6 | asked again: info string fault refused c8d6 | not legal; 2 legal moves here
+    position startpos moves a2a3 g7g5 c2c4 g5g4 c4c5 a7a5 c5c6 g8f6 h2h4 f8g7 c6b7 h8f8 b7c8n g4g3 c8d6

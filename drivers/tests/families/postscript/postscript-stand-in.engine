@@ -1,0 +1,19 @@
+format = 1
+name = postscript-stand-in
+title = PostScript stand-in
+family = postscript
+
+# Run from the private /tmp, as PSChess is, so that a confined Ghostscript can
+# read the file.
+run = sh -c 'cp stand-in.ps /tmp && cd /tmp && exec gs -q -dNOPAUSE -sDEVICE=nullpage -sHOW={how} stand-in.ps'
+
+color = black
+setup = no
+clock = no
+text.type = {from}{to}
+# The driver waits for the ">" prompt before it says that it is ready.
+text.prompt = >
+text.move = *move {move}
+say.checkmate = *black check mate
+# Picks what the stand-in does in this check. A stand-in has no size.
+free-setting = -sHOW={how}

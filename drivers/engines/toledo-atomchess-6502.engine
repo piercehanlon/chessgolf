@@ -1,0 +1,44 @@
+format = 1
+name = toledo-atomchess-6502
+title = Toledo Atomchess 6502
+family = 6502
+source = git:https://github.com/nanochess/Atomchess-6502
+sha256 = db9e522b4ed508d5e7ca9e5043ef7ce0104944bda3230ca4642c0018b271d3ee
+
+# Oscar Toledo G.'s cartridge for the Atari VCS. The author assembles it with
+# dasm; the download also holds his binary, which we do not use.
+count = toledo_atomchess_6502.asm
+keep = emu
+keep = atomchess.bin
+# Our build of the author's source gives, byte for byte, the binary that the download also holds.
+reproduces = atomchess.bin toledo_atomchess_6502.bin
+tool = dasm
+build = sh host/make.sh
+build = /tools/dasm/usr/bin/dasm toledo_atomchess_6502.asm -f3 -oatomchess.bin
+
+# The player moves a cursor with the joystick and presses the button on the piece
+# and on its target. The cursor's column and row are in $87 and $88. The board
+# is in memory from $8C, rank 8 first, ten bytes for each rank: 1 to 6 are pawn,
+# rook, bishop, queen, knight and king, plus 8 for White. The picture is drawn
+# from these bytes. The emulator prints them when they have stood still for 30
+# frames. The clock is that of the NTSC console.
+run = ./emu --machine atari2600 --rom atomchess.bin --clock 1193182 --frame 00:02 --screen 8c,8,8,10 --glyphs '.prbqnk??PRBQNK' --cursor 87,88 --pad right=280:80,left=280:40,down=280:20,up=280:10,press=0c:80
+
+# "if you push button in the wrong square": the player moves only White, so the
+# computer plays only Black, and we cannot enter the moves of both sides.
+color = black
+setup = no
+
+# "Promotion of pawns only to queen."
+promo.name = no
+
+text.type = {from}{to}
+text.board = rows
+text.row = ????????
+text.empty = .
+text.pieces = PNBRQKpnbrqk
+text.king = K k
+text.letters.q = Q q
+text.letters.r = R r
+text.letters.b = B b
+text.letters.n = N n

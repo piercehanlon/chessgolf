@@ -1,0 +1,59 @@
+format = 1
+name = pschess
+title = PSChess
+family = postscript
+source = git:https://github.com/nst/PSChess
+sha256 = 99a354acfcec7f12c9a9faa1a9a1a0217fe874be9a79f71e391aa8ef28fd700d
+
+# main.ps runs drawing.ps, which runs logic_chess.ps, which runs
+# logic_board.ps. The one-file version, pschess_compact.ps, plays differently
+# (white's castling there takes the right to castle from black), so it has its
+# own engine file, pschess-compact.engine.
+count = main.ps
+count = drawing.ps
+count = logic_chess.ps
+count = logic_board.ps
+keep = main.ps
+keep = drawing.ps
+keep = logic_chess.ps
+keep = logic_board.ps
+
+# The author's command is "gs -DNOSAFER main.ps". -DNOSAFER lets the program run
+# its other files. The sandbox is what protects the computer.
+setting = -DNOSAFER
+# There is no display here, and Ghostscript does not start without a device.
+setting = -dNODISPLAY
+# Ghostscript sends its output in blocks, so a board stops half way while it
+# thinks. This definition, which is ours, makes "=", which ends every printed
+# line, send its text at once. It changes nothing that is printed. A
+# pseudo-terminal does not help: the blocks are Ghostscript's own.
+setting = -c "/= {//= exec flush} def" -f
+# Some systems confine Ghostscript (AppArmor) so that it cannot read the
+# engine's folder but can read /tmp, so the files are copied there first.
+run = sh -c 'cp -- *.ps /tmp && cd /tmp && exec gs -DNOSAFER -dNODISPLAY -c "/= {//= exec flush} def" -f main.ps'
+
+# "human plays white, computer plays black"
+color = black
+setup = no
+clock = no
+
+# "The user plays by entering moves like d2d4." A line of four characters is a
+# move.
+text.type = {from}{to}
+text.prompt = >
+# "pawns convert into queens only". A fifth character would not be read as a move.
+promo.name = no
+
+# The board is eight lines, rank 8 first, uppercase for White. Some of the lines
+# go on with other text after the eight squares, such as the last move.
+text.board = rows
+text.row = ????????*
+
+# A typed move that it does not take.
+text.reject = *invalid move
+text.reject = *white checked
+
+# Printed beside the board by _player_UpdateGameStateBecauseCannotMove.
+say.checkmate = *black check mate
+say.checkmate = *white check mate
+say.stalemate = *stale mate

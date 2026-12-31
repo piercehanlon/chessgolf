@@ -1,0 +1,36 @@
+format = 1
+name = 1k-zx-chess
+title = 1K ZX Chess
+family = z80
+source = http://www.zx81stuff.org.uk/zx81/pfiles/0/1kzxchess.1.chessqueen.p
+sha256 = 72865dbfc8484590f45d17edf297cc21a1906d527804f5a20d42e78c0410c930
+
+# David Horne's program, run from a copy of its tape. The whole tape counts.
+count = 1kzxchess.1.chessqueen.p
+keep = emuz80
+keep = 1kzxchess.1.chessqueen.p
+
+# The tape's own BASIC line is RAND USR X, and X is 16959 ($423F). The board is
+# in the picture memory from $433F, eleven bytes for each row, rank 1 at the
+# top and the h file at the left. A move is typed rank first, then file, so the
+# emulator reorders e7e5 to 7e5e.
+#
+# Besides the keyboard routines it calls the ZX81 ROM at $0724, a small store
+# that the emulator replaces (see zx81.rs).
+#
+# The computer plays White, and its first move, d2d3, is already made in the
+# position that the tape holds. The memory never holds the position before it,
+# so the emulator prints the normal starting position, the same for every game,
+# as the first board (--first) and waits for "go". The move is then read from
+# the engine's own board.
+run = ./emuz80 --tape 1kzxchess.1.chessqueen.p --start 423f --screen 433f,8,8,b --order 1032 --first RNBKQBNR/PPPPPPPP/......../......../......../......../pppppppp/rnbkqbnr
+
+# Each typed Black move is answered by itself, so we cannot enter the moves of
+# both sides.
+color = white
+setup = no
+promo.name = no
+
+text.white = go
+text.flipped = yes
+text.type = {from}{to}

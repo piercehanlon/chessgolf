@@ -1,0 +1,31 @@
+format = 1
+name = tiny-dragon
+title = Tiny Dragon
+family = x86-16
+source = git:https://github.com/g-c-3/tiny-dragon
+sha256 = 2b9135d5658c4ee5ba7472bb0342155f7420a0a0b93338947b3824c68af6c7ef
+
+# Gokul Chandar's DOS program, built as README.md says.
+count = tiny.asm
+keep = tiny.img
+keep = host/pc16.py
+# The build gives the tiny.com of the download again, byte for byte.
+reproduces = tiny.img tiny.com
+tool = unicorn
+tool = nasm
+build = /tools/nasm/usr/bin/nasm -f bin tiny.asm -o tiny.img
+
+# It draws the board at the top left of the text screen (loop_turn, rows).
+run = env PYTHONPATH=/tools/unicorn/usr/lib/python3/dist-packages LD_LIBRARY_PATH=/tools/unicorn/usr/lib/x86_64-linux-gnu python3 -B host/pc16.py file=tiny.img mode=com board=0,0
+
+# The player is White and his moves are not checked. After each typed move the
+# program moves the first black piece that has an empty square below it (ai_scan),
+# so it plays Black and we cannot enter both sides.
+color = black
+setup = no
+
+# No promotion (README.md, "No castling, en passant, or promotion").
+promo.name = no
+
+# Four keys, not checked (read_sq).
+text.type = {from}{to}

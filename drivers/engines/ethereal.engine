@@ -1,0 +1,90 @@
+format = 1
+name = ethereal
+title = Ethereal
+family = c
+connection = uci
+source = git:https://github.com/AndyGrant/Ethereal
+sha256 = 46ac749697f33271c24afb0d501092ab4f3b6986b37573f6c42cd728d34766bf
+
+# The sources that src/makefile builds without a network (its default), with
+# every header that the compiler reads for an AVX2 processor.
+count = src/attacks.c
+count = src/attacks.h
+count = src/bitboards.c
+count = src/bitboards.h
+count = src/board.c
+count = src/board.h
+count = src/cmdline.c
+count = src/cmdline.h
+count = src/evaluate.c
+count = src/evaluate.h
+count = src/history.c
+count = src/history.h
+count = src/masks.c
+count = src/masks.h
+count = src/move.c
+count = src/move.h
+count = src/movegen.c
+count = src/movegen.h
+count = src/movepicker.c
+count = src/movepicker.h
+count = src/network.c
+count = src/network.h
+count = src/nnue/accumulator.h
+count = src/nnue/archs/avx2.h
+count = src/nnue/nnue.h
+count = src/nnue/types.h
+count = src/nnue/utils.h
+count = src/pgn.c
+count = src/pgn.h
+count = src/pyrrhic/stdendian.h
+count = src/pyrrhic/tbchess.c
+count = src/pyrrhic/tbconfig.h
+count = src/pyrrhic/tbprobe.c
+count = src/pyrrhic/tbprobe.h
+count = src/search.c
+count = src/search.h
+count = src/syzygy.c
+count = src/syzygy.h
+count = src/thread.c
+count = src/thread.h
+count = src/timeman.c
+count = src/timeman.h
+count = src/transposition.c
+count = src/transposition.h
+count = src/tuner.c
+count = src/tuner.h
+count = src/types.h
+count = src/uci.c
+count = src/uci.h
+count = src/windows.c
+count = src/windows.h
+count = src/zobrist.c
+count = src/zobrist.h
+# Two files that are read into the program by #include and count whole: the
+# table of the pawn and king network (network.c) and the positions of the bench
+# command (cmdline.c), without which it does not compile.
+data = src/bench.csv
+data = src/weights/pknet_224x32x2.net
+keep = engine
+
+# The author's choices: assertions off, no neural network of the second kind,
+# which needs a file that is not part of the source, and the code for processors
+# with AVX2. Faster code, the same program.
+free-setting = -DNDEBUG -DUSE_NNUE=0 -DUSE_POPCNT -DUSE_PEXT -DUSE_AVX2 -DUSE_AVX -DUSE_SSSE3
+build = gcc -O3 -std=gnu11 -flto -march=x86-64-v3 -DNDEBUG -DUSE_NNUE=0 -DUSE_POPCNT -DUSE_PEXT -DUSE_AVX2 -DUSE_AVX -DUSE_SSSE3 -o engine src/attacks.c src/bitboards.c src/board.c src/cmdline.c src/evaluate.c src/history.c src/masks.c src/move.c src/movegen.c src/movepicker.c src/network.c src/pgn.c src/search.c src/syzygy.c src/thread.c src/timeman.c src/transposition.c src/tuner.c src/uci.c src/windows.c src/zobrist.c src/pyrrhic/tbprobe.c -lpthread -lm
+compiler = gcc --version
+run = ./engine
+
+color = both
+# "position startpos moves" and a FEN (uci.c).
+setup = yes
+clock = yes
+# One thread and the smallest usual table, so that several engines can run at
+# once. These are engine settings, which do not count toward the size.
+uci.send = setoption name Threads value 1
+uci.send = setoption name Hash value 16
+
+# With no legal move it prints "bestmove a1a1": the search stores no move, and
+# start_search_threads() in src/search.c prints the empty one as two squares.
+# The author does not explain this sign, so it is passed on as it is.

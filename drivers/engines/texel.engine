@@ -1,0 +1,151 @@
+format = 1
+name = texel
+title = Texel
+family = cpp
+source = git:https://github.com/peterosterlund2/texel
+sha256 = 4133c0ea1bc81f6ed4b117f7dea06cc0f01412d8ad1273a79aa2184c44d8b9bb
+
+# The network is read into the program at build time and counts whole.
+data = nndata.tbin.compr
+# The sources of lib/texellib/CMakeLists.txt and app/texel, with every header
+# they include. The opening book file texelbook.bin is neither counted nor
+# copied: OwnBook is off by default (lib/texellib/parameters.cpp).
+count = app/texel/enginecontrol.cpp
+count = app/texel/enginecontrol.hpp
+count = app/texel/searchparams.hpp
+count = app/texel/texel.cpp
+count = app/texel/tuigame.cpp
+count = app/texel/tuigame.hpp
+count = app/texel/uciprotocol.cpp
+count = app/texel/uciprotocol.hpp
+count = lib/texellib/binfile.hpp
+count = lib/texellib/bitBoard.cpp
+count = lib/texellib/bitBoard.hpp
+count = lib/texellib/book/book.cpp
+count = lib/texellib/book/book.hpp
+count = lib/texellib/book/polyglot.cpp
+count = lib/texellib/book/polyglot.hpp
+count = lib/texellib/chessError.hpp
+count = lib/texellib/computerPlayer.cpp
+count = lib/texellib/computerPlayer.hpp
+count = lib/texellib/constants.hpp
+count = lib/texellib/debug/logger.cpp
+count = lib/texellib/debug/logger.hpp
+count = lib/texellib/debug/searchTreeSampler.cpp
+count = lib/texellib/debug/searchTreeSampler.hpp
+count = lib/texellib/debug/treeLogger.cpp
+count = lib/texellib/debug/treeLogger.hpp
+count = lib/texellib/endGameEval.cpp
+count = lib/texellib/endGameEval.hpp
+count = lib/texellib/evaluate.cpp
+count = lib/texellib/evaluate.hpp
+count = lib/texellib/game.cpp
+count = lib/texellib/game.hpp
+count = lib/texellib/history.cpp
+count = lib/texellib/history.hpp
+count = lib/texellib/humanPlayer.cpp
+count = lib/texellib/humanPlayer.hpp
+count = lib/texellib/hw/alignedAlloc.hpp
+count = lib/texellib/hw/cluster.cpp
+count = lib/texellib/hw/cluster.hpp
+count = lib/texellib/hw/clustertt.cpp
+count = lib/texellib/hw/clustertt.hpp
+count = lib/texellib/hw/largePageAlloc.cpp
+count = lib/texellib/hw/largePageAlloc.hpp
+count = lib/texellib/hw/numa.cpp
+count = lib/texellib/hw/numa.hpp
+count = lib/texellib/hw/parallel.cpp
+count = lib/texellib/hw/parallel.hpp
+count = lib/texellib/killerTable.cpp
+count = lib/texellib/killerTable.hpp
+count = lib/texellib/material.cpp
+count = lib/texellib/material.hpp
+count = lib/texellib/move.cpp
+count = lib/texellib/moveGen.cpp
+count = lib/texellib/moveGen.hpp
+count = lib/texellib/move.hpp
+count = lib/texellib/nn/incbin.h
+count = lib/texellib/nn/nneval.cpp
+count = lib/texellib/nn/nneval.hpp
+count = lib/texellib/nn/nntypes.cpp
+count = lib/texellib/nn/nntypes.hpp
+count = lib/texellib/nn/vectorop.hpp
+count = lib/texellib/parameters.cpp
+count = lib/texellib/parameters.hpp
+count = lib/texellib/piece.cpp
+count = lib/texellib/piece.hpp
+count = lib/texellib/player.hpp
+count = lib/texellib/position.cpp
+count = lib/texellib/position.hpp
+count = lib/texellib/search.cpp
+count = lib/texellib/search.hpp
+count = lib/texellib/searchUtil.hpp
+count = lib/texellib/square.hpp
+count = lib/texellib/tb/gtb/compression/lzma/Alloc.c
+count = lib/texellib/tb/gtb/compression/lzma/Alloc.h
+count = lib/texellib/tb/gtb/compression/lzma/Bra86.c
+count = lib/texellib/tb/gtb/compression/lzma/Bra.h
+count = lib/texellib/tb/gtb/compression/lzma/LzFind.c
+count = lib/texellib/tb/gtb/compression/lzma/LzFind.h
+count = lib/texellib/tb/gtb/compression/lzma/LzHash.h
+count = lib/texellib/tb/gtb/compression/lzma/Lzma86Dec.c
+count = lib/texellib/tb/gtb/compression/lzma/Lzma86Dec.h
+count = lib/texellib/tb/gtb/compression/lzma/Lzma86Enc.c
+count = lib/texellib/tb/gtb/compression/lzma/Lzma86Enc.h
+count = lib/texellib/tb/gtb/compression/lzma/LzmaDec.c
+count = lib/texellib/tb/gtb/compression/lzma/LzmaDec.h
+count = lib/texellib/tb/gtb/compression/lzma/LzmaEnc.c
+count = lib/texellib/tb/gtb/compression/lzma/LzmaEnc.h
+count = lib/texellib/tb/gtb/compression/lzma/Types.h
+count = lib/texellib/tb/gtb/compression/wrap.c
+count = lib/texellib/tb/gtb/compression/wrap.h
+count = lib/texellib/tb/gtb/gtb-att.c
+count = lib/texellib/tb/gtb/gtb-att.h
+count = lib/texellib/tb/gtb/gtb-dec.c
+count = lib/texellib/tb/gtb/gtb-dec.h
+count = lib/texellib/tb/gtb/gtb-probe.c
+count = lib/texellib/tb/gtb/gtb-probe.h
+count = lib/texellib/tb/gtb/gtb-types.h
+count = lib/texellib/tb/gtb/sysport/sysport.c
+count = lib/texellib/tb/gtb/sysport/sysport.h
+count = lib/texellib/tb/kpkTable.cpp
+count = lib/texellib/tb/krkpTable.cpp
+count = lib/texellib/tb/krpkrTable.cpp
+count = lib/texellib/tb/syzygy/rtb-core.hpp
+count = lib/texellib/tb/syzygy/rtb-core-impl.hpp
+count = lib/texellib/tb/syzygy/rtb-probe.cpp
+count = lib/texellib/tb/syzygy/rtb-probe.hpp
+count = lib/texellib/tb/tbgen.cpp
+count = lib/texellib/tb/tbgen.hpp
+count = lib/texellib/tb/tbprobe.cpp
+count = lib/texellib/tb/tbprobe.hpp
+count = lib/texellib/textio.cpp
+count = lib/texellib/textio.hpp
+count = lib/texellib/threadpool.hpp
+count = lib/texellib/transpositionTable.cpp
+count = lib/texellib/transpositionTable.hpp
+count = lib/texellib/undoInfo.hpp
+count = lib/texellib/util/random.cpp
+count = lib/texellib/util/random.hpp
+count = lib/texellib/util/timeUtil.cpp
+count = lib/texellib/util/timeUtil.hpp
+count = lib/texellib/util/util.cpp
+count = lib/texellib/util/util.hpp
+keep = texel
+
+# CMake writes nndata.cpp from lib/texellib/nn/nndata.cpp.in. These are its two
+# lines that the compiler needs. They count.
+setting = #include "incbin.h"
+setting = INCBIN(NNData, "nndata.tbin.compr");
+build = printf '#include "incbin.h"\nINCBIN(NNData, "nndata.tbin.compr");\n' > nndata.cpp
+
+# CMake's options for the processor: faster code, the same result.
+free-setting = -DUSE_SSSE3 -DUSE_AVX2 -DUSE_BMI2 -DUSE_POPCNT -DUSE_CTZ -DUSE_PREFETCH
+# Where the include files are.
+free-setting = -Iapp/texel -Ilib/texellib/. -Ilib/texellib/book -Ilib/texellib/debug -Ilib/texellib/hw -Ilib/texellib/nn -Ilib/texellib/tb -Ilib/texellib/util -Ilib/texellib/tb/gtb/sysport -Ilib/texellib/tb/gtb/compression -Ilib/texellib/tb/gtb/compression/lzma 
+build = gcc -O3 -march=x86-64-v3 -DUSE_SSSE3 -DUSE_AVX2 -DUSE_BMI2 -DUSE_POPCNT -DUSE_CTZ -DUSE_PREFETCH -Iapp/texel -Ilib/texellib/. -Ilib/texellib/book -Ilib/texellib/debug -Ilib/texellib/hw -Ilib/texellib/nn -Ilib/texellib/tb -Ilib/texellib/util -Ilib/texellib/tb/gtb/sysport -Ilib/texellib/tb/gtb/compression -Ilib/texellib/tb/gtb/compression/lzma  -c lib/texellib/tb/gtb/compression/lzma/Lzma86Dec.c lib/texellib/tb/gtb/compression/lzma/LzFind.c lib/texellib/tb/gtb/compression/lzma/Lzma86Enc.c lib/texellib/tb/gtb/compression/lzma/LzmaDec.c lib/texellib/tb/gtb/compression/lzma/Alloc.c lib/texellib/tb/gtb/compression/lzma/Bra86.c lib/texellib/tb/gtb/compression/lzma/LzmaEnc.c lib/texellib/tb/gtb/compression/wrap.c lib/texellib/tb/gtb/gtb-dec.c lib/texellib/tb/gtb/gtb-att.c lib/texellib/tb/gtb/sysport/sysport.c lib/texellib/tb/gtb/gtb-probe.c 
+build = g++ -std=c++17 -O3 -march=x86-64-v3 -pthread -DUSE_SSSE3 -DUSE_AVX2 -DUSE_BMI2 -DUSE_POPCNT -DUSE_CTZ -DUSE_PREFETCH -Iapp/texel -Ilib/texellib/. -Ilib/texellib/book -Ilib/texellib/debug -Ilib/texellib/hw -Ilib/texellib/nn -Ilib/texellib/tb -Ilib/texellib/util -Ilib/texellib/tb/gtb/sysport -Ilib/texellib/tb/gtb/compression -Ilib/texellib/tb/gtb/compression/lzma  -o texel nndata.cpp app/texel/enginecontrol.cpp app/texel/texel.cpp app/texel/tuigame.cpp app/texel/uciprotocol.cpp lib/texellib/book/book.cpp lib/texellib/book/polyglot.cpp lib/texellib/debug/logger.cpp lib/texellib/debug/searchTreeSampler.cpp lib/texellib/debug/treeLogger.cpp lib/texellib/hw/cluster.cpp lib/texellib/hw/clustertt.cpp lib/texellib/hw/largePageAlloc.cpp lib/texellib/hw/numa.cpp lib/texellib/hw/parallel.cpp lib/texellib/nn/nneval.cpp lib/texellib/nn/nntypes.cpp lib/texellib/tb/kpkTable.cpp lib/texellib/tb/krkpTable.cpp lib/texellib/tb/krpkrTable.cpp lib/texellib/tb/tbgen.cpp lib/texellib/tb/tbprobe.cpp lib/texellib/util/random.cpp lib/texellib/util/timeUtil.cpp lib/texellib/util/util.cpp lib/texellib/tb/syzygy/rtb-probe.cpp lib/texellib/bitBoard.cpp lib/texellib/computerPlayer.cpp lib/texellib/endGameEval.cpp lib/texellib/evaluate.cpp lib/texellib/game.cpp lib/texellib/history.cpp lib/texellib/humanPlayer.cpp lib/texellib/killerTable.cpp lib/texellib/material.cpp lib/texellib/move.cpp lib/texellib/moveGen.cpp lib/texellib/parameters.cpp lib/texellib/piece.cpp lib/texellib/position.cpp lib/texellib/search.cpp lib/texellib/textio.cpp lib/texellib/transpositionTable.cpp  Lzma86Dec.o LzFind.o Lzma86Enc.o LzmaDec.o Alloc.o Bra86.o LzmaEnc.o wrap.o gtb-dec.o gtb-att.o sysport.o gtb-probe.o 
+compiler = g++ --version
+
+run = ./texel
+color = both

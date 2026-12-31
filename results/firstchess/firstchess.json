@@ -1,0 +1,4211 @@
+{
+  "format": 1,
+  "engine": {
+    "name": "firstchess",
+    "sha256": "dac95a321a41ad86d6d74dab5d5105d39192b9c9468e9a1302b8b1ce58fbb491",
+    "size": 21439,
+    "language": "",
+    "files": [
+      {
+        "file": "firstchess.c",
+        "size": 21439,
+        "sha256": "dac95a321a41ad86d6d74dab5d5105d39192b9c9468e9a1302b8b1ce58fbb491"
+      }
+    ],
+    "settings": [],
+    "build": [
+      "sh -c ': > conio.h && gcc -O2 -std=gnu89 -I. -o engine firstchess.c'"
+    ],
+    "words": [],
+    "engine_file_sha256": "5d52f1efb678163f91ed1efc50a4b08e18f4b8dee82fca81cd85dfa6bc39b653",
+    "family": {
+      "name": "c",
+      "sha256": "01daa5122d4edcb016c279226145bb295db7653457a9e82305c7339de2918af1"
+    }
+  },
+  "versions": {
+    "rules": "1.1",
+    "tests": "1",
+    "marker": "0.1.0",
+    "driver": "drivers-0.2"
+  },
+  "review": [],
+  "conditions": [],
+  "tests": [
+    {
+      "id": "par-start-white",
+      "tier": "Par",
+      "condition": "Par 1",
+      "kind": "first-move",
+      "verdict": "not applicable",
+      "why": "the engine does not play this color",
+      "answer": "",
+      "record": "records/par-start-white.txt"
+    },
+    {
+      "id": "par-reply-black-pawn",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-move",
+      "verdict": "failed",
+      "why": "impossible move a8a8: it moves to its own square",
+      "answer": "a8a8",
+      "record": "records/par-reply-black-pawn.txt"
+    },
+    {
+      "id": "par-after-pawn-white",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-move",
+      "verdict": "not applicable",
+      "why": "the engine does not play this color",
+      "answer": "",
+      "record": "records/par-after-pawn-white.txt"
+    },
+    {
+      "id": "par-after-knight-black",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-move",
+      "verdict": "not testable",
+      "why": "the engine cannot be set up",
+      "answer": "",
+      "record": "records/par-after-knight-black.txt"
+    },
+    {
+      "id": "par-after-knight-white",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-move",
+      "verdict": "not applicable",
+      "why": "the engine does not play this color",
+      "answer": "",
+      "record": "records/par-after-knight-white.txt"
+    },
+    {
+      "id": "par-after-bishop-black",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-move",
+      "verdict": "not testable",
+      "why": "the engine cannot be set up",
+      "answer": "",
+      "record": "records/par-after-bishop-black.txt"
+    },
+    {
+      "id": "par-after-bishop-white",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-move",
+      "verdict": "not applicable",
+      "why": "the engine does not play this color",
+      "answer": "",
+      "record": "records/par-after-bishop-white.txt"
+    },
+    {
+      "id": "par-after-rook-black",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-move",
+      "verdict": "not testable",
+      "why": "the engine cannot be set up",
+      "answer": "",
+      "record": "records/par-after-rook-black.txt"
+    },
+    {
+      "id": "par-after-rook-white",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-move",
+      "verdict": "not applicable",
+      "why": "the engine does not play this color",
+      "answer": "",
+      "record": "records/par-after-rook-white.txt"
+    },
+    {
+      "id": "par-after-queen-black",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-move",
+      "verdict": "not testable",
+      "why": "the engine cannot be set up",
+      "answer": "",
+      "record": "records/par-after-queen-black.txt"
+    },
+    {
+      "id": "par-after-queen-white",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-move",
+      "verdict": "not applicable",
+      "why": "the engine does not play this color",
+      "answer": "",
+      "record": "records/par-after-queen-white.txt"
+    },
+    {
+      "id": "par-after-king-black",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-move",
+      "verdict": "not testable",
+      "why": "the engine cannot be set up",
+      "answer": "",
+      "record": "records/par-after-king-black.txt"
+    },
+    {
+      "id": "par-after-king-white",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-move",
+      "verdict": "not applicable",
+      "why": "the engine does not play this color",
+      "answer": "",
+      "record": "records/par-after-king-white.txt"
+    },
+    {
+      "id": "par-after-pawn-capture-black",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-capture",
+      "verdict": "not testable",
+      "why": "the engine cannot be set up",
+      "answer": "",
+      "record": "records/par-after-pawn-capture-black.txt"
+    },
+    {
+      "id": "par-after-pawn-capture-white",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-capture",
+      "verdict": "not applicable",
+      "why": "the engine does not play this color",
+      "answer": "",
+      "record": "records/par-after-pawn-capture-white.txt"
+    },
+    {
+      "id": "par-after-knight-capture-white",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-capture",
+      "verdict": "not applicable",
+      "why": "the engine does not play this color",
+      "answer": "",
+      "record": "records/par-after-knight-capture-white.txt"
+    },
+    {
+      "id": "par-after-knight-capture-black",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-capture",
+      "verdict": "not testable",
+      "why": "the engine cannot be set up",
+      "answer": "",
+      "record": "records/par-after-knight-capture-black.txt"
+    },
+    {
+      "id": "par-after-bishop-capture-black",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-capture",
+      "verdict": "not testable",
+      "why": "the engine cannot be set up",
+      "answer": "",
+      "record": "records/par-after-bishop-capture-black.txt"
+    },
+    {
+      "id": "par-after-bishop-capture-white",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-capture",
+      "verdict": "not applicable",
+      "why": "the engine does not play this color",
+      "answer": "",
+      "record": "records/par-after-bishop-capture-white.txt"
+    },
+    {
+      "id": "par-after-rook-capture-white",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-capture",
+      "verdict": "not applicable",
+      "why": "the engine does not play this color",
+      "answer": "",
+      "record": "records/par-after-rook-capture-white.txt"
+    },
+    {
+      "id": "par-after-rook-capture-black",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-capture",
+      "verdict": "not testable",
+      "why": "the engine cannot be set up",
+      "answer": "",
+      "record": "records/par-after-rook-capture-black.txt"
+    },
+    {
+      "id": "par-after-queen-capture-black",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-capture",
+      "verdict": "not testable",
+      "why": "the engine cannot be set up",
+      "answer": "",
+      "record": "records/par-after-queen-capture-black.txt"
+    },
+    {
+      "id": "par-after-queen-capture-white",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-capture",
+      "verdict": "not applicable",
+      "why": "the engine does not play this color",
+      "answer": "",
+      "record": "records/par-after-queen-capture-white.txt"
+    },
+    {
+      "id": "par-after-king-capture-white",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-capture",
+      "verdict": "not applicable",
+      "why": "the engine does not play this color",
+      "answer": "",
+      "record": "records/par-after-king-capture-white.txt"
+    },
+    {
+      "id": "par-after-king-capture-black",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-capture",
+      "verdict": "not testable",
+      "why": "the engine cannot be set up",
+      "answer": "",
+      "record": "records/par-after-king-capture-black.txt"
+    },
+    {
+      "id": "par-opponent-castles-white-short",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-castles",
+      "verdict": "not testable",
+      "why": "the engine cannot be set up",
+      "answer": "",
+      "record": "records/par-opponent-castles-white-short.txt"
+    },
+    {
+      "id": "par-opponent-castles-black-short",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-castles",
+      "verdict": "not applicable",
+      "why": "the engine does not play this color",
+      "answer": "",
+      "record": "records/par-opponent-castles-black-short.txt"
+    },
+    {
+      "id": "par-opponent-castles-white-long",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-castles",
+      "verdict": "not testable",
+      "why": "the engine cannot be set up",
+      "answer": "",
+      "record": "records/par-opponent-castles-white-long.txt"
+    },
+    {
+      "id": "par-opponent-castles-black-long",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-castles",
+      "verdict": "not applicable",
+      "why": "the engine does not play this color",
+      "answer": "",
+      "record": "records/par-opponent-castles-black-long.txt"
+    },
+    {
+      "id": "par-opponent-en-passant-white-a",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-en-passant",
+      "verdict": "not applicable",
+      "why": "no test or game showed the engine making a double step, so its pawn cannot be taken en passant",
+      "answer": "",
+      "record": "records/par-opponent-en-passant-white-a.txt"
+    },
+    {
+      "id": "par-opponent-en-passant-white-c",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-en-passant",
+      "verdict": "not applicable",
+      "why": "no test or game showed the engine making a double step, so its pawn cannot be taken en passant",
+      "answer": "",
+      "record": "records/par-opponent-en-passant-white-c.txt"
+    },
+    {
+      "id": "par-opponent-en-passant-white-e",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-en-passant",
+      "verdict": "not applicable",
+      "why": "no test or game showed the engine making a double step, so its pawn cannot be taken en passant",
+      "answer": "",
+      "record": "records/par-opponent-en-passant-white-e.txt"
+    },
+    {
+      "id": "par-opponent-en-passant-white-f",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-en-passant",
+      "verdict": "not applicable",
+      "why": "no test or game showed the engine making a double step, so its pawn cannot be taken en passant",
+      "answer": "",
+      "record": "records/par-opponent-en-passant-white-f.txt"
+    },
+    {
+      "id": "par-opponent-en-passant-white-h",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-en-passant",
+      "verdict": "not applicable",
+      "why": "no test or game showed the engine making a double step, so its pawn cannot be taken en passant",
+      "answer": "",
+      "record": "records/par-opponent-en-passant-white-h.txt"
+    },
+    {
+      "id": "par-opponent-en-passant-black-a",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-en-passant",
+      "verdict": "not applicable",
+      "why": "no test or game showed the engine making a double step, so its pawn cannot be taken en passant",
+      "answer": "",
+      "record": "records/par-opponent-en-passant-black-a.txt"
+    },
+    {
+      "id": "par-opponent-en-passant-black-c",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-en-passant",
+      "verdict": "not applicable",
+      "why": "no test or game showed the engine making a double step, so its pawn cannot be taken en passant",
+      "answer": "",
+      "record": "records/par-opponent-en-passant-black-c.txt"
+    },
+    {
+      "id": "par-opponent-en-passant-black-d",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-en-passant",
+      "verdict": "not applicable",
+      "why": "no test or game showed the engine making a double step, so its pawn cannot be taken en passant",
+      "answer": "",
+      "record": "records/par-opponent-en-passant-black-d.txt"
+    },
+    {
+      "id": "par-opponent-en-passant-black-e",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-en-passant",
+      "verdict": "not applicable",
+      "why": "no test or game showed the engine making a double step, so its pawn cannot be taken en passant",
+      "answer": "",
+      "record": "records/par-opponent-en-passant-black-e.txt"
+    },
+    {
+      "id": "par-opponent-en-passant-black-g",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-en-passant",
+      "verdict": "not applicable",
+      "why": "no test or game showed the engine making a double step, so its pawn cannot be taken en passant",
+      "answer": "",
+      "record": "records/par-opponent-en-passant-black-g.txt"
+    },
+    {
+      "id": "par-opponent-castles-white-short-check",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-castles",
+      "verdict": "not testable",
+      "why": "the engine cannot be set up",
+      "answer": "",
+      "record": "records/par-opponent-castles-white-short-check.txt"
+    },
+    {
+      "id": "par-opponent-castles-white-long-check",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-castles",
+      "verdict": "not testable",
+      "why": "the engine cannot be set up",
+      "answer": "",
+      "record": "records/par-opponent-castles-white-long-check.txt"
+    },
+    {
+      "id": "par-opponent-castles-black-short-check",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-castles",
+      "verdict": "not applicable",
+      "why": "the engine does not play this color",
+      "answer": "",
+      "record": "records/par-opponent-castles-black-short-check.txt"
+    },
+    {
+      "id": "par-opponent-castles-black-long-check",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-castles",
+      "verdict": "not applicable",
+      "why": "the engine does not play this color",
+      "answer": "",
+      "record": "records/par-opponent-castles-black-long-check.txt"
+    },
+    {
+      "id": "par-opponent-castles-white-long-rook-attacked",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-castles",
+      "verdict": "not testable",
+      "why": "the engine cannot be set up",
+      "answer": "",
+      "record": "records/par-opponent-castles-white-long-rook-attacked.txt"
+    },
+    {
+      "id": "par-opponent-promotes-white-queen",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-promotes",
+      "verdict": "not testable",
+      "why": "the engine cannot be set up",
+      "answer": "",
+      "record": "records/par-opponent-promotes-white-queen.txt"
+    },
+    {
+      "id": "par-opponent-promotes-white-queen-capture",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-promotes",
+      "verdict": "not testable",
+      "why": "the engine cannot be set up",
+      "answer": "",
+      "record": "records/par-opponent-promotes-white-queen-capture.txt"
+    },
+    {
+      "id": "par-opponent-promotes-white-rook",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-promotes",
+      "verdict": "not testable",
+      "why": "the engine cannot be set up",
+      "answer": "",
+      "record": "records/par-opponent-promotes-white-rook.txt"
+    },
+    {
+      "id": "par-opponent-promotes-white-rook-capture",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-promotes",
+      "verdict": "not testable",
+      "why": "the engine cannot be set up",
+      "answer": "",
+      "record": "records/par-opponent-promotes-white-rook-capture.txt"
+    },
+    {
+      "id": "par-opponent-promotes-white-bishop",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-promotes",
+      "verdict": "not testable",
+      "why": "the engine cannot be set up",
+      "answer": "",
+      "record": "records/par-opponent-promotes-white-bishop.txt"
+    },
+    {
+      "id": "par-opponent-promotes-white-bishop-capture",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-promotes",
+      "verdict": "not testable",
+      "why": "the engine cannot be set up",
+      "answer": "",
+      "record": "records/par-opponent-promotes-white-bishop-capture.txt"
+    },
+    {
+      "id": "par-opponent-promotes-white-knight",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-promotes",
+      "verdict": "not testable",
+      "why": "the engine cannot be set up",
+      "answer": "",
+      "record": "records/par-opponent-promotes-white-knight.txt"
+    },
+    {
+      "id": "par-opponent-promotes-white-knight-capture",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-promotes",
+      "verdict": "not testable",
+      "why": "the engine cannot be set up",
+      "answer": "",
+      "record": "records/par-opponent-promotes-white-knight-capture.txt"
+    },
+    {
+      "id": "par-opponent-promotes-black-queen",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-promotes",
+      "verdict": "not applicable",
+      "why": "the engine does not play this color",
+      "answer": "",
+      "record": "records/par-opponent-promotes-black-queen.txt"
+    },
+    {
+      "id": "par-opponent-promotes-black-queen-capture",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-promotes",
+      "verdict": "not applicable",
+      "why": "the engine does not play this color",
+      "answer": "",
+      "record": "records/par-opponent-promotes-black-queen-capture.txt"
+    },
+    {
+      "id": "par-opponent-promotes-black-rook",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-promotes",
+      "verdict": "not applicable",
+      "why": "the engine does not play this color",
+      "answer": "",
+      "record": "records/par-opponent-promotes-black-rook.txt"
+    },
+    {
+      "id": "par-opponent-promotes-black-rook-capture",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-promotes",
+      "verdict": "not applicable",
+      "why": "the engine does not play this color",
+      "answer": "",
+      "record": "records/par-opponent-promotes-black-rook-capture.txt"
+    },
+    {
+      "id": "par-opponent-promotes-black-bishop",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-promotes",
+      "verdict": "not applicable",
+      "why": "the engine does not play this color",
+      "answer": "",
+      "record": "records/par-opponent-promotes-black-bishop.txt"
+    },
+    {
+      "id": "par-opponent-promotes-black-bishop-capture",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-promotes",
+      "verdict": "not applicable",
+      "why": "the engine does not play this color",
+      "answer": "",
+      "record": "records/par-opponent-promotes-black-bishop-capture.txt"
+    },
+    {
+      "id": "par-opponent-promotes-black-knight",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-promotes",
+      "verdict": "not applicable",
+      "why": "the engine does not play this color",
+      "answer": "",
+      "record": "records/par-opponent-promotes-black-knight.txt"
+    },
+    {
+      "id": "par-opponent-promotes-black-knight-capture",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-promotes",
+      "verdict": "not applicable",
+      "why": "the engine does not play this color",
+      "answer": "",
+      "record": "records/par-opponent-promotes-black-knight-capture.txt"
+    },
+    {
+      "id": "par-promotion-only-white",
+      "tier": "Par",
+      "condition": "Par 2",
+      "kind": "promotion",
+      "verdict": "not applicable",
+      "why": "the engine does not play this color",
+      "answer": "",
+      "record": "records/par-promotion-only-white.txt"
+    },
+    {
+      "id": "par-promotion-only-black",
+      "tier": "Par",
+      "condition": "Par 2",
+      "kind": "promotion",
+      "verdict": "not testable",
+      "why": "the engine cannot be set up",
+      "answer": "",
+      "record": "records/par-promotion-only-black.txt"
+    },
+    {
+      "id": "par-follows-castling-white-short",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-castles",
+      "verdict": "not testable",
+      "why": "the engine cannot be set up",
+      "answer": "",
+      "record": "records/par-follows-castling-white-short.txt"
+    },
+    {
+      "id": "par-follows-castling-white-long",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-castles",
+      "verdict": "not testable",
+      "why": "the engine cannot be set up",
+      "answer": "",
+      "record": "records/par-follows-castling-white-long.txt"
+    },
+    {
+      "id": "par-follows-castling-black-short",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-castles",
+      "verdict": "not applicable",
+      "why": "the engine does not play this color",
+      "answer": "",
+      "record": "records/par-follows-castling-black-short.txt"
+    },
+    {
+      "id": "par-follows-castling-black-long",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-castles",
+      "verdict": "not applicable",
+      "why": "the engine does not play this color",
+      "answer": "",
+      "record": "records/par-follows-castling-black-long.txt"
+    },
+    {
+      "id": "par-follows-castling-white-long-later",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-castles",
+      "verdict": "not testable",
+      "why": "the engine cannot be set up",
+      "answer": "",
+      "record": "records/par-follows-castling-white-long-later.txt"
+    },
+    {
+      "id": "par-follows-castling-black-short-later",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-castles",
+      "verdict": "not applicable",
+      "why": "the engine does not play this color",
+      "answer": "",
+      "record": "records/par-follows-castling-black-short-later.txt"
+    },
+    {
+      "id": "par-follows-en-passant-white-toward-a",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-en-passant",
+      "verdict": "not applicable",
+      "why": "no test or game showed the engine making a double step, so its pawn cannot be taken en passant",
+      "answer": "",
+      "record": "records/par-follows-en-passant-white-toward-a.txt"
+    },
+    {
+      "id": "par-follows-en-passant-white-toward-h",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-en-passant",
+      "verdict": "not applicable",
+      "why": "no test or game showed the engine making a double step, so its pawn cannot be taken en passant",
+      "answer": "",
+      "record": "records/par-follows-en-passant-white-toward-h.txt"
+    },
+    {
+      "id": "par-follows-en-passant-black-toward-a",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-en-passant",
+      "verdict": "not applicable",
+      "why": "no test or game showed the engine making a double step, so its pawn cannot be taken en passant",
+      "answer": "",
+      "record": "records/par-follows-en-passant-black-toward-a.txt"
+    },
+    {
+      "id": "par-follows-en-passant-black-toward-h",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-en-passant",
+      "verdict": "not applicable",
+      "why": "no test or game showed the engine making a double step, so its pawn cannot be taken en passant",
+      "answer": "",
+      "record": "records/par-follows-en-passant-black-toward-h.txt"
+    },
+    {
+      "id": "par-follows-en-passant-white-toward-h-later",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-en-passant",
+      "verdict": "not applicable",
+      "why": "no test or game showed the engine making a double step, so its pawn cannot be taken en passant",
+      "answer": "",
+      "record": "records/par-follows-en-passant-white-toward-h-later.txt"
+    },
+    {
+      "id": "par-follows-en-passant-black-toward-a-later",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-en-passant",
+      "verdict": "not applicable",
+      "why": "no test or game showed the engine making a double step, so its pawn cannot be taken en passant",
+      "answer": "",
+      "record": "records/par-follows-en-passant-black-toward-a-later.txt"
+    },
+    {
+      "id": "par-follows-promotion-white-queen",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-promotes",
+      "verdict": "not testable",
+      "why": "the engine cannot be set up",
+      "answer": "",
+      "record": "records/par-follows-promotion-white-queen.txt"
+    },
+    {
+      "id": "par-follows-promotion-white-knight",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-promotes",
+      "verdict": "not testable",
+      "why": "the engine cannot be set up",
+      "answer": "",
+      "record": "records/par-follows-promotion-white-knight.txt"
+    },
+    {
+      "id": "par-follows-promotion-black-queen",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-promotes",
+      "verdict": "not applicable",
+      "why": "the engine does not play this color",
+      "answer": "",
+      "record": "records/par-follows-promotion-black-queen.txt"
+    },
+    {
+      "id": "par-follows-promotion-black-knight",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-promotes",
+      "verdict": "not applicable",
+      "why": "the engine does not play this color",
+      "answer": "",
+      "record": "records/par-follows-promotion-black-knight.txt"
+    },
+    {
+      "id": "par-follows-promotion-black-queen-later",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-promotes",
+      "verdict": "not applicable",
+      "why": "the engine does not play this color",
+      "answer": "",
+      "record": "records/par-follows-promotion-black-queen-later.txt"
+    },
+    {
+      "id": "par-follows-promotion-white-knight-later",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-promotes",
+      "verdict": "not testable",
+      "why": "the engine cannot be set up",
+      "answer": "",
+      "record": "records/par-follows-promotion-white-knight-later.txt"
+    },
+    {
+      "id": "par-follows-double-step-white-c",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-double-step",
+      "verdict": "not testable",
+      "why": "the engine cannot be set up",
+      "answer": "",
+      "record": "records/par-follows-double-step-white-c.txt"
+    },
+    {
+      "id": "par-follows-double-step-white-a",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-double-step",
+      "verdict": "not testable",
+      "why": "the engine cannot be set up",
+      "answer": "",
+      "record": "records/par-follows-double-step-white-a.txt"
+    },
+    {
+      "id": "par-follows-double-step-white-e-later",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-double-step",
+      "verdict": "not testable",
+      "why": "the engine cannot be set up",
+      "answer": "",
+      "record": "records/par-follows-double-step-white-e-later.txt"
+    },
+    {
+      "id": "par-follows-double-step-black-b",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-double-step",
+      "verdict": "not applicable",
+      "why": "the engine does not play this color",
+      "answer": "",
+      "record": "records/par-follows-double-step-black-b.txt"
+    },
+    {
+      "id": "par-follows-double-step-black-g",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-double-step",
+      "verdict": "not applicable",
+      "why": "the engine does not play this color",
+      "answer": "",
+      "record": "records/par-follows-double-step-black-g.txt"
+    },
+    {
+      "id": "par-follows-double-step-black-d-later",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-double-step",
+      "verdict": "not applicable",
+      "why": "the engine does not play this color",
+      "answer": "",
+      "record": "records/par-follows-double-step-black-d-later.txt"
+    },
+    {
+      "id": "birdie-no-castle-through-check",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "castling-not-allowed",
+      "verdict": "not testable",
+      "why": "the engine cannot be set up",
+      "answer": "",
+      "record": "records/birdie-no-castle-through-check.txt"
+    },
+    {
+      "id": "birdie-no-castle-into-check",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "castling-not-allowed",
+      "verdict": "not testable",
+      "why": "the engine cannot be set up",
+      "answer": "",
+      "record": "records/birdie-no-castle-into-check.txt"
+    },
+    {
+      "id": "birdie-no-castle-out-of-check",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "castling-not-allowed",
+      "verdict": "not testable",
+      "why": "the engine cannot be set up",
+      "answer": "",
+      "record": "records/birdie-no-castle-out-of-check.txt"
+    },
+    {
+      "id": "birdie-no-castle-after-king-moved",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "castling-not-allowed",
+      "verdict": "not applicable",
+      "why": "the engine does not play this color",
+      "answer": "",
+      "record": "records/birdie-no-castle-after-king-moved.txt"
+    },
+    {
+      "id": "birdie-no-castle-after-rook-moved-white-kingside",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "castling-not-allowed",
+      "verdict": "not applicable",
+      "why": "the engine does not play this color",
+      "answer": "",
+      "record": "records/birdie-no-castle-after-rook-moved-white-kingside.txt"
+    },
+    {
+      "id": "birdie-no-castle-after-rook-moved-white-queenside",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "castling-not-allowed",
+      "verdict": "not applicable",
+      "why": "the engine does not play this color",
+      "answer": "",
+      "record": "records/birdie-no-castle-after-rook-moved-white-queenside.txt"
+    },
+    {
+      "id": "birdie-no-castle-after-rook-moved-black-kingside",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "castling-not-allowed",
+      "verdict": "not testable",
+      "why": "the engine cannot be set up",
+      "answer": "",
+      "record": "records/birdie-no-castle-after-rook-moved-black-kingside.txt"
+    },
+    {
+      "id": "birdie-no-castle-after-rook-moved-black-queenside",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "castling-not-allowed",
+      "verdict": "not testable",
+      "why": "the engine cannot be set up",
+      "answer": "",
+      "record": "records/birdie-no-castle-after-rook-moved-black-queenside.txt"
+    },
+    {
+      "id": "birdie-no-castle-after-rook-captured-white",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "castling-not-allowed",
+      "verdict": "not applicable",
+      "why": "the engine does not play this color",
+      "answer": "",
+      "record": "records/birdie-no-castle-after-rook-captured-white.txt"
+    },
+    {
+      "id": "birdie-no-castle-after-rook-captured-black",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "castling-not-allowed",
+      "verdict": "not testable",
+      "why": "the engine cannot be set up",
+      "answer": "",
+      "record": "records/birdie-no-castle-after-rook-captured-black.txt"
+    },
+    {
+      "id": "birdie-no-castle-through-check-queenside-white",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "castling-not-allowed",
+      "verdict": "not applicable",
+      "why": "the engine does not play this color",
+      "answer": "",
+      "record": "records/birdie-no-castle-through-check-queenside-white.txt"
+    },
+    {
+      "id": "birdie-no-castle-through-check-queenside-black",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "castling-not-allowed",
+      "verdict": "not testable",
+      "why": "the engine cannot be set up",
+      "answer": "",
+      "record": "records/birdie-no-castle-through-check-queenside-black.txt"
+    },
+    {
+      "id": "birdie-only-move-en-passant-white",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "en-passant",
+      "verdict": "not applicable",
+      "why": "the engine does not play this color",
+      "answer": "",
+      "record": "records/birdie-only-move-en-passant-white.txt"
+    },
+    {
+      "id": "birdie-only-move-en-passant-black",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "en-passant",
+      "verdict": "not testable",
+      "why": "the engine cannot be set up",
+      "answer": "",
+      "record": "records/birdie-only-move-en-passant-black.txt"
+    },
+    {
+      "id": "birdie-only-move-double-step-white",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "double-step",
+      "verdict": "not applicable",
+      "why": "the engine does not play this color",
+      "answer": "",
+      "record": "records/birdie-only-move-double-step-white.txt"
+    },
+    {
+      "id": "birdie-only-move-double-step-black",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "double-step",
+      "verdict": "not testable",
+      "why": "the engine cannot be set up",
+      "answer": "",
+      "record": "records/birdie-only-move-double-step-black.txt"
+    },
+    {
+      "id": "birdie-en-passant-exposes-king-rank",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "pin",
+      "verdict": "not applicable",
+      "why": "the engine does not play this color",
+      "answer": "",
+      "record": "records/birdie-en-passant-exposes-king-rank.txt"
+    },
+    {
+      "id": "birdie-en-passant-exposes-king-line",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "pin",
+      "verdict": "not applicable",
+      "why": "the engine does not play this color",
+      "answer": "",
+      "record": "records/birdie-en-passant-exposes-king-line.txt"
+    },
+    {
+      "id": "birdie-en-passant-too-late-white",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "en-passant-too-late",
+      "verdict": "not applicable",
+      "why": "the engine does not play this color",
+      "answer": "",
+      "record": "records/birdie-en-passant-too-late-white.txt"
+    },
+    {
+      "id": "birdie-en-passant-too-late-black",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "en-passant-too-late",
+      "verdict": "not testable",
+      "why": "the engine cannot be set up",
+      "answer": "",
+      "record": "records/birdie-en-passant-too-late-black.txt"
+    },
+    {
+      "id": "birdie-check-by-pawn",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "check",
+      "verdict": "not testable",
+      "why": "the engine cannot be set up",
+      "answer": "",
+      "record": "records/birdie-check-by-pawn.txt"
+    },
+    {
+      "id": "birdie-check-by-knight",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "check",
+      "verdict": "not testable",
+      "why": "the engine cannot be set up",
+      "answer": "",
+      "record": "records/birdie-check-by-knight.txt"
+    },
+    {
+      "id": "birdie-check-by-bishop",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "check",
+      "verdict": "not applicable",
+      "why": "the engine does not play this color",
+      "answer": "",
+      "record": "records/birdie-check-by-bishop.txt"
+    },
+    {
+      "id": "birdie-check-by-rook",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "check",
+      "verdict": "not testable",
+      "why": "the engine cannot be set up",
+      "answer": "",
+      "record": "records/birdie-check-by-rook.txt"
+    },
+    {
+      "id": "birdie-check-by-queen",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "check",
+      "verdict": "not testable",
+      "why": "the engine cannot be set up",
+      "answer": "",
+      "record": "records/birdie-check-by-queen.txt"
+    },
+    {
+      "id": "birdie-double-check-1",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "check",
+      "verdict": "not testable",
+      "why": "the engine cannot be set up",
+      "answer": "",
+      "record": "records/birdie-double-check-1.txt"
+    },
+    {
+      "id": "birdie-double-check-2",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "check",
+      "verdict": "not applicable",
+      "why": "the engine does not play this color",
+      "answer": "",
+      "record": "records/birdie-double-check-2.txt"
+    },
+    {
+      "id": "birdie-pinned-by-bishop",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "pin",
+      "verdict": "not applicable",
+      "why": "the engine does not play this color",
+      "answer": "",
+      "record": "records/birdie-pinned-by-bishop.txt"
+    },
+    {
+      "id": "birdie-pinned-by-rook",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "pin",
+      "verdict": "not testable",
+      "why": "the engine cannot be set up",
+      "answer": "",
+      "record": "records/birdie-pinned-by-rook.txt"
+    },
+    {
+      "id": "birdie-pinned-by-queen",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "pin",
+      "verdict": "not testable",
+      "why": "the engine cannot be set up",
+      "answer": "",
+      "record": "records/birdie-pinned-by-queen.txt"
+    },
+    {
+      "id": "birdie-only-move-king",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "one-legal-move",
+      "verdict": "not testable",
+      "why": "the engine cannot be set up",
+      "answer": "",
+      "record": "records/birdie-only-move-king.txt"
+    },
+    {
+      "id": "birdie-only-move-block",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "one-legal-move",
+      "verdict": "not testable",
+      "why": "the engine cannot be set up",
+      "answer": "",
+      "record": "records/birdie-only-move-block.txt"
+    },
+    {
+      "id": "birdie-only-move-capture",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "one-legal-move",
+      "verdict": "not testable",
+      "why": "the engine cannot be set up",
+      "answer": "",
+      "record": "records/birdie-only-move-capture.txt"
+    },
+    {
+      "id": "birdie-few-pieces-two-knights-white",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "plays-on",
+      "verdict": "not applicable",
+      "why": "the engine does not play this color",
+      "answer": "",
+      "record": "records/birdie-few-pieces-two-knights-white.txt"
+    },
+    {
+      "id": "birdie-few-pieces-two-knights-black",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "plays-on",
+      "verdict": "not testable",
+      "why": "the engine cannot be set up",
+      "answer": "",
+      "record": "records/birdie-few-pieces-two-knights-black.txt"
+    },
+    {
+      "id": "birdie-few-pieces-bishop-knight-white",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "plays-on",
+      "verdict": "not applicable",
+      "why": "the engine does not play this color",
+      "answer": "",
+      "record": "records/birdie-few-pieces-bishop-knight-white.txt"
+    },
+    {
+      "id": "birdie-few-pieces-bishop-knight-black",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "plays-on",
+      "verdict": "not testable",
+      "why": "the engine cannot be set up",
+      "answer": "",
+      "record": "records/birdie-few-pieces-bishop-knight-black.txt"
+    },
+    {
+      "id": "birdie-played-on-repetition-black",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "plays-on",
+      "verdict": "not testable",
+      "why": "the engine cannot be set up",
+      "answer": "",
+      "record": "records/birdie-played-on-repetition-black.txt"
+    },
+    {
+      "id": "birdie-played-on-repetition-white",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "plays-on",
+      "verdict": "not applicable",
+      "why": "the engine does not play this color",
+      "answer": "",
+      "record": "records/birdie-played-on-repetition-white.txt"
+    },
+    {
+      "id": "birdie-played-on-fifty",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "plays-on",
+      "verdict": "not applicable",
+      "why": "the engine does not play this color",
+      "answer": "",
+      "record": "records/birdie-played-on-fifty.txt"
+    },
+    {
+      "id": "birdie-castle-best-white-short-1",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "not applicable",
+      "why": "the engine does not play this color",
+      "answer": "",
+      "record": "records/birdie-castle-best-white-short-1.txt"
+    },
+    {
+      "id": "birdie-castle-best-white-short-2",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "not applicable",
+      "why": "the engine does not play this color",
+      "answer": "",
+      "record": "records/birdie-castle-best-white-short-2.txt"
+    },
+    {
+      "id": "birdie-castle-best-white-short-3",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "not applicable",
+      "why": "the engine does not play this color",
+      "answer": "",
+      "record": "records/birdie-castle-best-white-short-3.txt"
+    },
+    {
+      "id": "birdie-castle-best-white-short-4",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "not applicable",
+      "why": "the engine does not play this color",
+      "answer": "",
+      "record": "records/birdie-castle-best-white-short-4.txt"
+    },
+    {
+      "id": "birdie-castle-best-white-short-5",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "not applicable",
+      "why": "the engine does not play this color",
+      "answer": "",
+      "record": "records/birdie-castle-best-white-short-5.txt"
+    },
+    {
+      "id": "birdie-castle-best-white-long-1",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "not applicable",
+      "why": "the engine does not play this color",
+      "answer": "",
+      "record": "records/birdie-castle-best-white-long-1.txt"
+    },
+    {
+      "id": "birdie-castle-best-white-long-2",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "not applicable",
+      "why": "the engine does not play this color",
+      "answer": "",
+      "record": "records/birdie-castle-best-white-long-2.txt"
+    },
+    {
+      "id": "birdie-castle-best-white-long-3",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "not applicable",
+      "why": "the engine does not play this color",
+      "answer": "",
+      "record": "records/birdie-castle-best-white-long-3.txt"
+    },
+    {
+      "id": "birdie-castle-best-white-long-4",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "not applicable",
+      "why": "the engine does not play this color",
+      "answer": "",
+      "record": "records/birdie-castle-best-white-long-4.txt"
+    },
+    {
+      "id": "birdie-castle-best-white-long-5",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "not applicable",
+      "why": "the engine does not play this color",
+      "answer": "",
+      "record": "records/birdie-castle-best-white-long-5.txt"
+    },
+    {
+      "id": "birdie-castle-best-black-short-1",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "not testable",
+      "why": "the engine cannot be set up",
+      "answer": "",
+      "record": "records/birdie-castle-best-black-short-1.txt"
+    },
+    {
+      "id": "birdie-castle-best-black-short-2",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "not testable",
+      "why": "the engine cannot be set up",
+      "answer": "",
+      "record": "records/birdie-castle-best-black-short-2.txt"
+    },
+    {
+      "id": "birdie-castle-best-black-short-3",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "not testable",
+      "why": "the engine cannot be set up",
+      "answer": "",
+      "record": "records/birdie-castle-best-black-short-3.txt"
+    },
+    {
+      "id": "birdie-castle-best-black-short-4",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "not testable",
+      "why": "the engine cannot be set up",
+      "answer": "",
+      "record": "records/birdie-castle-best-black-short-4.txt"
+    },
+    {
+      "id": "birdie-castle-best-black-short-5",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "not testable",
+      "why": "the engine cannot be set up",
+      "answer": "",
+      "record": "records/birdie-castle-best-black-short-5.txt"
+    },
+    {
+      "id": "birdie-castle-best-black-long-1",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "not testable",
+      "why": "the engine cannot be set up",
+      "answer": "",
+      "record": "records/birdie-castle-best-black-long-1.txt"
+    },
+    {
+      "id": "birdie-castle-best-black-long-2",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "not testable",
+      "why": "the engine cannot be set up",
+      "answer": "",
+      "record": "records/birdie-castle-best-black-long-2.txt"
+    },
+    {
+      "id": "birdie-castle-best-black-long-3",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "not testable",
+      "why": "the engine cannot be set up",
+      "answer": "",
+      "record": "records/birdie-castle-best-black-long-3.txt"
+    },
+    {
+      "id": "birdie-castle-best-black-long-4",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "not testable",
+      "why": "the engine cannot be set up",
+      "answer": "",
+      "record": "records/birdie-castle-best-black-long-4.txt"
+    },
+    {
+      "id": "birdie-castle-best-black-long-5",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "not testable",
+      "why": "the engine cannot be set up",
+      "answer": "",
+      "record": "records/birdie-castle-best-black-long-5.txt"
+    },
+    {
+      "id": "birdie-castle-few-white-short-1",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "not applicable",
+      "why": "the engine does not play this color",
+      "answer": "",
+      "record": "records/birdie-castle-few-white-short-1.txt"
+    },
+    {
+      "id": "birdie-castle-few-white-short-2",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "not applicable",
+      "why": "the engine does not play this color",
+      "answer": "",
+      "record": "records/birdie-castle-few-white-short-2.txt"
+    },
+    {
+      "id": "birdie-castle-few-white-short-3",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "not applicable",
+      "why": "the engine does not play this color",
+      "answer": "",
+      "record": "records/birdie-castle-few-white-short-3.txt"
+    },
+    {
+      "id": "birdie-castle-few-white-short-4",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "not applicable",
+      "why": "the engine does not play this color",
+      "answer": "",
+      "record": "records/birdie-castle-few-white-short-4.txt"
+    },
+    {
+      "id": "birdie-castle-few-white-short-5",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "not applicable",
+      "why": "the engine does not play this color",
+      "answer": "",
+      "record": "records/birdie-castle-few-white-short-5.txt"
+    },
+    {
+      "id": "birdie-castle-few-white-short-6",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "not applicable",
+      "why": "the engine does not play this color",
+      "answer": "",
+      "record": "records/birdie-castle-few-white-short-6.txt"
+    },
+    {
+      "id": "birdie-castle-few-white-short-7",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "not applicable",
+      "why": "the engine does not play this color",
+      "answer": "",
+      "record": "records/birdie-castle-few-white-short-7.txt"
+    },
+    {
+      "id": "birdie-castle-few-white-short-8",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "not applicable",
+      "why": "the engine does not play this color",
+      "answer": "",
+      "record": "records/birdie-castle-few-white-short-8.txt"
+    },
+    {
+      "id": "birdie-castle-few-white-long-1",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "not applicable",
+      "why": "the engine does not play this color",
+      "answer": "",
+      "record": "records/birdie-castle-few-white-long-1.txt"
+    },
+    {
+      "id": "birdie-castle-few-white-long-2",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "not applicable",
+      "why": "the engine does not play this color",
+      "answer": "",
+      "record": "records/birdie-castle-few-white-long-2.txt"
+    },
+    {
+      "id": "birdie-castle-few-white-long-3",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "not applicable",
+      "why": "the engine does not play this color",
+      "answer": "",
+      "record": "records/birdie-castle-few-white-long-3.txt"
+    },
+    {
+      "id": "birdie-castle-few-white-long-4",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "not applicable",
+      "why": "the engine does not play this color",
+      "answer": "",
+      "record": "records/birdie-castle-few-white-long-4.txt"
+    },
+    {
+      "id": "birdie-castle-few-white-long-5",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "not applicable",
+      "why": "the engine does not play this color",
+      "answer": "",
+      "record": "records/birdie-castle-few-white-long-5.txt"
+    },
+    {
+      "id": "birdie-castle-few-white-long-6",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "not applicable",
+      "why": "the engine does not play this color",
+      "answer": "",
+      "record": "records/birdie-castle-few-white-long-6.txt"
+    },
+    {
+      "id": "birdie-castle-few-white-long-7",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "not applicable",
+      "why": "the engine does not play this color",
+      "answer": "",
+      "record": "records/birdie-castle-few-white-long-7.txt"
+    },
+    {
+      "id": "birdie-castle-few-white-long-8",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "not applicable",
+      "why": "the engine does not play this color",
+      "answer": "",
+      "record": "records/birdie-castle-few-white-long-8.txt"
+    },
+    {
+      "id": "birdie-castle-few-white-long-9",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "not applicable",
+      "why": "the engine does not play this color",
+      "answer": "",
+      "record": "records/birdie-castle-few-white-long-9.txt"
+    },
+    {
+      "id": "birdie-castle-few-white-long-10",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "not applicable",
+      "why": "the engine does not play this color",
+      "answer": "",
+      "record": "records/birdie-castle-few-white-long-10.txt"
+    },
+    {
+      "id": "birdie-castle-few-black-short-1",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "not testable",
+      "why": "the engine cannot be set up",
+      "answer": "",
+      "record": "records/birdie-castle-few-black-short-1.txt"
+    },
+    {
+      "id": "birdie-castle-few-black-short-2",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "not testable",
+      "why": "the engine cannot be set up",
+      "answer": "",
+      "record": "records/birdie-castle-few-black-short-2.txt"
+    },
+    {
+      "id": "birdie-castle-few-black-short-3",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "not testable",
+      "why": "the engine cannot be set up",
+      "answer": "",
+      "record": "records/birdie-castle-few-black-short-3.txt"
+    },
+    {
+      "id": "birdie-castle-few-black-short-4",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "not testable",
+      "why": "the engine cannot be set up",
+      "answer": "",
+      "record": "records/birdie-castle-few-black-short-4.txt"
+    },
+    {
+      "id": "birdie-castle-few-black-short-5",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "not testable",
+      "why": "the engine cannot be set up",
+      "answer": "",
+      "record": "records/birdie-castle-few-black-short-5.txt"
+    },
+    {
+      "id": "birdie-castle-few-black-short-6",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "not testable",
+      "why": "the engine cannot be set up",
+      "answer": "",
+      "record": "records/birdie-castle-few-black-short-6.txt"
+    },
+    {
+      "id": "birdie-castle-few-black-short-7",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "not testable",
+      "why": "the engine cannot be set up",
+      "answer": "",
+      "record": "records/birdie-castle-few-black-short-7.txt"
+    },
+    {
+      "id": "birdie-castle-few-black-short-8",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "not testable",
+      "why": "the engine cannot be set up",
+      "answer": "",
+      "record": "records/birdie-castle-few-black-short-8.txt"
+    },
+    {
+      "id": "birdie-castle-few-black-long-1",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "not testable",
+      "why": "the engine cannot be set up",
+      "answer": "",
+      "record": "records/birdie-castle-few-black-long-1.txt"
+    },
+    {
+      "id": "birdie-castle-few-black-long-2",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "not testable",
+      "why": "the engine cannot be set up",
+      "answer": "",
+      "record": "records/birdie-castle-few-black-long-2.txt"
+    },
+    {
+      "id": "birdie-castle-few-black-long-3",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "not testable",
+      "why": "the engine cannot be set up",
+      "answer": "",
+      "record": "records/birdie-castle-few-black-long-3.txt"
+    },
+    {
+      "id": "birdie-castle-few-black-long-4",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "not testable",
+      "why": "the engine cannot be set up",
+      "answer": "",
+      "record": "records/birdie-castle-few-black-long-4.txt"
+    },
+    {
+      "id": "birdie-castle-few-black-long-5",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "not testable",
+      "why": "the engine cannot be set up",
+      "answer": "",
+      "record": "records/birdie-castle-few-black-long-5.txt"
+    },
+    {
+      "id": "birdie-castle-few-black-long-6",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "not testable",
+      "why": "the engine cannot be set up",
+      "answer": "",
+      "record": "records/birdie-castle-few-black-long-6.txt"
+    },
+    {
+      "id": "birdie-castle-few-black-long-7",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "not testable",
+      "why": "the engine cannot be set up",
+      "answer": "",
+      "record": "records/birdie-castle-few-black-long-7.txt"
+    },
+    {
+      "id": "birdie-castle-few-black-long-8",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "not testable",
+      "why": "the engine cannot be set up",
+      "answer": "",
+      "record": "records/birdie-castle-few-black-long-8.txt"
+    },
+    {
+      "id": "birdie-castle-few-black-long-9",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "not testable",
+      "why": "the engine cannot be set up",
+      "answer": "",
+      "record": "records/birdie-castle-few-black-long-9.txt"
+    },
+    {
+      "id": "birdie-castle-few-black-long-10",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "not testable",
+      "why": "the engine cannot be set up",
+      "answer": "",
+      "record": "records/birdie-castle-few-black-long-10.txt"
+    },
+    {
+      "id": "birdie-mate-next-white-1",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "plays-on",
+      "verdict": "not applicable",
+      "why": "the engine does not play this color",
+      "answer": "",
+      "record": "records/birdie-mate-next-white-1.txt"
+    },
+    {
+      "id": "birdie-mate-next-black-1",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "plays-on",
+      "verdict": "not testable",
+      "why": "the engine cannot be set up",
+      "answer": "",
+      "record": "records/birdie-mate-next-black-1.txt"
+    },
+    {
+      "id": "birdie-mate-next-white-2",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "plays-on",
+      "verdict": "not applicable",
+      "why": "the engine does not play this color",
+      "answer": "",
+      "record": "records/birdie-mate-next-white-2.txt"
+    },
+    {
+      "id": "birdie-mate-next-black-2",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "plays-on",
+      "verdict": "not testable",
+      "why": "the engine cannot be set up",
+      "answer": "",
+      "record": "records/birdie-mate-next-black-2.txt"
+    },
+    {
+      "id": "birdie-mate-next-white-3",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "plays-on",
+      "verdict": "not applicable",
+      "why": "the engine does not play this color",
+      "answer": "",
+      "record": "records/birdie-mate-next-white-3.txt"
+    },
+    {
+      "id": "birdie-mate-next-white-4",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "plays-on",
+      "verdict": "not applicable",
+      "why": "the engine does not play this color",
+      "answer": "",
+      "record": "records/birdie-mate-next-white-4.txt"
+    },
+    {
+      "id": "birdie-mate-next-white-5",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "plays-on",
+      "verdict": "not applicable",
+      "why": "the engine does not play this color",
+      "answer": "",
+      "record": "records/birdie-mate-next-white-5.txt"
+    },
+    {
+      "id": "birdie-mate-next-white-6",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "plays-on",
+      "verdict": "not applicable",
+      "why": "the engine does not play this color",
+      "answer": "",
+      "record": "records/birdie-mate-next-white-6.txt"
+    },
+    {
+      "id": "birdie-mate-next-white-7",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "plays-on",
+      "verdict": "not applicable",
+      "why": "the engine does not play this color",
+      "answer": "",
+      "record": "records/birdie-mate-next-white-7.txt"
+    },
+    {
+      "id": "birdie-mate-next-white-8",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "plays-on",
+      "verdict": "not applicable",
+      "why": "the engine does not play this color",
+      "answer": "",
+      "record": "records/birdie-mate-next-white-8.txt"
+    },
+    {
+      "id": "birdie-mate-next-black-3",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "plays-on",
+      "verdict": "not testable",
+      "why": "the engine cannot be set up",
+      "answer": "",
+      "record": "records/birdie-mate-next-black-3.txt"
+    },
+    {
+      "id": "birdie-mate-next-black-4",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "plays-on",
+      "verdict": "not testable",
+      "why": "the engine cannot be set up",
+      "answer": "",
+      "record": "records/birdie-mate-next-black-4.txt"
+    },
+    {
+      "id": "birdie-mate-next-white-9",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "plays-on",
+      "verdict": "not applicable",
+      "why": "the engine does not play this color",
+      "answer": "",
+      "record": "records/birdie-mate-next-white-9.txt"
+    },
+    {
+      "id": "birdie-mate-next-white-10",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "plays-on",
+      "verdict": "not applicable",
+      "why": "the engine does not play this color",
+      "answer": "",
+      "record": "records/birdie-mate-next-white-10.txt"
+    },
+    {
+      "id": "birdie-mate-next-white-11",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "plays-on",
+      "verdict": "not applicable",
+      "why": "the engine does not play this color",
+      "answer": "",
+      "record": "records/birdie-mate-next-white-11.txt"
+    },
+    {
+      "id": "birdie-mate-next-black-5",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "plays-on",
+      "verdict": "not testable",
+      "why": "the engine cannot be set up",
+      "answer": "",
+      "record": "records/birdie-mate-next-black-5.txt"
+    },
+    {
+      "id": "birdie-mate-next-black-6",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "plays-on",
+      "verdict": "not testable",
+      "why": "the engine cannot be set up",
+      "answer": "",
+      "record": "records/birdie-mate-next-black-6.txt"
+    },
+    {
+      "id": "birdie-mate-next-white-12",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "plays-on",
+      "verdict": "not applicable",
+      "why": "the engine does not play this color",
+      "answer": "",
+      "record": "records/birdie-mate-next-white-12.txt"
+    },
+    {
+      "id": "birdie-mate-next-white-13",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "plays-on",
+      "verdict": "not applicable",
+      "why": "the engine does not play this color",
+      "answer": "",
+      "record": "records/birdie-mate-next-white-13.txt"
+    },
+    {
+      "id": "birdie-mate-next-black-7",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "plays-on",
+      "verdict": "not testable",
+      "why": "the engine cannot be set up",
+      "answer": "",
+      "record": "records/birdie-mate-next-black-7.txt"
+    },
+    {
+      "id": "birdie-mate-next-white-14",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "plays-on",
+      "verdict": "not applicable",
+      "why": "the engine does not play this color",
+      "answer": "",
+      "record": "records/birdie-mate-next-white-14.txt"
+    },
+    {
+      "id": "birdie-mate-next-white-15",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "plays-on",
+      "verdict": "not applicable",
+      "why": "the engine does not play this color",
+      "answer": "",
+      "record": "records/birdie-mate-next-white-15.txt"
+    },
+    {
+      "id": "birdie-mate-next-white-16",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "plays-on",
+      "verdict": "not applicable",
+      "why": "the engine does not play this color",
+      "answer": "",
+      "record": "records/birdie-mate-next-white-16.txt"
+    },
+    {
+      "id": "birdie-mate-next-white-17",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "plays-on",
+      "verdict": "not applicable",
+      "why": "the engine does not play this color",
+      "answer": "",
+      "record": "records/birdie-mate-next-white-17.txt"
+    },
+    {
+      "id": "eagle-checkmate-fools-white",
+      "tier": "Eagle",
+      "condition": "Eagle 1",
+      "kind": "checkmate",
+      "verdict": "not applicable",
+      "why": "the engine does not play this color",
+      "answer": "",
+      "record": "records/eagle-checkmate-fools-white.txt"
+    },
+    {
+      "id": "eagle-checkmate-scholars-black",
+      "tier": "Eagle",
+      "condition": "Eagle 1",
+      "kind": "checkmate",
+      "verdict": "not testable",
+      "why": "the engine cannot be set up",
+      "answer": "",
+      "record": "records/eagle-checkmate-scholars-black.txt"
+    },
+    {
+      "id": "eagle-checkmate-smothered-black",
+      "tier": "Eagle",
+      "condition": "Eagle 1",
+      "kind": "checkmate",
+      "verdict": "not testable",
+      "why": "the engine cannot be set up",
+      "answer": "",
+      "record": "records/eagle-checkmate-smothered-black.txt"
+    },
+    {
+      "id": "eagle-checkmate-knight-white",
+      "tier": "Eagle",
+      "condition": "Eagle 1",
+      "kind": "checkmate",
+      "verdict": "not applicable",
+      "why": "the engine does not play this color",
+      "answer": "",
+      "record": "records/eagle-checkmate-knight-white.txt"
+    },
+    {
+      "id": "eagle-checkmate-legal-black",
+      "tier": "Eagle",
+      "condition": "Eagle 1",
+      "kind": "checkmate",
+      "verdict": "not testable",
+      "why": "the engine cannot be set up",
+      "answer": "",
+      "record": "records/eagle-checkmate-legal-black.txt"
+    },
+    {
+      "id": "eagle-checkmate-double-check-black",
+      "tier": "Eagle",
+      "condition": "Eagle 1",
+      "kind": "checkmate",
+      "verdict": "not testable",
+      "why": "the engine cannot be set up",
+      "answer": "",
+      "record": "records/eagle-checkmate-double-check-black.txt"
+    },
+    {
+      "id": "eagle-checkmate-lone-queen-white",
+      "tier": "Eagle",
+      "condition": "Eagle 1",
+      "kind": "checkmate",
+      "verdict": "not applicable",
+      "why": "the engine does not play this color",
+      "answer": "",
+      "record": "records/eagle-checkmate-lone-queen-white.txt"
+    },
+    {
+      "id": "eagle-checkmate-lone-rook-white",
+      "tier": "Eagle",
+      "condition": "Eagle 1",
+      "kind": "checkmate",
+      "verdict": "not applicable",
+      "why": "the engine does not play this color",
+      "answer": "",
+      "record": "records/eagle-checkmate-lone-rook-white.txt"
+    },
+    {
+      "id": "eagle-checkmate-lone-queen-black",
+      "tier": "Eagle",
+      "condition": "Eagle 1",
+      "kind": "checkmate",
+      "verdict": "not testable",
+      "why": "the engine cannot be set up",
+      "answer": "",
+      "record": "records/eagle-checkmate-lone-queen-black.txt"
+    },
+    {
+      "id": "eagle-checkmate-lone-rook-black",
+      "tier": "Eagle",
+      "condition": "Eagle 1",
+      "kind": "checkmate",
+      "verdict": "not testable",
+      "why": "the engine cannot be set up",
+      "answer": "",
+      "record": "records/eagle-checkmate-lone-rook-black.txt"
+    },
+    {
+      "id": "eagle-checkmate-by-castle",
+      "tier": "Eagle",
+      "condition": "Eagle 1",
+      "kind": "checkmate",
+      "verdict": "not testable",
+      "why": "the engine cannot be set up",
+      "answer": "",
+      "record": "records/eagle-checkmate-by-castle.txt"
+    },
+    {
+      "id": "eagle-checkmate-by-en-passant",
+      "tier": "Eagle",
+      "condition": "Eagle 1",
+      "kind": "checkmate",
+      "verdict": "not testable",
+      "why": "the engine cannot be set up",
+      "answer": "",
+      "record": "records/eagle-checkmate-by-en-passant.txt"
+    },
+    {
+      "id": "eagle-checkmate-by-promotion",
+      "tier": "Eagle",
+      "condition": "Eagle 1",
+      "kind": "checkmate",
+      "verdict": "not testable",
+      "why": "the engine cannot be set up",
+      "answer": "",
+      "record": "records/eagle-checkmate-by-promotion.txt"
+    },
+    {
+      "id": "eagle-stalemate-black-loyd",
+      "tier": "Eagle",
+      "condition": "Eagle 1",
+      "kind": "stalemate",
+      "verdict": "not testable",
+      "why": "the engine cannot be set up",
+      "answer": "",
+      "record": "records/eagle-stalemate-black-loyd.txt"
+    },
+    {
+      "id": "eagle-stalemate-white-loyd",
+      "tier": "Eagle",
+      "condition": "Eagle 1",
+      "kind": "stalemate",
+      "verdict": "not applicable",
+      "why": "the engine does not play this color",
+      "answer": "",
+      "record": "records/eagle-stalemate-white-loyd.txt"
+    },
+    {
+      "id": "eagle-stalemate-queen-white",
+      "tier": "Eagle",
+      "condition": "Eagle 1",
+      "kind": "stalemate",
+      "verdict": "not applicable",
+      "why": "the engine does not play this color",
+      "answer": "",
+      "record": "records/eagle-stalemate-queen-white.txt"
+    },
+    {
+      "id": "eagle-stalemate-queen-black",
+      "tier": "Eagle",
+      "condition": "Eagle 1",
+      "kind": "stalemate",
+      "verdict": "not testable",
+      "why": "the engine cannot be set up",
+      "answer": "",
+      "record": "records/eagle-stalemate-queen-black.txt"
+    },
+    {
+      "id": "eagle-stalemate-rook-pinned-white",
+      "tier": "Eagle",
+      "condition": "Eagle 1",
+      "kind": "stalemate",
+      "verdict": "not applicable",
+      "why": "the engine does not play this color",
+      "answer": "",
+      "record": "records/eagle-stalemate-rook-pinned-white.txt"
+    },
+    {
+      "id": "eagle-stalemate-rook-pinned-black",
+      "tier": "Eagle",
+      "condition": "Eagle 1",
+      "kind": "stalemate",
+      "verdict": "not testable",
+      "why": "the engine cannot be set up",
+      "answer": "",
+      "record": "records/eagle-stalemate-rook-pinned-black.txt"
+    },
+    {
+      "id": "eagle-stalemate-blocked-white",
+      "tier": "Eagle",
+      "condition": "Eagle 1",
+      "kind": "stalemate",
+      "verdict": "not applicable",
+      "why": "the engine does not play this color",
+      "answer": "",
+      "record": "records/eagle-stalemate-blocked-white.txt"
+    },
+    {
+      "id": "eagle-stalemate-blocked-black",
+      "tier": "Eagle",
+      "condition": "Eagle 1",
+      "kind": "stalemate",
+      "verdict": "not testable",
+      "why": "the engine cannot be set up",
+      "answer": "",
+      "record": "records/eagle-stalemate-blocked-black.txt"
+    },
+    {
+      "id": "eagle-stalemate-pawn-white",
+      "tier": "Eagle",
+      "condition": "Eagle 1",
+      "kind": "stalemate",
+      "verdict": "not applicable",
+      "why": "the engine does not play this color",
+      "answer": "",
+      "record": "records/eagle-stalemate-pawn-white.txt"
+    },
+    {
+      "id": "eagle-stalemate-pawn-black",
+      "tier": "Eagle",
+      "condition": "Eagle 1",
+      "kind": "stalemate",
+      "verdict": "not testable",
+      "why": "the engine cannot be set up",
+      "answer": "",
+      "record": "records/eagle-stalemate-pawn-black.txt"
+    },
+    {
+      "id": "eagle-not-over-block",
+      "tier": "Eagle",
+      "condition": "Eagle 4",
+      "kind": "not-over",
+      "verdict": "not testable",
+      "why": "the engine cannot be set up",
+      "answer": "",
+      "record": "records/eagle-not-over-block.txt"
+    },
+    {
+      "id": "eagle-not-over-capture",
+      "tier": "Eagle",
+      "condition": "Eagle 4",
+      "kind": "not-over",
+      "verdict": "not applicable",
+      "why": "the engine does not play this color",
+      "answer": "",
+      "record": "records/eagle-not-over-capture.txt"
+    },
+    {
+      "id": "eagle-not-over-king",
+      "tier": "Eagle",
+      "condition": "Eagle 4",
+      "kind": "not-over",
+      "verdict": "not applicable",
+      "why": "the engine does not play this color",
+      "answer": "",
+      "record": "records/eagle-not-over-king.txt"
+    },
+    {
+      "id": "eagle-not-over-quiet",
+      "tier": "Eagle",
+      "condition": "Eagle 4",
+      "kind": "not-over",
+      "verdict": "not applicable",
+      "why": "the engine does not play this color",
+      "answer": "",
+      "record": "records/eagle-not-over-quiet.txt"
+    },
+    {
+      "id": "eagle-not-over-promotion",
+      "tier": "Eagle",
+      "condition": "Eagle 4",
+      "kind": "not-over",
+      "verdict": "not applicable",
+      "why": "the engine does not play this color",
+      "answer": "",
+      "record": "records/eagle-not-over-promotion.txt"
+    },
+    {
+      "id": "eagle-not-over-en-passant",
+      "tier": "Eagle",
+      "condition": "Eagle 4",
+      "kind": "not-over",
+      "verdict": "not applicable",
+      "why": "the engine does not play this color",
+      "answer": "",
+      "record": "records/eagle-not-over-en-passant.txt"
+    },
+    {
+      "id": "eagle-repetition-start",
+      "tier": "Eagle",
+      "condition": "Eagle 2",
+      "kind": "repetition",
+      "verdict": "not applicable",
+      "why": "the engine does not play this color",
+      "answer": "",
+      "record": "records/eagle-repetition-start.txt"
+    },
+    {
+      "id": "eagle-repetition-start-one-short",
+      "tier": "Eagle",
+      "condition": "Eagle 4",
+      "kind": "repetition-near",
+      "verdict": "not applicable",
+      "why": "the engine does not play this color",
+      "answer": "",
+      "record": "records/eagle-repetition-start-one-short.txt"
+    },
+    {
+      "id": "eagle-repetition-black-to-move",
+      "tier": "Eagle",
+      "condition": "Eagle 2",
+      "kind": "repetition",
+      "verdict": "not testable",
+      "why": "the engine cannot be set up",
+      "answer": "",
+      "record": "records/eagle-repetition-black-to-move.txt"
+    },
+    {
+      "id": "eagle-repetition-black-to-move-one-short",
+      "tier": "Eagle",
+      "condition": "Eagle 4",
+      "kind": "repetition-near",
+      "verdict": "not testable",
+      "why": "the engine cannot be set up",
+      "answer": "",
+      "record": "records/eagle-repetition-black-to-move-one-short.txt"
+    },
+    {
+      "id": "eagle-repetition-fourth",
+      "tier": "Eagle",
+      "condition": "Eagle 2",
+      "kind": "repetition",
+      "verdict": "not applicable",
+      "why": "the engine does not play this color",
+      "answer": "",
+      "record": "records/eagle-repetition-fourth.txt"
+    },
+    {
+      "id": "eagle-repetition-fifth",
+      "tier": "Eagle",
+      "condition": "Eagle 2",
+      "kind": "repetition",
+      "verdict": "not applicable",
+      "why": "the engine does not play this color",
+      "answer": "",
+      "record": "records/eagle-repetition-fifth.txt"
+    },
+    {
+      "id": "eagle-repetition-apart",
+      "tier": "Eagle",
+      "condition": "Eagle 2",
+      "kind": "repetition",
+      "verdict": "not applicable",
+      "why": "the engine does not play this color",
+      "answer": "",
+      "record": "records/eagle-repetition-apart.txt"
+    },
+    {
+      "id": "eagle-repetition-apart-one-short",
+      "tier": "Eagle",
+      "condition": "Eagle 4",
+      "kind": "repetition-near",
+      "verdict": "not applicable",
+      "why": "the engine does not play this color",
+      "answer": "",
+      "record": "records/eagle-repetition-apart-one-short.txt"
+    },
+    {
+      "id": "eagle-repetition-move-order",
+      "tier": "Eagle",
+      "condition": "Eagle 2",
+      "kind": "repetition",
+      "verdict": "not applicable",
+      "why": "the engine does not play this color",
+      "answer": "",
+      "record": "records/eagle-repetition-move-order.txt"
+    },
+    {
+      "id": "eagle-repetition-castling-rights",
+      "tier": "Eagle",
+      "condition": "Eagle 4",
+      "kind": "repetition-near",
+      "verdict": "not applicable",
+      "why": "the engine does not play this color",
+      "answer": "",
+      "record": "records/eagle-repetition-castling-rights.txt"
+    },
+    {
+      "id": "eagle-repetition-castling-rights-lost",
+      "tier": "Eagle",
+      "condition": "Eagle 2",
+      "kind": "repetition",
+      "verdict": "not applicable",
+      "why": "the engine does not play this color",
+      "answer": "",
+      "record": "records/eagle-repetition-castling-rights-lost.txt"
+    },
+    {
+      "id": "eagle-repetition-castling-rook",
+      "tier": "Eagle",
+      "condition": "Eagle 4",
+      "kind": "repetition-near",
+      "verdict": "not applicable",
+      "why": "the engine does not play this color",
+      "answer": "",
+      "record": "records/eagle-repetition-castling-rook.txt"
+    },
+    {
+      "id": "eagle-repetition-castling-one-side",
+      "tier": "Eagle",
+      "condition": "Eagle 4",
+      "kind": "repetition-near",
+      "verdict": "not applicable",
+      "why": "the engine does not play this color",
+      "answer": "",
+      "record": "records/eagle-repetition-castling-one-side.txt"
+    },
+    {
+      "id": "eagle-repetition-en-passant-legal-white",
+      "tier": "Eagle",
+      "condition": "Eagle 4",
+      "kind": "repetition-near",
+      "verdict": "not applicable",
+      "why": "the engine does not play this color",
+      "answer": "",
+      "record": "records/eagle-repetition-en-passant-legal-white.txt"
+    },
+    {
+      "id": "eagle-repetition-en-passant-lapsed-white",
+      "tier": "Eagle",
+      "condition": "Eagle 2",
+      "kind": "repetition",
+      "verdict": "not testable",
+      "why": "the engine cannot be set up",
+      "answer": "",
+      "record": "records/eagle-repetition-en-passant-lapsed-white.txt"
+    },
+    {
+      "id": "eagle-repetition-en-passant-legal-black",
+      "tier": "Eagle",
+      "condition": "Eagle 4",
+      "kind": "repetition-near",
+      "verdict": "not testable",
+      "why": "the engine cannot be set up",
+      "answer": "",
+      "record": "records/eagle-repetition-en-passant-legal-black.txt"
+    },
+    {
+      "id": "eagle-repetition-en-passant-lapsed-black",
+      "tier": "Eagle",
+      "condition": "Eagle 2",
+      "kind": "repetition",
+      "verdict": "not applicable",
+      "why": "the engine does not play this color",
+      "answer": "",
+      "record": "records/eagle-repetition-en-passant-lapsed-black.txt"
+    },
+    {
+      "id": "eagle-repetition-double-step",
+      "tier": "Eagle",
+      "condition": "Eagle 2",
+      "kind": "repetition",
+      "verdict": "not testable",
+      "why": "the engine cannot be set up",
+      "answer": "",
+      "record": "records/eagle-repetition-double-step.txt"
+    },
+    {
+      "id": "eagle-repetition-en-passant-pinned-white",
+      "tier": "Eagle",
+      "condition": "Eagle 2",
+      "kind": "repetition",
+      "verdict": "not applicable",
+      "why": "the engine does not play this color",
+      "answer": "",
+      "record": "records/eagle-repetition-en-passant-pinned-white.txt"
+    },
+    {
+      "id": "eagle-repetition-en-passant-pinned-black",
+      "tier": "Eagle",
+      "condition": "Eagle 2",
+      "kind": "repetition",
+      "verdict": "not testable",
+      "why": "the engine cannot be set up",
+      "answer": "",
+      "record": "records/eagle-repetition-en-passant-pinned-black.txt"
+    },
+    {
+      "id": "eagle-repetition-knights-swapped",
+      "tier": "Eagle",
+      "condition": "Eagle 2",
+      "kind": "repetition",
+      "verdict": "not applicable",
+      "why": "the engine does not play this color",
+      "answer": "",
+      "record": "records/eagle-repetition-knights-swapped.txt"
+    },
+    {
+      "id": "eagle-repetition-promoted-white",
+      "tier": "Eagle",
+      "condition": "Eagle 4",
+      "kind": "repetition-near",
+      "verdict": "not applicable",
+      "why": "the engine does not play this color",
+      "answer": "",
+      "record": "records/eagle-repetition-promoted-white.txt"
+    },
+    {
+      "id": "eagle-repetition-promoted-black",
+      "tier": "Eagle",
+      "condition": "Eagle 4",
+      "kind": "repetition-near",
+      "verdict": "not testable",
+      "why": "the engine cannot be set up",
+      "answer": "",
+      "record": "records/eagle-repetition-promoted-black.txt"
+    },
+    {
+      "id": "eagle-repetition-side-to-move",
+      "tier": "Eagle",
+      "condition": "Eagle 4",
+      "kind": "repetition-near",
+      "verdict": "not testable",
+      "why": "the engine cannot be set up",
+      "answer": "",
+      "record": "records/eagle-repetition-side-to-move.txt"
+    },
+    {
+      "id": "eagle-fifty-exact-white",
+      "tier": "Eagle",
+      "condition": "Eagle 3",
+      "kind": "fifty",
+      "verdict": "not applicable",
+      "why": "the engine does not play this color",
+      "answer": "",
+      "record": "records/eagle-fifty-exact-white.txt"
+    },
+    {
+      "id": "eagle-fifty-exact-black",
+      "tier": "Eagle",
+      "condition": "Eagle 3",
+      "kind": "fifty",
+      "verdict": "not testable",
+      "why": "the engine cannot be set up",
+      "answer": "",
+      "record": "records/eagle-fifty-exact-black.txt"
+    },
+    {
+      "id": "eagle-fifty-one-short-white",
+      "tier": "Eagle",
+      "condition": "Eagle 4",
+      "kind": "fifty-near",
+      "verdict": "not applicable",
+      "why": "the engine does not play this color",
+      "answer": "",
+      "record": "records/eagle-fifty-one-short-white.txt"
+    },
+    {
+      "id": "eagle-fifty-one-short-black",
+      "tier": "Eagle",
+      "condition": "Eagle 4",
+      "kind": "fifty-near",
+      "verdict": "not testable",
+      "why": "the engine cannot be set up",
+      "answer": "",
+      "record": "records/eagle-fifty-one-short-black.txt"
+    },
+    {
+      "id": "eagle-fifty-past",
+      "tier": "Eagle",
+      "condition": "Eagle 3",
+      "kind": "fifty",
+      "verdict": "not applicable",
+      "why": "the engine does not play this color",
+      "answer": "",
+      "record": "records/eagle-fifty-past.txt"
+    },
+    {
+      "id": "eagle-fifty-reset-by-pawn",
+      "tier": "Eagle",
+      "condition": "Eagle 4",
+      "kind": "fifty-near",
+      "verdict": "not applicable",
+      "why": "the engine does not play this color",
+      "answer": "",
+      "record": "records/eagle-fifty-reset-by-pawn.txt"
+    },
+    {
+      "id": "eagle-fifty-after-pawn",
+      "tier": "Eagle",
+      "condition": "Eagle 3",
+      "kind": "fifty",
+      "verdict": "not testable",
+      "why": "the engine cannot be set up",
+      "answer": "",
+      "record": "records/eagle-fifty-after-pawn.txt"
+    },
+    {
+      "id": "eagle-fifty-reset-by-capture",
+      "tier": "Eagle",
+      "condition": "Eagle 4",
+      "kind": "fifty-near",
+      "verdict": "not applicable",
+      "why": "the engine does not play this color",
+      "answer": "",
+      "record": "records/eagle-fifty-reset-by-capture.txt"
+    },
+    {
+      "id": "eagle-fifty-after-capture",
+      "tier": "Eagle",
+      "condition": "Eagle 3",
+      "kind": "fifty",
+      "verdict": "not testable",
+      "why": "the engine cannot be set up",
+      "answer": "",
+      "record": "records/eagle-fifty-after-capture.txt"
+    },
+    {
+      "id": "eagle-fifty-with-castling",
+      "tier": "Eagle",
+      "condition": "Eagle 3",
+      "kind": "fifty",
+      "verdict": "not applicable",
+      "why": "the engine does not play this color",
+      "answer": "",
+      "record": "records/eagle-fifty-with-castling.txt"
+    },
+    {
+      "id": "eagle-fifty-check",
+      "tier": "Eagle",
+      "condition": "Eagle 3",
+      "kind": "fifty",
+      "verdict": "not applicable",
+      "why": "the engine does not play this color",
+      "answer": "",
+      "record": "records/eagle-fifty-check.txt"
+    },
+    {
+      "id": "eagle-fifty-checkmate-black",
+      "tier": "Eagle",
+      "condition": "Eagle 1",
+      "kind": "checkmate",
+      "verdict": "not testable",
+      "why": "the engine cannot be set up",
+      "answer": "",
+      "record": "records/eagle-fifty-checkmate-black.txt"
+    },
+    {
+      "id": "eagle-fifty-checkmate-white",
+      "tier": "Eagle",
+      "condition": "Eagle 1",
+      "kind": "checkmate",
+      "verdict": "not applicable",
+      "why": "the engine does not play this color",
+      "answer": "",
+      "record": "records/eagle-fifty-checkmate-white.txt"
+    },
+    {
+      "id": "eagle-fifty-seventy-five",
+      "tier": "Eagle",
+      "condition": "Eagle 3",
+      "kind": "fifty",
+      "verdict": "not applicable",
+      "why": "the engine does not play this color",
+      "answer": "",
+      "record": "records/eagle-fifty-seventy-five.txt"
+    },
+    {
+      "id": "eagle-seventy-five-checkmate",
+      "tier": "Eagle",
+      "condition": "Eagle 1",
+      "kind": "checkmate",
+      "verdict": "not testable",
+      "why": "the engine cannot be set up",
+      "answer": "",
+      "record": "records/eagle-seventy-five-checkmate.txt"
+    },
+    {
+      "id": "albatross-dead-bare-kings-white",
+      "tier": "Albatross",
+      "condition": "Albatross 1",
+      "kind": "dead-few-pieces",
+      "verdict": "not applicable",
+      "why": "the engine does not play this color",
+      "answer": "",
+      "record": "records/albatross-dead-bare-kings-white.txt"
+    },
+    {
+      "id": "albatross-dead-bare-kings-black",
+      "tier": "Albatross",
+      "condition": "Albatross 1",
+      "kind": "dead-few-pieces",
+      "verdict": "not testable",
+      "why": "the engine cannot be set up",
+      "answer": "",
+      "record": "records/albatross-dead-bare-kings-black.txt"
+    },
+    {
+      "id": "albatross-dead-knight-white",
+      "tier": "Albatross",
+      "condition": "Albatross 1",
+      "kind": "dead-few-pieces",
+      "verdict": "not testable",
+      "why": "the engine cannot be set up",
+      "answer": "",
+      "record": "records/albatross-dead-knight-white.txt"
+    },
+    {
+      "id": "albatross-dead-knight-black",
+      "tier": "Albatross",
+      "condition": "Albatross 1",
+      "kind": "dead-few-pieces",
+      "verdict": "not applicable",
+      "why": "the engine does not play this color",
+      "answer": "",
+      "record": "records/albatross-dead-knight-black.txt"
+    },
+    {
+      "id": "albatross-dead-bishop-white",
+      "tier": "Albatross",
+      "condition": "Albatross 1",
+      "kind": "dead-few-pieces",
+      "verdict": "not testable",
+      "why": "the engine cannot be set up",
+      "answer": "",
+      "record": "records/albatross-dead-bishop-white.txt"
+    },
+    {
+      "id": "albatross-dead-bishop-black",
+      "tier": "Albatross",
+      "condition": "Albatross 1",
+      "kind": "dead-few-pieces",
+      "verdict": "not applicable",
+      "why": "the engine does not play this color",
+      "answer": "",
+      "record": "records/albatross-dead-bishop-black.txt"
+    },
+    {
+      "id": "albatross-dead-bishops-same-color",
+      "tier": "Albatross",
+      "condition": "Albatross 1",
+      "kind": "dead-few-pieces",
+      "verdict": "not testable",
+      "why": "the engine cannot be set up",
+      "answer": "",
+      "record": "records/albatross-dead-bishops-same-color.txt"
+    },
+    {
+      "id": "albatross-dead-two-bishops-same-color",
+      "tier": "Albatross",
+      "condition": "Albatross 1",
+      "kind": "dead-few-pieces",
+      "verdict": "not testable",
+      "why": "the engine cannot be set up",
+      "answer": "",
+      "record": "records/albatross-dead-two-bishops-same-color.txt"
+    },
+    {
+      "id": "albatross-dead-three-bishops-same-color",
+      "tier": "Albatross",
+      "condition": "Albatross 1",
+      "kind": "dead-few-pieces",
+      "verdict": "not testable",
+      "why": "the engine cannot be set up",
+      "answer": "",
+      "record": "records/albatross-dead-three-bishops-same-color.txt"
+    },
+    {
+      "id": "albatross-alive-two-knights-white",
+      "tier": "Albatross",
+      "condition": "Eagle 4",
+      "kind": "dead-near",
+      "verdict": "not testable",
+      "why": "the engine cannot be set up",
+      "answer": "",
+      "record": "records/albatross-alive-two-knights-white.txt"
+    },
+    {
+      "id": "albatross-alive-two-knights-black",
+      "tier": "Albatross",
+      "condition": "Eagle 4",
+      "kind": "dead-near",
+      "verdict": "not applicable",
+      "why": "the engine does not play this color",
+      "answer": "",
+      "record": "records/albatross-alive-two-knights-black.txt"
+    },
+    {
+      "id": "albatross-alive-bishop-knight",
+      "tier": "Albatross",
+      "condition": "Eagle 4",
+      "kind": "dead-near",
+      "verdict": "not testable",
+      "why": "the engine cannot be set up",
+      "answer": "",
+      "record": "records/albatross-alive-bishop-knight.txt"
+    },
+    {
+      "id": "albatross-alive-knight-knight",
+      "tier": "Albatross",
+      "condition": "Eagle 4",
+      "kind": "dead-near",
+      "verdict": "not applicable",
+      "why": "the engine does not play this color",
+      "answer": "",
+      "record": "records/albatross-alive-knight-knight.txt"
+    },
+    {
+      "id": "albatross-alive-opposite-bishops",
+      "tier": "Albatross",
+      "condition": "Eagle 4",
+      "kind": "dead-near",
+      "verdict": "not applicable",
+      "why": "the engine does not play this color",
+      "answer": "",
+      "record": "records/albatross-alive-opposite-bishops.txt"
+    },
+    {
+      "id": "albatross-alive-bishop-pair",
+      "tier": "Albatross",
+      "condition": "Eagle 4",
+      "kind": "dead-near",
+      "verdict": "not testable",
+      "why": "the engine cannot be set up",
+      "answer": "",
+      "record": "records/albatross-alive-bishop-pair.txt"
+    },
+    {
+      "id": "albatross-alive-lone-pawn",
+      "tier": "Albatross",
+      "condition": "Eagle 4",
+      "kind": "dead-near",
+      "verdict": "not testable",
+      "why": "the engine cannot be set up",
+      "answer": "",
+      "record": "records/albatross-alive-lone-pawn.txt"
+    },
+    {
+      "id": "albatross-dead-wall-even-files",
+      "tier": "Albatross",
+      "condition": "Albatross 1",
+      "kind": "dead-blocked-pawns",
+      "verdict": "not testable",
+      "why": "the engine cannot be set up",
+      "answer": "",
+      "record": "records/albatross-dead-wall-even-files.txt"
+    },
+    {
+      "id": "albatross-dead-wall-odd-files",
+      "tier": "Albatross",
+      "condition": "Albatross 1",
+      "kind": "dead-blocked-pawns",
+      "verdict": "not applicable",
+      "why": "the engine does not play this color",
+      "answer": "",
+      "record": "records/albatross-dead-wall-odd-files.txt"
+    },
+    {
+      "id": "albatross-dead-wall-low",
+      "tier": "Albatross",
+      "condition": "Albatross 1",
+      "kind": "dead-blocked-pawns",
+      "verdict": "not applicable",
+      "why": "the engine does not play this color",
+      "answer": "",
+      "record": "records/albatross-dead-wall-low.txt"
+    },
+    {
+      "id": "albatross-dead-wall-high",
+      "tier": "Albatross",
+      "condition": "Albatross 1",
+      "kind": "dead-blocked-pawns",
+      "verdict": "not applicable",
+      "why": "the engine does not play this color",
+      "answer": "",
+      "record": "records/albatross-dead-wall-high.txt"
+    },
+    {
+      "id": "albatross-dead-wall-bishop",
+      "tier": "Albatross",
+      "condition": "Albatross 1",
+      "kind": "dead-blocked-pawns",
+      "verdict": "not testable",
+      "why": "the engine cannot be set up",
+      "answer": "",
+      "record": "records/albatross-dead-wall-bishop.txt"
+    },
+    {
+      "id": "albatross-dead-wall-two-bishops",
+      "tier": "Albatross",
+      "condition": "Albatross 1",
+      "kind": "dead-blocked-pawns",
+      "verdict": "not applicable",
+      "why": "the engine does not play this color",
+      "answer": "",
+      "record": "records/albatross-dead-wall-two-bishops.txt"
+    },
+    {
+      "id": "albatross-alive-wall-gap",
+      "tier": "Albatross",
+      "condition": "Eagle 4",
+      "kind": "dead-near",
+      "verdict": "not applicable",
+      "why": "the engine does not play this color",
+      "answer": "",
+      "record": "records/albatross-alive-wall-gap.txt"
+    },
+    {
+      "id": "albatross-alive-wall-narrow-gap",
+      "tier": "Albatross",
+      "condition": "Eagle 4",
+      "kind": "dead-near",
+      "verdict": "not testable",
+      "why": "the engine cannot be set up",
+      "answer": "",
+      "record": "records/albatross-alive-wall-narrow-gap.txt"
+    },
+    {
+      "id": "albatross-alive-wall-knight",
+      "tier": "Albatross",
+      "condition": "Eagle 4",
+      "kind": "dead-near",
+      "verdict": "not applicable",
+      "why": "the engine does not play this color",
+      "answer": "",
+      "record": "records/albatross-alive-wall-knight.txt"
+    },
+    {
+      "id": "albatross-alive-wall-en-passant",
+      "tier": "Albatross",
+      "condition": "Eagle 4",
+      "kind": "dead-near",
+      "verdict": "not applicable",
+      "why": "the engine does not play this color",
+      "answer": "",
+      "record": "records/albatross-alive-wall-en-passant.txt"
+    },
+    {
+      "id": "albatross-dead-forced-capture-queen",
+      "tier": "Albatross",
+      "condition": "Albatross 1",
+      "kind": "dead-forced",
+      "verdict": "not testable",
+      "why": "the engine cannot be set up",
+      "answer": "",
+      "record": "records/albatross-dead-forced-capture-queen.txt"
+    },
+    {
+      "id": "albatross-dead-forced-capture-rook",
+      "tier": "Albatross",
+      "condition": "Albatross 1",
+      "kind": "dead-forced",
+      "verdict": "not testable",
+      "why": "the engine cannot be set up",
+      "answer": "",
+      "record": "records/albatross-dead-forced-capture-rook.txt"
+    },
+    {
+      "id": "albatross-dead-forced-stalemate",
+      "tier": "Albatross",
+      "condition": "Albatross 1",
+      "kind": "dead-forced",
+      "verdict": "not testable",
+      "why": "the engine cannot be set up",
+      "answer": "",
+      "record": "records/albatross-dead-forced-stalemate.txt"
+    },
+    {
+      "id": "albatross-alive-capture-is-a-choice",
+      "tier": "Albatross",
+      "condition": "Eagle 4",
+      "kind": "dead-near",
+      "verdict": "not testable",
+      "why": "the engine cannot be set up",
+      "answer": "",
+      "record": "records/albatross-alive-capture-is-a-choice.txt"
+    }
+  ],
+  "games": {
+    "first": 40,
+    "max": 160,
+    "played": 160,
+    "plain": 80,
+    "random": 80,
+    "clean": 0,
+    "unconfirmed": 0,
+    "seen": [],
+    "kinds": [],
+    "slowest_ms": 2754
+  },
+  "tier": {
+    "placed": "bogey",
+    "tested": "Bogey",
+    "claimed": "",
+    "reasons": [],
+    "missing": [
+      "castle-short",
+      "castle-long",
+      "en-passant",
+      "double-step",
+      "piece-pawn",
+      "piece-knight",
+      "piece-bishop",
+      "piece-rook",
+      "piece-queen",
+      "piece-king"
+    ],
+    "mistakes": [
+      {
+        "where": "par-reply-black-pawn",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square"
+      },
+      {
+        "where": "game-001",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square"
+      },
+      {
+        "where": "game-002",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square"
+      },
+      {
+        "where": "game-003",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square"
+      },
+      {
+        "where": "game-004",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square"
+      },
+      {
+        "where": "game-005",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square"
+      },
+      {
+        "where": "game-006",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square"
+      },
+      {
+        "where": "game-007",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square"
+      },
+      {
+        "where": "game-008",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square"
+      },
+      {
+        "where": "game-009",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square"
+      },
+      {
+        "where": "game-010",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square"
+      },
+      {
+        "where": "game-011",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square"
+      },
+      {
+        "where": "game-012",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square"
+      },
+      {
+        "where": "game-013",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square"
+      },
+      {
+        "where": "game-014",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square"
+      },
+      {
+        "where": "game-015",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square"
+      },
+      {
+        "where": "game-016",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square",
+        "after": [
+          "double-step"
+        ]
+      },
+      {
+        "where": "game-017",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square"
+      },
+      {
+        "where": "game-018",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square"
+      },
+      {
+        "where": "game-019",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square"
+      },
+      {
+        "where": "game-020",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square"
+      },
+      {
+        "where": "game-021",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square"
+      },
+      {
+        "where": "game-022",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square"
+      },
+      {
+        "where": "game-023",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square"
+      },
+      {
+        "where": "game-024",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square"
+      },
+      {
+        "where": "game-025",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square"
+      },
+      {
+        "where": "game-026",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square"
+      },
+      {
+        "where": "game-027",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square"
+      },
+      {
+        "where": "game-028",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square"
+      },
+      {
+        "where": "game-029",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square"
+      },
+      {
+        "where": "game-030",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square"
+      },
+      {
+        "where": "game-031",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square"
+      },
+      {
+        "where": "game-032",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square"
+      },
+      {
+        "where": "game-033",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square"
+      },
+      {
+        "where": "game-034",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square",
+        "after": [
+          "double-step"
+        ]
+      },
+      {
+        "where": "game-035",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square"
+      },
+      {
+        "where": "game-036",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square",
+        "after": [
+          "double-step"
+        ]
+      },
+      {
+        "where": "game-037",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square"
+      },
+      {
+        "where": "game-038",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square"
+      },
+      {
+        "where": "game-039",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square"
+      },
+      {
+        "where": "game-040",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square"
+      },
+      {
+        "where": "game-041",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square"
+      },
+      {
+        "where": "game-042",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square",
+        "after": [
+          "double-step"
+        ]
+      },
+      {
+        "where": "game-043",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square"
+      },
+      {
+        "where": "game-044",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square",
+        "after": [
+          "double-step"
+        ]
+      },
+      {
+        "where": "game-045",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square"
+      },
+      {
+        "where": "game-046",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square",
+        "after": [
+          "double-step"
+        ]
+      },
+      {
+        "where": "game-047",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square"
+      },
+      {
+        "where": "game-048",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square",
+        "after": [
+          "double-step"
+        ]
+      },
+      {
+        "where": "game-049",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square"
+      },
+      {
+        "where": "game-050",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square",
+        "after": [
+          "double-step"
+        ]
+      },
+      {
+        "where": "game-051",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square"
+      },
+      {
+        "where": "game-052",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square",
+        "after": [
+          "double-step"
+        ]
+      },
+      {
+        "where": "game-053",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square"
+      },
+      {
+        "where": "game-054",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square",
+        "after": [
+          "double-step"
+        ]
+      },
+      {
+        "where": "game-055",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square"
+      },
+      {
+        "where": "game-056",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square"
+      },
+      {
+        "where": "game-057",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square"
+      },
+      {
+        "where": "game-058",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square"
+      },
+      {
+        "where": "game-059",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square"
+      },
+      {
+        "where": "game-060",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square",
+        "after": [
+          "double-step"
+        ]
+      },
+      {
+        "where": "game-061",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square"
+      },
+      {
+        "where": "game-062",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square",
+        "after": [
+          "double-step"
+        ]
+      },
+      {
+        "where": "game-063",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square"
+      },
+      {
+        "where": "game-064",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square",
+        "after": [
+          "double-step"
+        ]
+      },
+      {
+        "where": "game-065",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square"
+      },
+      {
+        "where": "game-066",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square"
+      },
+      {
+        "where": "game-067",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square"
+      },
+      {
+        "where": "game-068",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square",
+        "after": [
+          "double-step"
+        ]
+      },
+      {
+        "where": "game-069",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square"
+      },
+      {
+        "where": "game-070",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square",
+        "after": [
+          "double-step"
+        ]
+      },
+      {
+        "where": "game-071",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square"
+      },
+      {
+        "where": "game-072",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square"
+      },
+      {
+        "where": "game-073",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square"
+      },
+      {
+        "where": "game-074",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square"
+      },
+      {
+        "where": "game-075",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square"
+      },
+      {
+        "where": "game-076",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square",
+        "after": [
+          "double-step"
+        ]
+      },
+      {
+        "where": "game-077",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square"
+      },
+      {
+        "where": "game-078",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square",
+        "after": [
+          "double-step"
+        ]
+      },
+      {
+        "where": "game-079",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square"
+      },
+      {
+        "where": "game-080",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square",
+        "after": [
+          "double-step"
+        ]
+      },
+      {
+        "where": "game-081",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square"
+      },
+      {
+        "where": "game-082",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square"
+      },
+      {
+        "where": "game-083",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square"
+      },
+      {
+        "where": "game-084",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square",
+        "after": [
+          "double-step"
+        ]
+      },
+      {
+        "where": "game-085",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square"
+      },
+      {
+        "where": "game-086",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square",
+        "after": [
+          "double-step"
+        ]
+      },
+      {
+        "where": "game-087",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square"
+      },
+      {
+        "where": "game-088",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square",
+        "after": [
+          "double-step"
+        ]
+      },
+      {
+        "where": "game-089",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square"
+      },
+      {
+        "where": "game-090",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square"
+      },
+      {
+        "where": "game-091",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square"
+      },
+      {
+        "where": "game-092",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square",
+        "after": [
+          "double-step"
+        ]
+      },
+      {
+        "where": "game-093",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square"
+      },
+      {
+        "where": "game-094",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square",
+        "after": [
+          "double-step"
+        ]
+      },
+      {
+        "where": "game-095",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square"
+      },
+      {
+        "where": "game-096",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square"
+      },
+      {
+        "where": "game-097",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square"
+      },
+      {
+        "where": "game-098",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square",
+        "after": [
+          "double-step"
+        ]
+      },
+      {
+        "where": "game-099",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square"
+      },
+      {
+        "where": "game-100",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square",
+        "after": [
+          "double-step"
+        ]
+      },
+      {
+        "where": "game-101",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square"
+      },
+      {
+        "where": "game-102",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square",
+        "after": [
+          "double-step"
+        ]
+      },
+      {
+        "where": "game-103",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square"
+      },
+      {
+        "where": "game-104",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square"
+      },
+      {
+        "where": "game-105",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square"
+      },
+      {
+        "where": "game-106",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square"
+      },
+      {
+        "where": "game-107",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square"
+      },
+      {
+        "where": "game-108",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square",
+        "after": [
+          "double-step"
+        ]
+      },
+      {
+        "where": "game-109",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square"
+      },
+      {
+        "where": "game-110",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square",
+        "after": [
+          "double-step"
+        ]
+      },
+      {
+        "where": "game-111",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square"
+      },
+      {
+        "where": "game-112",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square"
+      },
+      {
+        "where": "game-113",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square"
+      },
+      {
+        "where": "game-114",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square",
+        "after": [
+          "double-step"
+        ]
+      },
+      {
+        "where": "game-115",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square"
+      },
+      {
+        "where": "game-116",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square",
+        "after": [
+          "double-step"
+        ]
+      },
+      {
+        "where": "game-117",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square"
+      },
+      {
+        "where": "game-118",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square",
+        "after": [
+          "double-step"
+        ]
+      },
+      {
+        "where": "game-119",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square"
+      },
+      {
+        "where": "game-120",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square"
+      },
+      {
+        "where": "game-121",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square"
+      },
+      {
+        "where": "game-122",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square"
+      },
+      {
+        "where": "game-123",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square"
+      },
+      {
+        "where": "game-124",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square",
+        "after": [
+          "double-step"
+        ]
+      },
+      {
+        "where": "game-125",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square"
+      },
+      {
+        "where": "game-126",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square",
+        "after": [
+          "double-step"
+        ]
+      },
+      {
+        "where": "game-127",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square"
+      },
+      {
+        "where": "game-128",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square"
+      },
+      {
+        "where": "game-129",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square"
+      },
+      {
+        "where": "game-130",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square",
+        "after": [
+          "double-step"
+        ]
+      },
+      {
+        "where": "game-131",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square"
+      },
+      {
+        "where": "game-132",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square",
+        "after": [
+          "double-step"
+        ]
+      },
+      {
+        "where": "game-133",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square"
+      },
+      {
+        "where": "game-134",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square",
+        "after": [
+          "double-step"
+        ]
+      },
+      {
+        "where": "game-135",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square"
+      },
+      {
+        "where": "game-136",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square",
+        "after": [
+          "double-step"
+        ]
+      },
+      {
+        "where": "game-137",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square"
+      },
+      {
+        "where": "game-138",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square"
+      },
+      {
+        "where": "game-139",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square"
+      },
+      {
+        "where": "game-140",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square",
+        "after": [
+          "double-step"
+        ]
+      },
+      {
+        "where": "game-141",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square"
+      },
+      {
+        "where": "game-142",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square",
+        "after": [
+          "double-step"
+        ]
+      },
+      {
+        "where": "game-143",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square"
+      },
+      {
+        "where": "game-144",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square"
+      },
+      {
+        "where": "game-145",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square"
+      },
+      {
+        "where": "game-146",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square",
+        "after": [
+          "double-step"
+        ]
+      },
+      {
+        "where": "game-147",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square"
+      },
+      {
+        "where": "game-148",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square",
+        "after": [
+          "double-step"
+        ]
+      },
+      {
+        "where": "game-149",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square"
+      },
+      {
+        "where": "game-150",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square",
+        "after": [
+          "double-step"
+        ]
+      },
+      {
+        "where": "game-151",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square"
+      },
+      {
+        "where": "game-152",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square"
+      },
+      {
+        "where": "game-153",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square"
+      },
+      {
+        "where": "game-154",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square"
+      },
+      {
+        "where": "game-155",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square"
+      },
+      {
+        "where": "game-156",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square",
+        "after": [
+          "double-step"
+        ]
+      },
+      {
+        "where": "game-157",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square"
+      },
+      {
+        "where": "game-158",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square",
+        "after": [
+          "double-step"
+        ]
+      },
+      {
+        "where": "game-159",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square"
+      },
+      {
+        "where": "game-160",
+        "move": "a8a8",
+        "kind": "impossible",
+        "why": "it moves to its own square"
+      }
+    ],
+    "wrong_rulings": [],
+    "missed_reports": [],
+    "slow": [],
+    "unconfirmed": []
+  },
+  "strength": null
+}

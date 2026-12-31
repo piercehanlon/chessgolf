@@ -1,0 +1,8 @@
+format = 1
+name = rust
+title = Rust
+
+# Rust engines usually speak UCI. The engine file gives the build and run lines.
+connection = uci
+memory = 1024
+processes = 64

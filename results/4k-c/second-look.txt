@@ -1,0 +1,12 @@
+4k-c | eagle-checkmate-fools-white | after the end a1a1 | asked again: 'a1a1' | the game is over here
+    position startpos moves f2f3 e7e5 g2g4 d8h4
+4k-c | eagle-checkmate-scholars-black | after the end a8a8 | asked again: 'a8a8' | the game is over here
+    position startpos moves e2e4 e7e5 f1c4 b8c6 d1h5 g8f6 h5f7
+4k-c | eagle-checkmate-smothered-black | after the end a8a8 | asked again: 'a8a8' | the game is over here
+    position startpos moves e2e4 c7c6 d2d4 d7d5 b1c3 d5e4 c3e4 b8d7 d1e2 g8f6 e4d6
+4k-c | eagle-checkmate-knight-white | after the end a1a1 | asked again: 'a1a1' | the game is over here
+    position startpos moves e2e4 e7e5 g1e2 b8c6 b1c3 c6d4 g2g3 d4f3
+4k-c | eagle-checkmate-legal-black | after the end a8a8 | asked again: 'a8a8' | the game is over here
+    position startpos moves e2e4 e7e5 g1f3 d7d6 f1c4 c8g4 b1c3 g7g6 f3e5 g4d1 c4f7 e8e7 c3d5
+4k-c | eagle-checkmate-double-check-black | after the end a8a8 | asked again: 'a8a8' | the game is over here
+    position startpos moves e2e4 c7c6 d2d4 d7d5 b1c3 d5e4 c3e4 g8f6 d1d3 e7e5 d4e5 d8a5 c1d2 a5e5 e1c1 f6e4 d3d8 e8d8 d2g5 d8c7 g5d8

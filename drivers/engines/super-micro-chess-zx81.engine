@@ -1,0 +1,36 @@
+format = 1
+name = super-micro-chess-zx81
+title = Super Micro Chess for ZX81
+family = z80
+source = https://downloads.sourceforge.net/project/smmax/SuperMicro-FIDE-ZX81-1K.zip
+sha256 = d33fc285a0e8e995264cc7ff0fd872279ec3de0bd9bfd2225423e40ed1179dbb
+
+# Of the six tapes in the download, the stronger one in which the player decides
+# each turn who moves. The whole tape counts.
+count = strong-and-slow/smfide1k-flexi.p
+keep = emuz80
+keep = strong-and-slow/smfide1k-flexi.p
+
+# The tape starts at $4009 (RAND USR). The board is in the picture memory from
+# $4100, sixteen bytes for each row, rank 1 at the top and the h file at the
+# left. A move is made with a cursor: the emulator takes the typed squares,
+# presses B (right) and A (down) until the cursor is there and Enter on each.
+# $4089 is where the program takes a key from the last key at $4025; the cursor
+# is in its register E. Before the last Enter, 5, 6 or y picks a rook, bishop or
+# knight. "go" is Enter twice on one square, which the author's README calls an
+# empty move: the program then moves for the side whose turn it is.
+# Some of its moves are very long on the real machine: one took 4.65 billion
+# cycles, about 24 minutes. The emulator is much faster, but its ceiling for one
+# move (--limit) has to allow for this.
+run = ./emuz80 --tape strong-and-slow/smfide1k-flexi.p --start 4009 --screen 4100,8,8,10 --key-read 4089 --limit 40000000000
+
+color = both
+setup = yes
+
+text.go = go
+text.flipped = yes
+text.type = {from}{to}{promo}
+text.promo.q =
+text.promo.r = 5
+text.promo.b = 6
+text.promo.n = y

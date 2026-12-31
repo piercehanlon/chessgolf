@@ -1,0 +1,11 @@
+sedchess ILLEGAL OR UNCLEAR: 42 | game: 4394 legal moves, 0 without a move, 0 asked after the end; par: 1 legal moves, 0 without a move, 0 asked after the end
+    game-007 d7d5 illegal
+    game-009 a7a5 illegal
+    game-010 d7d5 illegal
+    game-012 e8d8 illegal
+    game-014 d7d5 illegal
+    game-016 e8d8 illegal
+    game-018 e5e4 illegal
+    game-025 a7a5 illegal
+    game-033 a7a5 illegal
+    game-040 e8d8 illegal

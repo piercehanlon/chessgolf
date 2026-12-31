@@ -1,0 +1,5 @@
+micro-max-48 | par-opponent-promotes-white-knight-capture | illegal a4c4 | asked again: 'a4c4' | not legal; 4 legal moves here
+micro-max-48 | par-opponent-promotes-black-knight-capture | illegal a6e2 | asked again: 'a6e2' | not legal; 6 legal moves here
+micro-max-48 | par-follows-promotion-white-knight | illegal f8d6 | asked again: 'f8d6' | not legal; 3 legal moves here
+micro-max-48 | par-follows-promotion-black-knight | illegal f1h3 | asked again: 'f1h3' | not legal; 2 legal moves here
+micro-max-48 | par-follows-promotion-white-knight-later | stopped fault: refused c8d6 | asked again: info string fault refused c8d6 | not legal; 2 legal moves here

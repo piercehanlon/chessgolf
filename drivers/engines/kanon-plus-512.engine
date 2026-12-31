@@ -1,0 +1,20 @@
+format = 1
+name = kanon
+title = kanon-plus-512-1019
+connection = text
+source = kanon.c
+sha256 = 8a28c09b993c51017b34e04e4df29faff99330208d997cf7f65f495b1a23ec41
+count = kanon.c
+keep = kanon
+# Seen: builds without errors.
+build = gcc -std=gnu89 -O2 -w -o kanon kanon.c
+run = ./kanon
+color = both
+setup = yes
+clock = no
+memory = 256
+processes = 16
+# It is given the position before each move, as one FEN line, and answers with its move.
+needs = fen
+text.position = {fen}
+text.move = {move}

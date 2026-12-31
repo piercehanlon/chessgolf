@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<meta charset="utf-8">
+<title>fake with pictures</title>
+<button id="start">Start</button>
+<div id="board" hidden></div>
+<select id="t"><option>q</option><option>n</option></select>
+<a id="turn" href="#">your turn</a>
+<script>
+// A stand-in for a web engine that shows pictures. It moves what is clicked or
+// typed and knows no chess. A square is a span that names its picture in
+// `data-p`: 0 is empty, and 1 and 2 before a letter are the two sides.
+const HOW = "@HOW@";
+const board = document.getElementById("board"), turn = document.getElementById("turn");
+const cells = {};
+for (let row = 0; row < 8; row++) {
+  for (let file = 0; file < 8; file++) {
+    const name = "abcdefgh"[file] + (8 - row);
+    const cell = (cells[name] = board.appendChild(document.createElement("span")));
+    cell.id = "u" + (21 + 10 * (7 - row) + file);
+    cell.style.display = "inline-block";
+    cell.style.width = cell.style.height = "20px";
+    const side = row < 2 ? "2" : row > 5 ? "1" : "";
+    const sign = row === 1 || row === 6 ? "p" : "rnbqkbnr"[file];
+    cell.setAttribute("data-p", side ? side + sign : "0");
+    cell.onclick = () => take(name);
+  }
+  board.appendChild(document.createElement("br"));
+}
+document.getElementById("start").onclick = () => (board.hidden = false);
+const set = (name, value) => cells[name].setAttribute("data-p", value);
+const get = (name) => cells[name].getAttribute("data-p");
+function move(from, to, piece) {
+  set(to, piece ?? get(from));
+  set(from, "0");
+}
+// Black's answers: a pawn move, then castling with its own king sign.
+const replies = [["e7e5"], ["e8g8", "h8f8"]];
+let answers = 0;
+function answer() {
+  for (const step of replies[answers++]) move(step.slice(0, 2), step.slice(2));
+}
+// Makes room for both sides to castle and for White to promote.
+if (HOW !== "lifts") {
+  for (const name of ["f1", "g1", "f8", "g8", "a8"]) set(name, "0");
+  set("a7", "1p");
+}
+let first = null;
+function take(name) {
+  if (turn.hidden) return;
+  if (first === null) {
+    first = name;
+    return;
+  }
+  const from = first;
+  first = null;
+  play(from, name);
+}
+function play(from, to) {
+  let piece = get(from);
+  if (piece === "1p" && to[1] === "8") {
+    piece = "1" + (HOW === "keys" ? "q" : document.getElementById("t").value);
+    console.log("new piece " + piece);
+  }
+  // "lifts" picks the piece up and does not put it down.
+  if (HOW === "lifts") return set(from, "0");
+  if (HOW !== "steps") {
+    // White's rook comes with the king.
+    if (from === "e1" && to === "g1") move("h1", "f1");
+    move(from, to, piece);
+    return answer();
+  }
+  // "steps" lifts a piece, puts it down later, and answers in two steps too.
+  turn.hidden = true;
+  set(from, "0");
+  setTimeout(() => {
+    set(to, piece);
+    setTimeout(() => {
+      const [main, ...rest] = replies[answers++].map((s) => [s.slice(0, 2), s.slice(2)]);
+      const mover = get(main[0]);
+      set(main[0], "0");
+      setTimeout(() => {
+        set(main[1], mover);
+        for (const [a, b] of rest) move(a, b);
+        turn.hidden = false;
+      }, 200);
+    }, 300);
+  }, 200);
+}
+let typed = "";
+if (HOW === "keys") {
+  document.addEventListener("keydown", (event) => {
+    typed += event.key;
+    if (typed.length < 4) return;
+    play(typed.slice(0, 2), typed.slice(2));
+    typed = "";
+  });
+}
+</script>

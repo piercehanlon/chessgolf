@@ -1,0 +1,44 @@
+format = 1
+name = toledo-java-chess
+title = Toledo Java Chess
+family = java
+source = https://nanochess.org/toledo_chess.java
+sha256 = 22cb446ef4c6a701525355d4c4ee728566415a1d12ac88219364f867c5c04ae5
+# The author's archive with the 13 pictures that the applet loads and draws.
+more-source = https://nanochess.org/archive/toledo_javascript_chess.zip c2eb1c0c06b0bd59048cb26dd7b3884508140b4df6b6dc21f4ef975c663e273f
+
+count = toledo_chess.java
+keep = play.jar
+
+# The pictures are only displayed: they take no part in working out, checking or
+# choosing moves, so they do not count (rules: display is free).
+show = 0.gif
+show = 1.gif
+show = 2.gif
+show = 3.gif
+show = 4.gif
+show = 5.gif
+show = 6.gif
+show = 9.gif
+show = 10.gif
+show = 11.gif
+show = 12.gif
+show = 13.gif
+show = 14.gif
+
+# It plays Black only. Every click moves a White piece: the applet starts with
+# y = 0, takes only White pieces as the start of a move, and searches for its
+# own move only after it has accepted a White one (mouseReleased: "if(y>0)").
+# The author: "there is no way to play with black pieces" (chess5.html).
+color = black
+
+# Promotion, from the source: a clicked pawn that reaches the last row always
+# becomes a queen (mouseReleased: "i=14^y"); the author: "The promotion piece is
+# fixed to queen". Its own search tries knight, bishop, rook and queen.
+
+# It thinks inside the mouse event, with no other thread, and draws the board
+# after the clicked move and again after its own. It accepts a clicked move only
+# if its own search finds it, and otherwise draws nothing new.
+
+# No ruling words: it shows no message. With no move to make it draws the same
+# board again, so the driver keeps waiting for a move.

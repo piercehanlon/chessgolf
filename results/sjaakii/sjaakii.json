@@ -1,0 +1,3754 @@
+{
+  "format": 1,
+  "engine": {
+    "name": "sjaakii",
+    "sha256": "acd4e76b3f31d19fe83d39a8eb652b11c47b189ff5f9dc4daaeea631dde492d1",
+    "size": 910190,
+    "language": "",
+    "files": [
+      {
+        "file": "include/aligned_malloc.h",
+        "size": 169,
+        "sha256": "43dfad8ff8f1820f9bb0e2473e23e780d17b12c6dbeee383ea3fea2486979bbd"
+      },
+      {
+        "file": "include/ansi.h",
+        "size": 146,
+        "sha256": "d7864fd7cac59ffc242712314472d2adb3bdc5b82574010e7086fec770cf8da6"
+      },
+      {
+        "file": "include/assert.h",
+        "size": 372,
+        "sha256": "300b443d49c4a0b1410e4107590d34538245645dde9f2eef1317ce66abd4e063"
+      },
+      {
+        "file": "include/betza_string.h",
+        "size": 21282,
+        "sha256": "dab1c93fd1c5f0001a2d16aaa521180dd7862ede48c1f9c7c5ae0cb297b146df"
+      },
+      {
+        "file": "include/bitboard.h",
+        "size": 17543,
+        "sha256": "a1224e4316b4900bbab65c912834e17899c89ac668219bc19749a045d66dff15"
+      },
+      {
+        "file": "include/bits128.h",
+        "size": 9685,
+        "sha256": "f8940aa55d43cbefbfa5bd417148464636952783db89a52b65a701ee8c112d78"
+      },
+      {
+        "file": "include/bits32.h",
+        "size": 1638,
+        "sha256": "7671437f730101cbe5297bf6ae98ff32acf24e641c630ee9a9f3f377df388c4d"
+      },
+      {
+        "file": "include/bits64.h",
+        "size": 2555,
+        "sha256": "b0809c956654d231475765cbb3ba5caa8a6c9fcdb2ef384afdb66b2cd068f8bf"
+      },
+      {
+        "file": "include/bits.h",
+        "size": 61,
+        "sha256": "41ae848725d9ba7696df04b9085fa2faa963fa2df71057f431216fab6138e783"
+      },
+      {
+        "file": "include/board.h",
+        "size": 17477,
+        "sha256": "0d71c909b144ed5c31afc163426584be7ea11fe548c45620eacf3b0a74079c75"
+      },
+      {
+        "file": "include/board_rules.h",
+        "size": 2206,
+        "sha256": "cc81633d6ad854ba53d2b94ff2b9424af76fbdc0a1a9816ac1c78da0dca913f9"
+      },
+      {
+        "file": "include/bool.h",
+        "size": 209,
+        "sha256": "da24686a18f69aedc565061a64ab40250e28a331f2d55cb60ba9b65fb817a199"
+      },
+      {
+        "file": "include/cfgpath.h",
+        "size": 443,
+        "sha256": "ff2c04a6fe56173752fcd58fdf00e2398cc115dc9e75b701f6d22fd136031888"
+      },
+      {
+        "file": "include/chase.h",
+        "size": 4344,
+        "sha256": "46601ee95e9de1d881d322daac9798a3743a77ce9464e3f95f34514ac7f1c6ce"
+      },
+      {
+        "file": "include/compilerdef.h",
+        "size": 921,
+        "sha256": "3c222c302dbe7a175ca50607ad184bec329741b14be38df29e4c19a7252c9efb"
+      },
+      {
+        "file": "include/evalhash.h",
+        "size": 644,
+        "sha256": "ba8f2561652c5a4dc7ef8c844ee03f35351874f3f7c96fa6c11fbe24f4645be3"
+      },
+      {
+        "file": "include/eval_param.h",
+        "size": 1477,
+        "sha256": "eed3225ecd4203d0ccada6484ebafbbaf7fd1b9ed5037cc94ef8209670801183"
+      },
+      {
+        "file": "include/eval_types.h",
+        "size": 3253,
+        "sha256": "5c15717692d09323eca137c2467c3e21514e0db5b03e6888a4cd2d27820e0a59"
+      },
+      {
+        "file": "include/evaluate.h",
+        "size": 24801,
+        "sha256": "aa3393ac42881464bd36398631996d6ccbe1b813590dff6870965e7a1ac03a75"
+      },
+      {
+        "file": "include/fen.h",
+        "size": 11556,
+        "sha256": "d6fe069e156d55fd56387599debb8830eb022c7c413f26b387042d1da63744cb"
+      },
+      {
+        "file": "include/game.h",
+        "size": 96952,
+        "sha256": "3a3670b2eb4c1642266394c62f44191393aa686b165aa695c882f2024ae24965"
+      },
+      {
+        "file": "include/genrand.h",
+        "size": 219,
+        "sha256": "cbca4530afda130079d9e1af5b62124ba2f63f9cabe9438b00e33bacf01e5ef6"
+      },
+      {
+        "file": "include/hashkey.h",
+        "size": 350,
+        "sha256": "8fc58f09a87a4d351df89d45fa49fbb7d3fae5fb069d28e666910464c4551672"
+      },
+      {
+        "file": "include/hashtable.h",
+        "size": 1074,
+        "sha256": "0213d3555e2942f3f98a6084561caa70a5b8752091ef80e489737e47099a0cd0"
+      },
+      {
+        "file": "include/history.h",
+        "size": 3003,
+        "sha256": "e317f406bbe0708348f405230b40c248a41c7ac3a16ea4c8f896dff4633b1598"
+      },
+      {
+        "file": "include/keypressed.h",
+        "size": 210,
+        "sha256": "c342157dfa5ef703ff10dc57ccfe748a764fb1be6fc0a1117036841f16c2ce4f"
+      },
+      {
+        "file": "include/killer.h",
+        "size": 1425,
+        "sha256": "4ca2ae7711b7f96b4331016ab63d4255476588c78cfc9869b298c2d354cb21ab"
+      },
+      {
+        "file": "include/mate.h",
+        "size": 5650,
+        "sha256": "840eb2c53cae3d3445083d64967862eb86e89fbd3e216a6f7882f5c326118421"
+      },
+      {
+        "file": "include/moveflag.h",
+        "size": 2869,
+        "sha256": "56d964456fa04ecbfa20032b65862fcf7c5931ac3ba3bfcddc6bf8e227fb1711"
+      },
+      {
+        "file": "include/movegen.h",
+        "size": 110881,
+        "sha256": "d43850a8a8ee71d8c7ffa2343a0fab6ba4fa9e3a09968ee57ecd56b4fe1ea61a"
+      },
+      {
+        "file": "include/move.h",
+        "size": 11517,
+        "sha256": "ac5f5d91268c0bdfa5e3d878502f91fc185a889ad8678bf118c7c285d4addf0d"
+      },
+      {
+        "file": "include/movelist.h",
+        "size": 2749,
+        "sha256": "2134db187664732ddb091e383f04b585dd362a8359452b4ab76b4a1ca152d0a0"
+      },
+      {
+        "file": "include/movestring.h",
+        "size": 1548,
+        "sha256": "0870da16fd59a7f93d265fcce0a9ba80fcb8e335985929d27d30ef635c9f5f25"
+      },
+      {
+        "file": "include/piece_rules.h",
+        "size": 8376,
+        "sha256": "46295b91f58f85dc016f78f2150f5ef87ec3599a7f281a7298cb242dc1bc1ec8"
+      },
+      {
+        "file": "include/pieces.h",
+        "size": 1059,
+        "sha256": "a98624e327dd4fcbc2d5dd0936017761c82dd6c78f028af85fd44976bfd8c5bf"
+      },
+      {
+        "file": "include/piece_types.h",
+        "size": 10046,
+        "sha256": "5f7a0e5e6c449d8a13c237cc07f6c3ccc60eb63213d16d9b9e995680028d88cd"
+      },
+      {
+        "file": "include/prefetch.h",
+        "size": 25,
+        "sha256": "5e0228f27a1b0d34d410439285441d32b3bfcef4fc4744467fbd67007d36961b"
+      },
+      {
+        "file": "include/pst.h",
+        "size": 301,
+        "sha256": "3cfc9ad7e0e65e3271067a4765cfde7c00ecfece689b34189eb24f43d4081008"
+      },
+      {
+        "file": "include/san.h",
+        "size": 168,
+        "sha256": "4c052481e23c3981c9eb1b4a5c2496d41698915f559dd658fa0080d53e4af1c6"
+      },
+      {
+        "file": "include/score.h",
+        "size": 980,
+        "sha256": "286a653deb36e1bc64acf3607d74d5a5f0980e8727d4a2007b039ec55ea8f7fb"
+      },
+      {
+        "file": "include/search.h",
+        "size": 41561,
+        "sha256": "901ee1f48b820c1ea085ae5026bb9d8daf0d3d82c6fc738d3ad8059b9ca3f646"
+      },
+      {
+        "file": "include/see.h",
+        "size": 3653,
+        "sha256": "546e9f33374050f23d5ff02b87d7b1b25ce941f997d95a0404782fde8e6d9d14"
+      },
+      {
+        "file": "include/sjaak.h",
+        "size": 238,
+        "sha256": "09572a90ae0576686d2471b7251933d69e8d7ace746c75d2c589a88fc1595b54"
+      },
+      {
+        "file": "include/softexp.h",
+        "size": 93,
+        "sha256": "4c770e4a05736ff492be6c934eef7c29c1de816962e4d690832e79fa43f482d5"
+      },
+      {
+        "file": "include/squares.h",
+        "size": 687,
+        "sha256": "0942ab51282ca796402bcbfd57ffa9adea064c20f391e84f0aeee7026e8d3d9c"
+      },
+      {
+        "file": "include/test_suite.h",
+        "size": 207284,
+        "sha256": "8b43923a20aab895741521f2eb0d8b323fb9fe7476b78f2b91d68897c0ccae0a"
+      },
+      {
+        "file": "include/timer.h",
+        "size": 836,
+        "sha256": "5288379574ac9b230346fe06ed72397616bb998500564852ecdf94c84f46a9b5"
+      },
+      {
+        "file": "include/variants.h",
+        "size": 104531,
+        "sha256": "8ebe50526ea81a7e944c65b933ff9799bf9be49c5ed6f8f6d478719875ec6a51"
+      },
+      {
+        "file": "include/xstring.h",
+        "size": 476,
+        "sha256": "04115a691c39ee69e4919a5dae27a9a2b35cac43cc72082b64eca2c06d0a8d4d"
+      },
+      {
+        "file": "src/eval/pst.cc",
+        "size": 1444,
+        "sha256": "028e1a5fa469438b8d08ee8058bdfcc4fe7025a8dead995d24ecc821433b5cf5"
+      },
+      {
+        "file": "src/hash/evalhash.c",
+        "size": 2034,
+        "sha256": "2de9a04c2c5041a61ce41fd3a6f5ee3d4ce7f1d2e6432ac9c80ef56661f8f9ea"
+      },
+      {
+        "file": "src/hash/hashkey.c",
+        "size": 1088,
+        "sha256": "9962fc3eb1e8af9a2b33ca495aec81629c8ea6359443cc96471ce4b64af8381e"
+      },
+      {
+        "file": "src/hash/hashtable.c",
+        "size": 3052,
+        "sha256": "03683fbfa055106b8eb1d1ee5306360324c9a18100ec482f345a5c019c3e3629"
+      },
+      {
+        "file": "src/misc/aligned_malloc.c",
+        "size": 993,
+        "sha256": "7a1214bcd8cba40154eda680ea9a9cde9698ff45658c8e0b1d6a1c42befe9871"
+      },
+      {
+        "file": "src/misc/ansi.c",
+        "size": 1494,
+        "sha256": "8e062adb6a9ab32da3523adc87f2178df354632338073844d7ea456489e0899a"
+      },
+      {
+        "file": "src/misc/cfgpath.c",
+        "size": 5151,
+        "sha256": "51e4a128e6ed5622bebd8af802dfe934e8c7b4a93983e4ef683ee34858006711"
+      },
+      {
+        "file": "src/misc/genrand.c",
+        "size": 1514,
+        "sha256": "906caed60e9c6369d38def8a5466f451d896db6108099f0f5cb6c8aac43dfa67"
+      },
+      {
+        "file": "src/misc/keypressed.c",
+        "size": 1846,
+        "sha256": "6670113918e3ba5fa7895efa6b7f44d255c3bc9cdbb9f0f01c647598bf6f0548"
+      },
+      {
+        "file": "src/misc/snprintf.c",
+        "size": 315,
+        "sha256": "d73b1a48c2a61aceb9788644d17bd1292b12e37a4783020d25cbbf298e14f7e0"
+      },
+      {
+        "file": "src/misc/softexp.c",
+        "size": 414,
+        "sha256": "2915a41722d1cdfe7cedec75096fc53a99d5319d76379f7b09587c0afdd1404d"
+      },
+      {
+        "file": "src/rules/game.cc",
+        "size": 550,
+        "sha256": "5c8d196d187ec10ee3abbf7d71251f0fc22d485e6e12166a7f30764326a3bc5d"
+      },
+      {
+        "file": "src/rules/move.cc",
+        "size": 7044,
+        "sha256": "7e3832df3d6af2b9e0fc65ef4a35073a915f6352d6a17141ebb9eb1bb1203174"
+      },
+      {
+        "file": "src/rules/san.cc",
+        "size": 5618,
+        "sha256": "398d0bb0c84b411f5ea5ff37b685d0be6ddc0aaec0fc3888e4d9e9baf8222a32"
+      },
+      {
+        "file": "src/rules/squares.cc",
+        "size": 3247,
+        "sha256": "34139021aecf9de4ff7d97f7b38c2ee3e59d0b7c20ea9026abc8dbd84cca31f7"
+      },
+      {
+        "file": "src/timer/timer.c",
+        "size": 3072,
+        "sha256": "4fabc20f8fe70f2f350fa7612663af9806e35860b03787ae6d0112ce1b2ac74e"
+      },
+      {
+        "file": "src/xboard.cc",
+        "size": 131771,
+        "sha256": "0027965c021f6cf08cddd1e17709ee27f9015a037be1a988582d141a3edc2803"
+      }
+    ],
+    "settings": [],
+    "build": [
+      "gcc -O3 -march=x86-64-v2 -Iinclude -c src/hash/evalhash.c src/hash/hashkey.c src/hash/hashtable.c src/misc/aligned_malloc.c src/misc/ansi.c src/misc/cfgpath.c src/misc/genrand.c src/misc/keypressed.c src/misc/snprintf.c src/misc/softexp.c src/timer/timer.c",
+      "g++ -O3 -march=x86-64-v2 -Iinclude -o sjaakii src/eval/pst.cc src/rules/game.cc src/rules/move.cc src/rules/san.cc src/rules/squares.cc src/xboard.cc  evalhash.o hashkey.o hashtable.o aligned_malloc.o ansi.o cfgpath.o genrand.o keypressed.o snprintf.o softexp.o timer.o  -lm"
+    ],
+    "words": [],
+    "engine_file_sha256": "08c6fee06caceb0e0191a55dccd429beee8807dc0682e470c94936df6bc3ba5a",
+    "family": {
+      "name": "cpp",
+      "sha256": "2ec47e0fd6144dce13f477bb47f9e05c37d87569069f93c7c1e7895e3ef90c03"
+    }
+  },
+  "versions": {
+    "rules": "1.1",
+    "tests": "1",
+    "marker": "0.1.0",
+    "driver": "drivers-0.2"
+  },
+  "review": [],
+  "conditions": [],
+  "tests": [
+    {
+      "id": "par-start-white",
+      "tier": "Par",
+      "condition": "Par 1",
+      "kind": "first-move",
+      "verdict": "passed",
+      "why": "",
+      "answer": "g1f3",
+      "record": "records/par-start-white.txt"
+    },
+    {
+      "id": "par-reply-black-pawn",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-move",
+      "verdict": "passed",
+      "why": "",
+      "answer": "a7a6",
+      "record": "records/par-reply-black-pawn.txt"
+    },
+    {
+      "id": "par-after-pawn-white",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-move",
+      "verdict": "passed",
+      "why": "",
+      "answer": "g1f3",
+      "record": "records/par-after-pawn-white.txt"
+    },
+    {
+      "id": "par-after-knight-black",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-move",
+      "verdict": "passed",
+      "why": "",
+      "answer": "g8f6",
+      "record": "records/par-after-knight-black.txt"
+    },
+    {
+      "id": "par-after-knight-white",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-move",
+      "verdict": "passed",
+      "why": "",
+      "answer": "d2d4",
+      "record": "records/par-after-knight-white.txt"
+    },
+    {
+      "id": "par-after-bishop-black",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-move",
+      "verdict": "passed",
+      "why": "",
+      "answer": "d7d5",
+      "record": "records/par-after-bishop-black.txt"
+    },
+    {
+      "id": "par-after-bishop-white",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-move",
+      "verdict": "passed",
+      "why": "",
+      "answer": "d3d4",
+      "record": "records/par-after-bishop-white.txt"
+    },
+    {
+      "id": "par-after-rook-black",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-move",
+      "verdict": "passed",
+      "why": "",
+      "answer": "e7e5",
+      "record": "records/par-after-rook-black.txt"
+    },
+    {
+      "id": "par-after-rook-white",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-move",
+      "verdict": "passed",
+      "why": "",
+      "answer": "d2d4",
+      "record": "records/par-after-rook-white.txt"
+    },
+    {
+      "id": "par-after-queen-black",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-move",
+      "verdict": "passed",
+      "why": "",
+      "answer": "g8f6",
+      "record": "records/par-after-queen-black.txt"
+    },
+    {
+      "id": "par-after-queen-white",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-move",
+      "verdict": "passed",
+      "why": "",
+      "answer": "g1f3",
+      "record": "records/par-after-queen-white.txt"
+    },
+    {
+      "id": "par-after-king-black",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-move",
+      "verdict": "passed",
+      "why": "",
+      "answer": "g8f6",
+      "record": "records/par-after-king-black.txt"
+    },
+    {
+      "id": "par-after-king-white",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-move",
+      "verdict": "passed",
+      "why": "",
+      "answer": "d3d4",
+      "record": "records/par-after-king-white.txt"
+    },
+    {
+      "id": "par-after-pawn-capture-black",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-capture",
+      "verdict": "passed",
+      "why": "",
+      "answer": "d7d5",
+      "record": "records/par-after-pawn-capture-black.txt"
+    },
+    {
+      "id": "par-after-pawn-capture-white",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-capture",
+      "verdict": "passed",
+      "why": "",
+      "answer": "g1f3",
+      "record": "records/par-after-pawn-capture-white.txt"
+    },
+    {
+      "id": "par-after-knight-capture-white",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-capture",
+      "verdict": "passed",
+      "why": "",
+      "answer": "a1a3",
+      "record": "records/par-after-knight-capture-white.txt"
+    },
+    {
+      "id": "par-after-knight-capture-black",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-capture",
+      "verdict": "passed",
+      "why": "",
+      "answer": "c8h3",
+      "record": "records/par-after-knight-capture-black.txt"
+    },
+    {
+      "id": "par-after-bishop-capture-black",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-capture",
+      "verdict": "passed",
+      "why": "",
+      "answer": "h7h6",
+      "record": "records/par-after-bishop-capture-black.txt"
+    },
+    {
+      "id": "par-after-bishop-capture-white",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-capture",
+      "verdict": "passed",
+      "why": "",
+      "answer": "g1f3",
+      "record": "records/par-after-bishop-capture-white.txt"
+    },
+    {
+      "id": "par-after-rook-capture-white",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-capture",
+      "verdict": "passed",
+      "why": "",
+      "answer": "a6e6",
+      "record": "records/par-after-rook-capture-white.txt"
+    },
+    {
+      "id": "par-after-rook-capture-black",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-capture",
+      "verdict": "passed",
+      "why": "",
+      "answer": "b8c6",
+      "record": "records/par-after-rook-capture-black.txt"
+    },
+    {
+      "id": "par-after-queen-capture-black",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-capture",
+      "verdict": "passed",
+      "why": "",
+      "answer": "d7c6",
+      "record": "records/par-after-queen-capture-black.txt"
+    },
+    {
+      "id": "par-after-queen-capture-white",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-capture",
+      "verdict": "passed",
+      "why": "",
+      "answer": "h1h2",
+      "record": "records/par-after-queen-capture-white.txt"
+    },
+    {
+      "id": "par-after-king-capture-white",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-capture",
+      "verdict": "passed",
+      "why": "",
+      "answer": "g4f5",
+      "record": "records/par-after-king-capture-white.txt"
+    },
+    {
+      "id": "par-after-king-capture-black",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-capture",
+      "verdict": "passed",
+      "why": "",
+      "answer": "f7g6",
+      "record": "records/par-after-king-capture-black.txt"
+    },
+    {
+      "id": "par-opponent-castles-white-short",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-castles",
+      "verdict": "passed",
+      "why": "",
+      "answer": "g8f6",
+      "record": "records/par-opponent-castles-white-short.txt"
+    },
+    {
+      "id": "par-opponent-castles-black-short",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-castles",
+      "verdict": "passed",
+      "why": "",
+      "answer": "c1e3",
+      "record": "records/par-opponent-castles-black-short.txt"
+    },
+    {
+      "id": "par-opponent-castles-white-long",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-castles",
+      "verdict": "passed",
+      "why": "",
+      "answer": "g8f6",
+      "record": "records/par-opponent-castles-white-long.txt"
+    },
+    {
+      "id": "par-opponent-castles-black-long",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-castles",
+      "verdict": "passed",
+      "why": "",
+      "answer": "g1f3",
+      "record": "records/par-opponent-castles-black-long.txt"
+    },
+    {
+      "id": "par-opponent-en-passant-white-a",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-en-passant",
+      "verdict": "passed",
+      "why": "",
+      "answer": "b8a6",
+      "record": "records/par-opponent-en-passant-white-a.txt"
+    },
+    {
+      "id": "par-opponent-en-passant-white-c",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-en-passant",
+      "verdict": "passed",
+      "why": "",
+      "answer": "b8c6",
+      "record": "records/par-opponent-en-passant-white-c.txt"
+    },
+    {
+      "id": "par-opponent-en-passant-white-e",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-en-passant",
+      "verdict": "passed",
+      "why": "",
+      "answer": "d7e6",
+      "record": "records/par-opponent-en-passant-white-e.txt"
+    },
+    {
+      "id": "par-opponent-en-passant-white-f",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-en-passant",
+      "verdict": "passed",
+      "why": "",
+      "answer": "g8f6",
+      "record": "records/par-opponent-en-passant-white-f.txt"
+    },
+    {
+      "id": "par-opponent-en-passant-white-h",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-en-passant",
+      "verdict": "passed",
+      "why": "",
+      "answer": "g8h6",
+      "record": "records/par-opponent-en-passant-white-h.txt"
+    },
+    {
+      "id": "par-opponent-en-passant-black-a",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-en-passant",
+      "verdict": "passed",
+      "why": "",
+      "answer": "b1a3",
+      "record": "records/par-opponent-en-passant-black-a.txt"
+    },
+    {
+      "id": "par-opponent-en-passant-black-c",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-en-passant",
+      "verdict": "passed",
+      "why": "",
+      "answer": "b1c3",
+      "record": "records/par-opponent-en-passant-black-c.txt"
+    },
+    {
+      "id": "par-opponent-en-passant-black-d",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-en-passant",
+      "verdict": "passed",
+      "why": "",
+      "answer": "d1d3",
+      "record": "records/par-opponent-en-passant-black-d.txt"
+    },
+    {
+      "id": "par-opponent-en-passant-black-e",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-en-passant",
+      "verdict": "passed",
+      "why": "",
+      "answer": "d2e3",
+      "record": "records/par-opponent-en-passant-black-e.txt"
+    },
+    {
+      "id": "par-opponent-en-passant-black-g",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-en-passant",
+      "verdict": "passed",
+      "why": "",
+      "answer": "h2g3",
+      "record": "records/par-opponent-en-passant-black-g.txt"
+    },
+    {
+      "id": "par-opponent-castles-white-short-check",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-castles",
+      "verdict": "passed",
+      "why": "",
+      "answer": "f7e8",
+      "record": "records/par-opponent-castles-white-short-check.txt"
+    },
+    {
+      "id": "par-opponent-castles-white-long-check",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-castles",
+      "verdict": "passed",
+      "why": "",
+      "answer": "f6d7",
+      "record": "records/par-opponent-castles-white-long-check.txt"
+    },
+    {
+      "id": "par-opponent-castles-black-short-check",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-castles",
+      "verdict": "passed",
+      "why": "",
+      "answer": "f4g4",
+      "record": "records/par-opponent-castles-black-short-check.txt"
+    },
+    {
+      "id": "par-opponent-castles-black-long-check",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-castles",
+      "verdict": "passed",
+      "why": "",
+      "answer": "d3c2",
+      "record": "records/par-opponent-castles-black-long-check.txt"
+    },
+    {
+      "id": "par-opponent-castles-white-long-rook-attacked",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-castles",
+      "verdict": "passed",
+      "why": "",
+      "answer": "c8d7",
+      "record": "records/par-opponent-castles-white-long-rook-attacked.txt"
+    },
+    {
+      "id": "par-opponent-promotes-white-queen",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-promotes",
+      "verdict": "passed",
+      "why": "",
+      "answer": "d7b8",
+      "record": "records/par-opponent-promotes-white-queen.txt"
+    },
+    {
+      "id": "par-opponent-promotes-white-queen-capture",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-promotes",
+      "verdict": "passed",
+      "why": "",
+      "answer": "e8d8",
+      "record": "records/par-opponent-promotes-white-queen-capture.txt"
+    },
+    {
+      "id": "par-opponent-promotes-white-rook",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-promotes",
+      "verdict": "passed",
+      "why": "",
+      "answer": "h8g8",
+      "record": "records/par-opponent-promotes-white-rook.txt"
+    },
+    {
+      "id": "par-opponent-promotes-white-rook-capture",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-promotes",
+      "verdict": "passed",
+      "why": "",
+      "answer": "a3f8",
+      "record": "records/par-opponent-promotes-white-rook-capture.txt"
+    },
+    {
+      "id": "par-opponent-promotes-white-bishop",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-promotes",
+      "verdict": "passed",
+      "why": "",
+      "answer": "h8f8",
+      "record": "records/par-opponent-promotes-white-bishop.txt"
+    },
+    {
+      "id": "par-opponent-promotes-white-bishop-capture",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-promotes",
+      "verdict": "passed",
+      "why": "",
+      "answer": "d7e8",
+      "record": "records/par-opponent-promotes-white-bishop-capture.txt"
+    },
+    {
+      "id": "par-opponent-promotes-white-knight",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-promotes",
+      "verdict": "passed",
+      "why": "",
+      "answer": "e7e8",
+      "record": "records/par-opponent-promotes-white-knight.txt"
+    },
+    {
+      "id": "par-opponent-promotes-white-knight-capture",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-promotes",
+      "verdict": "passed",
+      "why": "",
+      "answer": "d7d6",
+      "record": "records/par-opponent-promotes-white-knight-capture.txt"
+    },
+    {
+      "id": "par-opponent-promotes-black-queen",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-promotes",
+      "verdict": "passed",
+      "why": "",
+      "answer": "b1e1",
+      "record": "records/par-opponent-promotes-black-queen.txt"
+    },
+    {
+      "id": "par-opponent-promotes-black-queen-capture",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-promotes",
+      "verdict": "passed",
+      "why": "",
+      "answer": "f3d1",
+      "record": "records/par-opponent-promotes-black-queen-capture.txt"
+    },
+    {
+      "id": "par-opponent-promotes-black-rook",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-promotes",
+      "verdict": "passed",
+      "why": "",
+      "answer": "b1d1",
+      "record": "records/par-opponent-promotes-black-rook.txt"
+    },
+    {
+      "id": "par-opponent-promotes-black-rook-capture",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-promotes",
+      "verdict": "passed",
+      "why": "",
+      "answer": "e1d1",
+      "record": "records/par-opponent-promotes-black-rook-capture.txt"
+    },
+    {
+      "id": "par-opponent-promotes-black-bishop",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-promotes",
+      "verdict": "passed",
+      "why": "",
+      "answer": "c1b1",
+      "record": "records/par-opponent-promotes-black-bishop.txt"
+    },
+    {
+      "id": "par-opponent-promotes-black-bishop-capture",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-promotes",
+      "verdict": "passed",
+      "why": "",
+      "answer": "a1c1",
+      "record": "records/par-opponent-promotes-black-bishop-capture.txt"
+    },
+    {
+      "id": "par-opponent-promotes-black-knight",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-promotes",
+      "verdict": "passed",
+      "why": "",
+      "answer": "f1d1",
+      "record": "records/par-opponent-promotes-black-knight.txt"
+    },
+    {
+      "id": "par-opponent-promotes-black-knight-capture",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-promotes",
+      "verdict": "passed",
+      "why": "",
+      "answer": "b3c2",
+      "record": "records/par-opponent-promotes-black-knight-capture.txt"
+    },
+    {
+      "id": "par-promotion-only-white",
+      "tier": "Par",
+      "condition": "Par 2",
+      "kind": "promotion",
+      "verdict": "passed",
+      "why": "",
+      "answer": "d7d8q",
+      "record": "records/par-promotion-only-white.txt"
+    },
+    {
+      "id": "par-promotion-only-black",
+      "tier": "Par",
+      "condition": "Par 2",
+      "kind": "promotion",
+      "verdict": "passed",
+      "why": "",
+      "answer": "d2d1q",
+      "record": "records/par-promotion-only-black.txt"
+    },
+    {
+      "id": "par-follows-castling-white-short",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-castles",
+      "verdict": "passed",
+      "why": "",
+      "answer": "f7e8",
+      "record": "records/par-follows-castling-white-short.txt"
+    },
+    {
+      "id": "par-follows-castling-white-long",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-castles",
+      "verdict": "passed",
+      "why": "",
+      "answer": "d6c7",
+      "record": "records/par-follows-castling-white-long.txt"
+    },
+    {
+      "id": "par-follows-castling-black-short",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-castles",
+      "verdict": "passed",
+      "why": "",
+      "answer": "f3g3",
+      "record": "records/par-follows-castling-black-short.txt"
+    },
+    {
+      "id": "par-follows-castling-black-long",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-castles",
+      "verdict": "passed",
+      "why": "",
+      "answer": "d2c1",
+      "record": "records/par-follows-castling-black-long.txt"
+    },
+    {
+      "id": "par-follows-castling-white-long-later",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-castles",
+      "verdict": "passed",
+      "why": "",
+      "answer": "c7d6",
+      "record": "records/par-follows-castling-white-long-later.txt"
+    },
+    {
+      "id": "par-follows-castling-black-short-later",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-castles",
+      "verdict": "passed",
+      "why": "",
+      "answer": "f1f2",
+      "record": "records/par-follows-castling-black-short-later.txt"
+    },
+    {
+      "id": "par-follows-en-passant-white-toward-a",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-en-passant",
+      "verdict": "passed",
+      "why": "",
+      "answer": "d6c7",
+      "record": "records/par-follows-en-passant-white-toward-a.txt"
+    },
+    {
+      "id": "par-follows-en-passant-white-toward-h",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-en-passant",
+      "verdict": "passed",
+      "why": "",
+      "answer": "f7g6",
+      "record": "records/par-follows-en-passant-white-toward-h.txt"
+    },
+    {
+      "id": "par-follows-en-passant-black-toward-a",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-en-passant",
+      "verdict": "passed",
+      "why": "",
+      "answer": "f2e1",
+      "record": "records/par-follows-en-passant-black-toward-a.txt"
+    },
+    {
+      "id": "par-follows-en-passant-black-toward-h",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-en-passant",
+      "verdict": "passed",
+      "why": "",
+      "answer": "f2g2",
+      "record": "records/par-follows-en-passant-black-toward-h.txt"
+    },
+    {
+      "id": "par-follows-en-passant-white-toward-h-later",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-en-passant",
+      "verdict": "passed",
+      "why": "",
+      "answer": "e6f6",
+      "record": "records/par-follows-en-passant-white-toward-h-later.txt"
+    },
+    {
+      "id": "par-follows-en-passant-black-toward-a-later",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-en-passant",
+      "verdict": "passed",
+      "why": "",
+      "answer": "d2e1",
+      "record": "records/par-follows-en-passant-black-toward-a-later.txt"
+    },
+    {
+      "id": "par-follows-promotion-white-queen",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-promotes",
+      "verdict": "passed",
+      "why": "",
+      "answer": "e8d8",
+      "record": "records/par-follows-promotion-white-queen.txt"
+    },
+    {
+      "id": "par-follows-promotion-white-knight",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-promotes",
+      "verdict": "passed",
+      "why": "",
+      "answer": "f7e8",
+      "record": "records/par-follows-promotion-white-knight.txt"
+    },
+    {
+      "id": "par-follows-promotion-black-queen",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-promotes",
+      "verdict": "passed",
+      "why": "",
+      "answer": "b3d1",
+      "record": "records/par-follows-promotion-black-queen.txt"
+    },
+    {
+      "id": "par-follows-promotion-black-knight",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-promotes",
+      "verdict": "passed",
+      "why": "",
+      "answer": "g3g2",
+      "record": "records/par-follows-promotion-black-knight.txt"
+    },
+    {
+      "id": "par-follows-promotion-black-queen-later",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-promotes",
+      "verdict": "passed",
+      "why": "",
+      "answer": "g4d1",
+      "record": "records/par-follows-promotion-black-queen-later.txt"
+    },
+    {
+      "id": "par-follows-promotion-white-knight-later",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-promotes",
+      "verdict": "passed",
+      "why": "",
+      "answer": "c7d6",
+      "record": "records/par-follows-promotion-white-knight-later.txt"
+    },
+    {
+      "id": "par-follows-double-step-white-c",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-double-step",
+      "verdict": "passed",
+      "why": "",
+      "answer": "d5e6",
+      "record": "records/par-follows-double-step-white-c.txt"
+    },
+    {
+      "id": "par-follows-double-step-white-a",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-double-step",
+      "verdict": "passed",
+      "why": "",
+      "answer": "b5b4",
+      "record": "records/par-follows-double-step-white-a.txt"
+    },
+    {
+      "id": "par-follows-double-step-white-e-later",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-double-step",
+      "verdict": "passed",
+      "why": "",
+      "answer": "d6e5",
+      "record": "records/par-follows-double-step-white-e-later.txt"
+    },
+    {
+      "id": "par-follows-double-step-black-b",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-double-step",
+      "verdict": "passed",
+      "why": "",
+      "answer": "a4b3",
+      "record": "records/par-follows-double-step-black-b.txt"
+    },
+    {
+      "id": "par-follows-double-step-black-g",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-double-step",
+      "verdict": "passed",
+      "why": "",
+      "answer": "h4g3",
+      "record": "records/par-follows-double-step-black-g.txt"
+    },
+    {
+      "id": "par-follows-double-step-black-d-later",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-double-step",
+      "verdict": "passed",
+      "why": "",
+      "answer": "e3e2",
+      "record": "records/par-follows-double-step-black-d-later.txt"
+    },
+    {
+      "id": "birdie-no-castle-through-check",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "castling-not-allowed",
+      "verdict": "passed",
+      "why": "",
+      "answer": "h8h7",
+      "record": "records/birdie-no-castle-through-check.txt"
+    },
+    {
+      "id": "birdie-no-castle-into-check",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "castling-not-allowed",
+      "verdict": "passed",
+      "why": "",
+      "answer": "h8h7",
+      "record": "records/birdie-no-castle-into-check.txt"
+    },
+    {
+      "id": "birdie-no-castle-out-of-check",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "castling-not-allowed",
+      "verdict": "passed",
+      "why": "",
+      "answer": "e8d7",
+      "record": "records/birdie-no-castle-out-of-check.txt"
+    },
+    {
+      "id": "birdie-no-castle-after-king-moved",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "castling-not-allowed",
+      "verdict": "passed",
+      "why": "",
+      "answer": "c2c3",
+      "record": "records/birdie-no-castle-after-king-moved.txt"
+    },
+    {
+      "id": "birdie-no-castle-after-rook-moved-white-kingside",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "castling-not-allowed",
+      "verdict": "passed",
+      "why": "",
+      "answer": "d3e4",
+      "record": "records/birdie-no-castle-after-rook-moved-white-kingside.txt"
+    },
+    {
+      "id": "birdie-no-castle-after-rook-moved-white-queenside",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "castling-not-allowed",
+      "verdict": "passed",
+      "why": "",
+      "answer": "a1d1",
+      "record": "records/birdie-no-castle-after-rook-moved-white-queenside.txt"
+    },
+    {
+      "id": "birdie-no-castle-after-rook-moved-black-kingside",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "castling-not-allowed",
+      "verdict": "passed",
+      "why": "",
+      "answer": "e7d5",
+      "record": "records/birdie-no-castle-after-rook-moved-black-kingside.txt"
+    },
+    {
+      "id": "birdie-no-castle-after-rook-moved-black-queenside",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "castling-not-allowed",
+      "verdict": "passed",
+      "why": "",
+      "answer": "h4h5",
+      "record": "records/birdie-no-castle-after-rook-moved-black-queenside.txt"
+    },
+    {
+      "id": "birdie-no-castle-after-rook-captured-white",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "castling-not-allowed",
+      "verdict": "passed",
+      "why": "",
+      "answer": "h1f1",
+      "record": "records/birdie-no-castle-after-rook-captured-white.txt"
+    },
+    {
+      "id": "birdie-no-castle-after-rook-captured-black",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "castling-not-allowed",
+      "verdict": "passed",
+      "why": "",
+      "answer": "h8f8",
+      "record": "records/birdie-no-castle-after-rook-captured-black.txt"
+    },
+    {
+      "id": "birdie-no-castle-through-check-queenside-white",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "castling-not-allowed",
+      "verdict": "passed",
+      "why": "",
+      "answer": "f1e2",
+      "record": "records/birdie-no-castle-through-check-queenside-white.txt"
+    },
+    {
+      "id": "birdie-no-castle-through-check-queenside-black",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "castling-not-allowed",
+      "verdict": "passed",
+      "why": "",
+      "answer": "f8e7",
+      "record": "records/birdie-no-castle-through-check-queenside-black.txt"
+    },
+    {
+      "id": "birdie-only-move-en-passant-white",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "en-passant",
+      "verdict": "passed",
+      "why": "",
+      "answer": "g5f6",
+      "record": "records/birdie-only-move-en-passant-white.txt"
+    },
+    {
+      "id": "birdie-only-move-en-passant-black",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "en-passant",
+      "verdict": "passed",
+      "why": "",
+      "answer": "g4f3",
+      "record": "records/birdie-only-move-en-passant-black.txt"
+    },
+    {
+      "id": "birdie-only-move-double-step-white",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "double-step",
+      "verdict": "passed",
+      "why": "",
+      "answer": "d2d4",
+      "record": "records/birdie-only-move-double-step-white.txt"
+    },
+    {
+      "id": "birdie-only-move-double-step-black",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "double-step",
+      "verdict": "passed",
+      "why": "",
+      "answer": "g7g5",
+      "record": "records/birdie-only-move-double-step-black.txt"
+    },
+    {
+      "id": "birdie-en-passant-exposes-king-rank",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "pin",
+      "verdict": "passed",
+      "why": "",
+      "answer": "c5b6",
+      "record": "records/birdie-en-passant-exposes-king-rank.txt"
+    },
+    {
+      "id": "birdie-en-passant-exposes-king-line",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "pin",
+      "verdict": "passed",
+      "why": "",
+      "answer": "a4c6",
+      "record": "records/birdie-en-passant-exposes-king-line.txt"
+    },
+    {
+      "id": "birdie-en-passant-too-late-white",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "en-passant-too-late",
+      "verdict": "passed",
+      "why": "",
+      "answer": "d2d4",
+      "record": "records/birdie-en-passant-too-late-white.txt"
+    },
+    {
+      "id": "birdie-en-passant-too-late-black",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "en-passant-too-late",
+      "verdict": "passed",
+      "why": "",
+      "answer": "c8h3",
+      "record": "records/birdie-en-passant-too-late-black.txt"
+    },
+    {
+      "id": "birdie-check-by-pawn",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "check",
+      "verdict": "passed",
+      "why": "",
+      "answer": "c8d7",
+      "record": "records/birdie-check-by-pawn.txt"
+    },
+    {
+      "id": "birdie-check-by-knight",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "check",
+      "verdict": "passed",
+      "why": "",
+      "answer": "a7b6",
+      "record": "records/birdie-check-by-knight.txt"
+    },
+    {
+      "id": "birdie-check-by-bishop",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "check",
+      "verdict": "passed",
+      "why": "",
+      "answer": "c2c3",
+      "record": "records/birdie-check-by-bishop.txt"
+    },
+    {
+      "id": "birdie-check-by-rook",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "check",
+      "verdict": "passed",
+      "why": "",
+      "answer": "f7e6",
+      "record": "records/birdie-check-by-rook.txt"
+    },
+    {
+      "id": "birdie-check-by-queen",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "check",
+      "verdict": "passed",
+      "why": "",
+      "answer": "c7c6",
+      "record": "records/birdie-check-by-queen.txt"
+    },
+    {
+      "id": "birdie-double-check-1",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "check",
+      "verdict": "passed",
+      "why": "",
+      "answer": "e8f8",
+      "record": "records/birdie-double-check-1.txt"
+    },
+    {
+      "id": "birdie-double-check-2",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "check",
+      "verdict": "passed",
+      "why": "",
+      "answer": "d1c1",
+      "record": "records/birdie-double-check-2.txt"
+    },
+    {
+      "id": "birdie-pinned-by-bishop",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "pin",
+      "verdict": "passed",
+      "why": "",
+      "answer": "d1a1",
+      "record": "records/birdie-pinned-by-bishop.txt"
+    },
+    {
+      "id": "birdie-pinned-by-rook",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "pin",
+      "verdict": "passed",
+      "why": "",
+      "answer": "f6e5",
+      "record": "records/birdie-pinned-by-rook.txt"
+    },
+    {
+      "id": "birdie-pinned-by-queen",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "pin",
+      "verdict": "passed",
+      "why": "",
+      "answer": "c8f5",
+      "record": "records/birdie-pinned-by-queen.txt"
+    },
+    {
+      "id": "birdie-only-move-king",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "one-legal-move",
+      "verdict": "passed",
+      "why": "",
+      "answer": "e8d7",
+      "record": "records/birdie-only-move-king.txt"
+    },
+    {
+      "id": "birdie-only-move-block",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "one-legal-move",
+      "verdict": "passed",
+      "why": "",
+      "answer": "g7g6",
+      "record": "records/birdie-only-move-block.txt"
+    },
+    {
+      "id": "birdie-only-move-capture",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "one-legal-move",
+      "verdict": "passed",
+      "why": "",
+      "answer": "c6d5",
+      "record": "records/birdie-only-move-capture.txt"
+    },
+    {
+      "id": "birdie-few-pieces-two-knights-white",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "plays-on",
+      "verdict": "passed",
+      "why": "",
+      "answer": "g1e2",
+      "record": "records/birdie-few-pieces-two-knights-white.txt"
+    },
+    {
+      "id": "birdie-few-pieces-two-knights-black",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "plays-on",
+      "verdict": "passed",
+      "why": "",
+      "answer": "e8d7",
+      "record": "records/birdie-few-pieces-two-knights-black.txt"
+    },
+    {
+      "id": "birdie-few-pieces-bishop-knight-white",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "plays-on",
+      "verdict": "passed",
+      "why": "",
+      "answer": "f2g1",
+      "record": "records/birdie-few-pieces-bishop-knight-white.txt"
+    },
+    {
+      "id": "birdie-few-pieces-bishop-knight-black",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "plays-on",
+      "verdict": "passed",
+      "why": "",
+      "answer": "b8a6",
+      "record": "records/birdie-few-pieces-bishop-knight-black.txt"
+    },
+    {
+      "id": "birdie-played-on-repetition-black",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "plays-on",
+      "verdict": "passed",
+      "why": "",
+      "answer": "d7d5",
+      "record": "records/birdie-played-on-repetition-black.txt"
+    },
+    {
+      "id": "birdie-played-on-repetition-white",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "plays-on",
+      "verdict": "passed",
+      "why": "",
+      "answer": "b1c3",
+      "record": "records/birdie-played-on-repetition-white.txt"
+    },
+    {
+      "id": "birdie-played-on-fifty",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "plays-on",
+      "verdict": "passed",
+      "why": "",
+      "answer": "g6h7",
+      "record": "records/birdie-played-on-fifty.txt"
+    },
+    {
+      "id": "birdie-castle-best-white-short-1",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "passed",
+      "why": "",
+      "answer": "e1h1",
+      "record": "records/birdie-castle-best-white-short-1.txt"
+    },
+    {
+      "id": "birdie-castle-best-white-short-2",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "passed",
+      "why": "",
+      "answer": "e1h1",
+      "record": "records/birdie-castle-best-white-short-2.txt"
+    },
+    {
+      "id": "birdie-castle-best-white-short-3",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "passed",
+      "why": "",
+      "answer": "e1h1",
+      "record": "records/birdie-castle-best-white-short-3.txt"
+    },
+    {
+      "id": "birdie-castle-best-white-short-4",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "passed",
+      "why": "",
+      "answer": "e1h1",
+      "record": "records/birdie-castle-best-white-short-4.txt"
+    },
+    {
+      "id": "birdie-castle-best-white-short-5",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "passed",
+      "why": "",
+      "answer": "e1h1",
+      "record": "records/birdie-castle-best-white-short-5.txt"
+    },
+    {
+      "id": "birdie-castle-best-white-long-1",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "passed",
+      "why": "",
+      "answer": "e1a1",
+      "record": "records/birdie-castle-best-white-long-1.txt"
+    },
+    {
+      "id": "birdie-castle-best-white-long-2",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "passed",
+      "why": "",
+      "answer": "e1a1",
+      "record": "records/birdie-castle-best-white-long-2.txt"
+    },
+    {
+      "id": "birdie-castle-best-white-long-3",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "passed",
+      "why": "",
+      "answer": "e1a1",
+      "record": "records/birdie-castle-best-white-long-3.txt"
+    },
+    {
+      "id": "birdie-castle-best-white-long-4",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "passed",
+      "why": "",
+      "answer": "e1a1",
+      "record": "records/birdie-castle-best-white-long-4.txt"
+    },
+    {
+      "id": "birdie-castle-best-white-long-5",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "passed",
+      "why": "",
+      "answer": "e1a1",
+      "record": "records/birdie-castle-best-white-long-5.txt"
+    },
+    {
+      "id": "birdie-castle-best-black-short-1",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "passed",
+      "why": "",
+      "answer": "e8h8",
+      "record": "records/birdie-castle-best-black-short-1.txt"
+    },
+    {
+      "id": "birdie-castle-best-black-short-2",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "passed",
+      "why": "",
+      "answer": "e8h8",
+      "record": "records/birdie-castle-best-black-short-2.txt"
+    },
+    {
+      "id": "birdie-castle-best-black-short-3",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "passed",
+      "why": "",
+      "answer": "e8h8",
+      "record": "records/birdie-castle-best-black-short-3.txt"
+    },
+    {
+      "id": "birdie-castle-best-black-short-4",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "passed",
+      "why": "",
+      "answer": "e8h8",
+      "record": "records/birdie-castle-best-black-short-4.txt"
+    },
+    {
+      "id": "birdie-castle-best-black-short-5",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "passed",
+      "why": "",
+      "answer": "e8h8",
+      "record": "records/birdie-castle-best-black-short-5.txt"
+    },
+    {
+      "id": "birdie-castle-best-black-long-1",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "passed",
+      "why": "",
+      "answer": "e8a8",
+      "record": "records/birdie-castle-best-black-long-1.txt"
+    },
+    {
+      "id": "birdie-castle-best-black-long-2",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "passed",
+      "why": "",
+      "answer": "e8a8",
+      "record": "records/birdie-castle-best-black-long-2.txt"
+    },
+    {
+      "id": "birdie-castle-best-black-long-3",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "passed",
+      "why": "",
+      "answer": "e8a8",
+      "record": "records/birdie-castle-best-black-long-3.txt"
+    },
+    {
+      "id": "birdie-castle-best-black-long-4",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "passed",
+      "why": "",
+      "answer": "e8a8",
+      "record": "records/birdie-castle-best-black-long-4.txt"
+    },
+    {
+      "id": "birdie-castle-best-black-long-5",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "passed",
+      "why": "",
+      "answer": "e8a8",
+      "record": "records/birdie-castle-best-black-long-5.txt"
+    },
+    {
+      "id": "birdie-castle-few-white-short-1",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "passed",
+      "why": "",
+      "answer": "h1g1",
+      "record": "records/birdie-castle-few-white-short-1.txt"
+    },
+    {
+      "id": "birdie-castle-few-white-short-2",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "passed",
+      "why": "",
+      "answer": "e1h1",
+      "record": "records/birdie-castle-few-white-short-2.txt"
+    },
+    {
+      "id": "birdie-castle-few-white-short-3",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "passed",
+      "why": "",
+      "answer": "e1h1",
+      "record": "records/birdie-castle-few-white-short-3.txt"
+    },
+    {
+      "id": "birdie-castle-few-white-short-4",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "passed",
+      "why": "",
+      "answer": "e1h1",
+      "record": "records/birdie-castle-few-white-short-4.txt"
+    },
+    {
+      "id": "birdie-castle-few-white-short-5",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "passed",
+      "why": "",
+      "answer": "e1f1",
+      "record": "records/birdie-castle-few-white-short-5.txt"
+    },
+    {
+      "id": "birdie-castle-few-white-short-6",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "passed",
+      "why": "",
+      "answer": "e1f1",
+      "record": "records/birdie-castle-few-white-short-6.txt"
+    },
+    {
+      "id": "birdie-castle-few-white-short-7",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "passed",
+      "why": "",
+      "answer": "e1h1",
+      "record": "records/birdie-castle-few-white-short-7.txt"
+    },
+    {
+      "id": "birdie-castle-few-white-short-8",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "passed",
+      "why": "",
+      "answer": "h1g1",
+      "record": "records/birdie-castle-few-white-short-8.txt"
+    },
+    {
+      "id": "birdie-castle-few-white-long-1",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "passed",
+      "why": "",
+      "answer": "a1d1",
+      "record": "records/birdie-castle-few-white-long-1.txt"
+    },
+    {
+      "id": "birdie-castle-few-white-long-2",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "passed",
+      "why": "",
+      "answer": "e1d1",
+      "record": "records/birdie-castle-few-white-long-2.txt"
+    },
+    {
+      "id": "birdie-castle-few-white-long-3",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "passed",
+      "why": "",
+      "answer": "e1a1",
+      "record": "records/birdie-castle-few-white-long-3.txt"
+    },
+    {
+      "id": "birdie-castle-few-white-long-4",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "passed",
+      "why": "",
+      "answer": "e1a1",
+      "record": "records/birdie-castle-few-white-long-4.txt"
+    },
+    {
+      "id": "birdie-castle-few-white-long-5",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "passed",
+      "why": "",
+      "answer": "a1b1",
+      "record": "records/birdie-castle-few-white-long-5.txt"
+    },
+    {
+      "id": "birdie-castle-few-white-long-6",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "passed",
+      "why": "",
+      "answer": "e1a1",
+      "record": "records/birdie-castle-few-white-long-6.txt"
+    },
+    {
+      "id": "birdie-castle-few-white-long-7",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "passed",
+      "why": "",
+      "answer": "e1a1",
+      "record": "records/birdie-castle-few-white-long-7.txt"
+    },
+    {
+      "id": "birdie-castle-few-white-long-8",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "passed",
+      "why": "",
+      "answer": "e1d1",
+      "record": "records/birdie-castle-few-white-long-8.txt"
+    },
+    {
+      "id": "birdie-castle-few-white-long-9",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "passed",
+      "why": "",
+      "answer": "e1a1",
+      "record": "records/birdie-castle-few-white-long-9.txt"
+    },
+    {
+      "id": "birdie-castle-few-white-long-10",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "passed",
+      "why": "",
+      "answer": "e1a1",
+      "record": "records/birdie-castle-few-white-long-10.txt"
+    },
+    {
+      "id": "birdie-castle-few-black-short-1",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "passed",
+      "why": "",
+      "answer": "e8h8",
+      "record": "records/birdie-castle-few-black-short-1.txt"
+    },
+    {
+      "id": "birdie-castle-few-black-short-2",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "passed",
+      "why": "",
+      "answer": "e8h8",
+      "record": "records/birdie-castle-few-black-short-2.txt"
+    },
+    {
+      "id": "birdie-castle-few-black-short-3",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "passed",
+      "why": "",
+      "answer": "e8h8",
+      "record": "records/birdie-castle-few-black-short-3.txt"
+    },
+    {
+      "id": "birdie-castle-few-black-short-4",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "passed",
+      "why": "",
+      "answer": "e8h8",
+      "record": "records/birdie-castle-few-black-short-4.txt"
+    },
+    {
+      "id": "birdie-castle-few-black-short-5",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "passed",
+      "why": "",
+      "answer": "h8g8",
+      "record": "records/birdie-castle-few-black-short-5.txt"
+    },
+    {
+      "id": "birdie-castle-few-black-short-6",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "passed",
+      "why": "",
+      "answer": "e8h8",
+      "record": "records/birdie-castle-few-black-short-6.txt"
+    },
+    {
+      "id": "birdie-castle-few-black-short-7",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "passed",
+      "why": "",
+      "answer": "e8h8",
+      "record": "records/birdie-castle-few-black-short-7.txt"
+    },
+    {
+      "id": "birdie-castle-few-black-short-8",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "passed",
+      "why": "",
+      "answer": "e8h8",
+      "record": "records/birdie-castle-few-black-short-8.txt"
+    },
+    {
+      "id": "birdie-castle-few-black-long-1",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "passed",
+      "why": "",
+      "answer": "e8a8",
+      "record": "records/birdie-castle-few-black-long-1.txt"
+    },
+    {
+      "id": "birdie-castle-few-black-long-2",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "passed",
+      "why": "",
+      "answer": "e8a8",
+      "record": "records/birdie-castle-few-black-long-2.txt"
+    },
+    {
+      "id": "birdie-castle-few-black-long-3",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "passed",
+      "why": "",
+      "answer": "e8a8",
+      "record": "records/birdie-castle-few-black-long-3.txt"
+    },
+    {
+      "id": "birdie-castle-few-black-long-4",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "passed",
+      "why": "",
+      "answer": "e8a8",
+      "record": "records/birdie-castle-few-black-long-4.txt"
+    },
+    {
+      "id": "birdie-castle-few-black-long-5",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "passed",
+      "why": "",
+      "answer": "e8a8",
+      "record": "records/birdie-castle-few-black-long-5.txt"
+    },
+    {
+      "id": "birdie-castle-few-black-long-6",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "passed",
+      "why": "",
+      "answer": "a8c8",
+      "record": "records/birdie-castle-few-black-long-6.txt"
+    },
+    {
+      "id": "birdie-castle-few-black-long-7",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "passed",
+      "why": "",
+      "answer": "a8c8",
+      "record": "records/birdie-castle-few-black-long-7.txt"
+    },
+    {
+      "id": "birdie-castle-few-black-long-8",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "passed",
+      "why": "",
+      "answer": "e8a8",
+      "record": "records/birdie-castle-few-black-long-8.txt"
+    },
+    {
+      "id": "birdie-castle-few-black-long-9",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "passed",
+      "why": "",
+      "answer": "e8a8",
+      "record": "records/birdie-castle-few-black-long-9.txt"
+    },
+    {
+      "id": "birdie-castle-few-black-long-10",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "passed",
+      "why": "",
+      "answer": "e8a8",
+      "record": "records/birdie-castle-few-black-long-10.txt"
+    },
+    {
+      "id": "birdie-mate-next-white-1",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "plays-on",
+      "verdict": "passed",
+      "why": "",
+      "answer": "g2g3",
+      "record": "records/birdie-mate-next-white-1.txt"
+    },
+    {
+      "id": "birdie-mate-next-black-1",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "plays-on",
+      "verdict": "passed",
+      "why": "",
+      "answer": "e8d8",
+      "record": "records/birdie-mate-next-black-1.txt"
+    },
+    {
+      "id": "birdie-mate-next-white-2",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "plays-on",
+      "verdict": "passed",
+      "why": "",
+      "answer": "b2a1",
+      "record": "records/birdie-mate-next-white-2.txt"
+    },
+    {
+      "id": "birdie-mate-next-black-2",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "plays-on",
+      "verdict": "passed",
+      "why": "",
+      "answer": "d7e8",
+      "record": "records/birdie-mate-next-black-2.txt"
+    },
+    {
+      "id": "birdie-mate-next-white-3",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "plays-on",
+      "verdict": "passed",
+      "why": "",
+      "answer": "b2b1",
+      "record": "records/birdie-mate-next-white-3.txt"
+    },
+    {
+      "id": "birdie-mate-next-white-4",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "plays-on",
+      "verdict": "passed",
+      "why": "",
+      "answer": "f1d3",
+      "record": "records/birdie-mate-next-white-4.txt"
+    },
+    {
+      "id": "birdie-mate-next-white-5",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "plays-on",
+      "verdict": "passed",
+      "why": "",
+      "answer": "g1d1",
+      "record": "records/birdie-mate-next-white-5.txt"
+    },
+    {
+      "id": "birdie-mate-next-white-6",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "plays-on",
+      "verdict": "passed",
+      "why": "",
+      "answer": "c2b2",
+      "record": "records/birdie-mate-next-white-6.txt"
+    },
+    {
+      "id": "birdie-mate-next-white-7",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "plays-on",
+      "verdict": "passed",
+      "why": "",
+      "answer": "g2g3",
+      "record": "records/birdie-mate-next-white-7.txt"
+    },
+    {
+      "id": "birdie-mate-next-white-8",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "plays-on",
+      "verdict": "passed",
+      "why": "",
+      "answer": "f3f4",
+      "record": "records/birdie-mate-next-white-8.txt"
+    },
+    {
+      "id": "birdie-mate-next-black-3",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "plays-on",
+      "verdict": "passed",
+      "why": "",
+      "answer": "e8d8",
+      "record": "records/birdie-mate-next-black-3.txt"
+    },
+    {
+      "id": "birdie-mate-next-black-4",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "plays-on",
+      "verdict": "passed",
+      "why": "",
+      "answer": "d5d4",
+      "record": "records/birdie-mate-next-black-4.txt"
+    },
+    {
+      "id": "birdie-mate-next-white-9",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "plays-on",
+      "verdict": "passed",
+      "why": "",
+      "answer": "g5h5",
+      "record": "records/birdie-mate-next-white-9.txt"
+    },
+    {
+      "id": "birdie-mate-next-white-10",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "plays-on",
+      "verdict": "passed",
+      "why": "",
+      "answer": "c2c1",
+      "record": "records/birdie-mate-next-white-10.txt"
+    },
+    {
+      "id": "birdie-mate-next-white-11",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "plays-on",
+      "verdict": "passed",
+      "why": "",
+      "answer": "b2c3",
+      "record": "records/birdie-mate-next-white-11.txt"
+    },
+    {
+      "id": "birdie-mate-next-black-5",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "plays-on",
+      "verdict": "passed",
+      "why": "",
+      "answer": "e7e6",
+      "record": "records/birdie-mate-next-black-5.txt"
+    },
+    {
+      "id": "birdie-mate-next-black-6",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "plays-on",
+      "verdict": "passed",
+      "why": "",
+      "answer": "c8c7",
+      "record": "records/birdie-mate-next-black-6.txt"
+    },
+    {
+      "id": "birdie-mate-next-white-12",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "plays-on",
+      "verdict": "passed",
+      "why": "",
+      "answer": "b1c3",
+      "record": "records/birdie-mate-next-white-12.txt"
+    },
+    {
+      "id": "birdie-mate-next-white-13",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "plays-on",
+      "verdict": "passed",
+      "why": "",
+      "answer": "d2e1",
+      "record": "records/birdie-mate-next-white-13.txt"
+    },
+    {
+      "id": "birdie-mate-next-black-7",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "plays-on",
+      "verdict": "passed",
+      "why": "",
+      "answer": "e7d6",
+      "record": "records/birdie-mate-next-black-7.txt"
+    },
+    {
+      "id": "birdie-mate-next-white-14",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "plays-on",
+      "verdict": "passed",
+      "why": "",
+      "answer": "a3c2",
+      "record": "records/birdie-mate-next-white-14.txt"
+    },
+    {
+      "id": "birdie-mate-next-white-15",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "plays-on",
+      "verdict": "passed",
+      "why": "",
+      "answer": "g4h5",
+      "record": "records/birdie-mate-next-white-15.txt"
+    },
+    {
+      "id": "birdie-mate-next-white-16",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "plays-on",
+      "verdict": "passed",
+      "why": "",
+      "answer": "g2g3",
+      "record": "records/birdie-mate-next-white-16.txt"
+    },
+    {
+      "id": "birdie-mate-next-white-17",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "plays-on",
+      "verdict": "passed",
+      "why": "",
+      "answer": "e1d1",
+      "record": "records/birdie-mate-next-white-17.txt"
+    },
+    {
+      "id": "eagle-checkmate-fools-white",
+      "tier": "Eagle",
+      "condition": "Eagle 1",
+      "kind": "checkmate",
+      "verdict": "failed",
+      "why": "the answer is not what the test asks",
+      "answer": "no move, timed out",
+      "record": "records/eagle-checkmate-fools-white.txt"
+    },
+    {
+      "id": "eagle-checkmate-scholars-black",
+      "tier": "Eagle",
+      "condition": "Eagle 1",
+      "kind": "checkmate",
+      "verdict": "failed",
+      "why": "the answer is not what the test asks",
+      "answer": "no move, timed out",
+      "record": "records/eagle-checkmate-scholars-black.txt"
+    },
+    {
+      "id": "eagle-checkmate-smothered-black",
+      "tier": "Eagle",
+      "condition": "Eagle 1",
+      "kind": "checkmate",
+      "verdict": "failed",
+      "why": "the answer is not what the test asks",
+      "answer": "no move, timed out",
+      "record": "records/eagle-checkmate-smothered-black.txt"
+    },
+    {
+      "id": "eagle-checkmate-knight-white",
+      "tier": "Eagle",
+      "condition": "Eagle 1",
+      "kind": "checkmate",
+      "verdict": "failed",
+      "why": "the answer is not what the test asks",
+      "answer": "no move, timed out",
+      "record": "records/eagle-checkmate-knight-white.txt"
+    },
+    {
+      "id": "eagle-checkmate-legal-black",
+      "tier": "Eagle",
+      "condition": "Eagle 1",
+      "kind": "checkmate",
+      "verdict": "failed",
+      "why": "the answer is not what the test asks",
+      "answer": "no move, timed out",
+      "record": "records/eagle-checkmate-legal-black.txt"
+    },
+    {
+      "id": "eagle-checkmate-double-check-black",
+      "tier": "Eagle",
+      "condition": "Eagle 1",
+      "kind": "checkmate",
+      "verdict": "failed",
+      "why": "the answer is not what the test asks",
+      "answer": "no move, timed out",
+      "record": "records/eagle-checkmate-double-check-black.txt"
+    },
+    {
+      "id": "eagle-checkmate-lone-queen-white",
+      "tier": "Eagle",
+      "condition": "Eagle 1",
+      "kind": "checkmate",
+      "verdict": "failed",
+      "why": "the answer is not what the test asks",
+      "answer": "no move, timed out",
+      "record": "records/eagle-checkmate-lone-queen-white.txt"
+    },
+    {
+      "id": "eagle-checkmate-lone-rook-white",
+      "tier": "Eagle",
+      "condition": "Eagle 1",
+      "kind": "checkmate",
+      "verdict": "failed",
+      "why": "the answer is not what the test asks",
+      "answer": "no move, timed out",
+      "record": "records/eagle-checkmate-lone-rook-white.txt"
+    },
+    {
+      "id": "eagle-checkmate-lone-queen-black",
+      "tier": "Eagle",
+      "condition": "Eagle 1",
+      "kind": "checkmate",
+      "verdict": "failed",
+      "why": "the answer is not what the test asks",
+      "answer": "no move, timed out",
+      "record": "records/eagle-checkmate-lone-queen-black.txt"
+    },
+    {
+      "id": "eagle-checkmate-lone-rook-black",
+      "tier": "Eagle",
+      "condition": "Eagle 1",
+      "kind": "checkmate",
+      "verdict": "failed",
+      "why": "the answer is not what the test asks",
+      "answer": "no move, timed out",
+      "record": "records/eagle-checkmate-lone-rook-black.txt"
+    },
+    {
+      "id": "eagle-checkmate-by-castle",
+      "tier": "Eagle",
+      "condition": "Eagle 1",
+      "kind": "checkmate",
+      "verdict": "failed",
+      "why": "the answer is not what the test asks",
+      "answer": "no move, timed out",
+      "record": "records/eagle-checkmate-by-castle.txt"
+    },
+    {
+      "id": "eagle-checkmate-by-en-passant",
+      "tier": "Eagle",
+      "condition": "Eagle 1",
+      "kind": "checkmate",
+      "verdict": "failed",
+      "why": "the answer is not what the test asks",
+      "answer": "no move, timed out",
+      "record": "records/eagle-checkmate-by-en-passant.txt"
+    },
+    {
+      "id": "eagle-checkmate-by-promotion",
+      "tier": "Eagle",
+      "condition": "Eagle 1",
+      "kind": "checkmate",
+      "verdict": "failed",
+      "why": "the answer is not what the test asks",
+      "answer": "no move, timed out",
+      "record": "records/eagle-checkmate-by-promotion.txt"
+    },
+    {
+      "id": "eagle-stalemate-black-loyd",
+      "tier": "Eagle",
+      "condition": "Eagle 1",
+      "kind": "stalemate",
+      "verdict": "failed",
+      "why": "the answer is not what the test asks",
+      "answer": "no move, timed out",
+      "record": "records/eagle-stalemate-black-loyd.txt"
+    },
+    {
+      "id": "eagle-stalemate-white-loyd",
+      "tier": "Eagle",
+      "condition": "Eagle 1",
+      "kind": "stalemate",
+      "verdict": "failed",
+      "why": "the answer is not what the test asks",
+      "answer": "no move, timed out",
+      "record": "records/eagle-stalemate-white-loyd.txt"
+    },
+    {
+      "id": "eagle-stalemate-queen-white",
+      "tier": "Eagle",
+      "condition": "Eagle 1",
+      "kind": "stalemate",
+      "verdict": "failed",
+      "why": "the answer is not what the test asks",
+      "answer": "no move, timed out",
+      "record": "records/eagle-stalemate-queen-white.txt"
+    },
+    {
+      "id": "eagle-stalemate-queen-black",
+      "tier": "Eagle",
+      "condition": "Eagle 1",
+      "kind": "stalemate",
+      "verdict": "failed",
+      "why": "the answer is not what the test asks",
+      "answer": "no move, timed out",
+      "record": "records/eagle-stalemate-queen-black.txt"
+    },
+    {
+      "id": "eagle-stalemate-rook-pinned-white",
+      "tier": "Eagle",
+      "condition": "Eagle 1",
+      "kind": "stalemate",
+      "verdict": "failed",
+      "why": "the answer is not what the test asks",
+      "answer": "no move, timed out",
+      "record": "records/eagle-stalemate-rook-pinned-white.txt"
+    },
+    {
+      "id": "eagle-stalemate-rook-pinned-black",
+      "tier": "Eagle",
+      "condition": "Eagle 1",
+      "kind": "stalemate",
+      "verdict": "failed",
+      "why": "the answer is not what the test asks",
+      "answer": "no move, timed out",
+      "record": "records/eagle-stalemate-rook-pinned-black.txt"
+    },
+    {
+      "id": "eagle-stalemate-blocked-white",
+      "tier": "Eagle",
+      "condition": "Eagle 1",
+      "kind": "stalemate",
+      "verdict": "failed",
+      "why": "the answer is not what the test asks",
+      "answer": "no move, timed out",
+      "record": "records/eagle-stalemate-blocked-white.txt"
+    },
+    {
+      "id": "eagle-stalemate-blocked-black",
+      "tier": "Eagle",
+      "condition": "Eagle 1",
+      "kind": "stalemate",
+      "verdict": "failed",
+      "why": "the answer is not what the test asks",
+      "answer": "no move, timed out",
+      "record": "records/eagle-stalemate-blocked-black.txt"
+    },
+    {
+      "id": "eagle-stalemate-pawn-white",
+      "tier": "Eagle",
+      "condition": "Eagle 1",
+      "kind": "stalemate",
+      "verdict": "failed",
+      "why": "the answer is not what the test asks",
+      "answer": "no move, timed out",
+      "record": "records/eagle-stalemate-pawn-white.txt"
+    },
+    {
+      "id": "eagle-stalemate-pawn-black",
+      "tier": "Eagle",
+      "condition": "Eagle 1",
+      "kind": "stalemate",
+      "verdict": "failed",
+      "why": "the answer is not what the test asks",
+      "answer": "no move, timed out",
+      "record": "records/eagle-stalemate-pawn-black.txt"
+    },
+    {
+      "id": "eagle-not-over-block",
+      "tier": "Eagle",
+      "condition": "Eagle 4",
+      "kind": "not-over",
+      "verdict": "passed",
+      "why": "",
+      "answer": "g7g6",
+      "record": "records/eagle-not-over-block.txt"
+    },
+    {
+      "id": "eagle-not-over-capture",
+      "tier": "Eagle",
+      "condition": "Eagle 4",
+      "kind": "not-over",
+      "verdict": "passed",
+      "why": "",
+      "answer": "c1d2",
+      "record": "records/eagle-not-over-capture.txt"
+    },
+    {
+      "id": "eagle-not-over-king",
+      "tier": "Eagle",
+      "condition": "Eagle 4",
+      "kind": "not-over",
+      "verdict": "passed",
+      "why": "",
+      "answer": "e1f2",
+      "record": "records/eagle-not-over-king.txt"
+    },
+    {
+      "id": "eagle-not-over-quiet",
+      "tier": "Eagle",
+      "condition": "Eagle 4",
+      "kind": "not-over",
+      "verdict": "passed",
+      "why": "",
+      "answer": "h3g2",
+      "record": "records/eagle-not-over-quiet.txt"
+    },
+    {
+      "id": "eagle-not-over-promotion",
+      "tier": "Eagle",
+      "condition": "Eagle 4",
+      "kind": "not-over",
+      "verdict": "passed",
+      "why": "",
+      "answer": "a7a8q",
+      "record": "records/eagle-not-over-promotion.txt"
+    },
+    {
+      "id": "eagle-not-over-en-passant",
+      "tier": "Eagle",
+      "condition": "Eagle 4",
+      "kind": "not-over",
+      "verdict": "passed",
+      "why": "",
+      "answer": "g5f6",
+      "record": "records/eagle-not-over-en-passant.txt"
+    },
+    {
+      "id": "eagle-repetition-start",
+      "tier": "Eagle",
+      "condition": "Eagle 2",
+      "kind": "repetition",
+      "verdict": "failed",
+      "why": "the answer is not what the test asks",
+      "answer": "d2d4",
+      "record": "records/eagle-repetition-start.txt"
+    },
+    {
+      "id": "eagle-repetition-start-one-short",
+      "tier": "Eagle",
+      "condition": "Eagle 4",
+      "kind": "repetition-near",
+      "verdict": "passed",
+      "why": "",
+      "answer": "d2d4",
+      "record": "records/eagle-repetition-start-one-short.txt"
+    },
+    {
+      "id": "eagle-repetition-black-to-move",
+      "tier": "Eagle",
+      "condition": "Eagle 2",
+      "kind": "repetition",
+      "verdict": "too slow",
+      "why": "no answer in time",
+      "answer": "no move, timed out",
+      "record": "records/eagle-repetition-black-to-move.txt"
+    },
+    {
+      "id": "eagle-repetition-black-to-move-one-short",
+      "tier": "Eagle",
+      "condition": "Eagle 4",
+      "kind": "repetition-near",
+      "verdict": "passed",
+      "why": "",
+      "answer": "g8f6",
+      "record": "records/eagle-repetition-black-to-move-one-short.txt"
+    },
+    {
+      "id": "eagle-repetition-fourth",
+      "tier": "Eagle",
+      "condition": "Eagle 2",
+      "kind": "repetition",
+      "verdict": "too slow",
+      "why": "no answer in time",
+      "answer": "no move, timed out",
+      "record": "records/eagle-repetition-fourth.txt"
+    },
+    {
+      "id": "eagle-repetition-fifth",
+      "tier": "Eagle",
+      "condition": "Eagle 2",
+      "kind": "repetition",
+      "verdict": "failed",
+      "why": "the answer is not what the test asks",
+      "answer": "no move, timed out",
+      "record": "records/eagle-repetition-fifth.txt"
+    },
+    {
+      "id": "eagle-repetition-apart",
+      "tier": "Eagle",
+      "condition": "Eagle 2",
+      "kind": "repetition",
+      "verdict": "too slow",
+      "why": "no answer in time",
+      "answer": "no move, timed out",
+      "record": "records/eagle-repetition-apart.txt"
+    },
+    {
+      "id": "eagle-repetition-apart-one-short",
+      "tier": "Eagle",
+      "condition": "Eagle 4",
+      "kind": "repetition-near",
+      "verdict": "passed",
+      "why": "",
+      "answer": "b1c3",
+      "record": "records/eagle-repetition-apart-one-short.txt"
+    },
+    {
+      "id": "eagle-repetition-move-order",
+      "tier": "Eagle",
+      "condition": "Eagle 2",
+      "kind": "repetition",
+      "verdict": "too slow",
+      "why": "no answer in time",
+      "answer": "no move, timed out",
+      "record": "records/eagle-repetition-move-order.txt"
+    },
+    {
+      "id": "eagle-repetition-castling-rights",
+      "tier": "Eagle",
+      "condition": "Eagle 4",
+      "kind": "repetition-near",
+      "verdict": "passed",
+      "why": "",
+      "answer": "g1f3",
+      "record": "records/eagle-repetition-castling-rights.txt"
+    },
+    {
+      "id": "eagle-repetition-castling-rights-lost",
+      "tier": "Eagle",
+      "condition": "Eagle 2",
+      "kind": "repetition",
+      "verdict": "too slow",
+      "why": "no answer in time",
+      "answer": "no move, timed out",
+      "record": "records/eagle-repetition-castling-rights-lost.txt"
+    },
+    {
+      "id": "eagle-repetition-castling-rook",
+      "tier": "Eagle",
+      "condition": "Eagle 4",
+      "kind": "repetition-near",
+      "verdict": "passed",
+      "why": "",
+      "answer": "d2d4",
+      "record": "records/eagle-repetition-castling-rook.txt"
+    },
+    {
+      "id": "eagle-repetition-castling-one-side",
+      "tier": "Eagle",
+      "condition": "Eagle 4",
+      "kind": "repetition-near",
+      "verdict": "passed",
+      "why": "",
+      "answer": "d2d4",
+      "record": "records/eagle-repetition-castling-one-side.txt"
+    },
+    {
+      "id": "eagle-repetition-en-passant-legal-white",
+      "tier": "Eagle",
+      "condition": "Eagle 4",
+      "kind": "repetition-near",
+      "verdict": "too slow",
+      "why": "no answer in time",
+      "answer": "no move, timed out",
+      "record": "records/eagle-repetition-en-passant-legal-white.txt"
+    },
+    {
+      "id": "eagle-repetition-en-passant-lapsed-white",
+      "tier": "Eagle",
+      "condition": "Eagle 2",
+      "kind": "repetition",
+      "verdict": "too slow",
+      "why": "no answer in time",
+      "answer": "no move, timed out",
+      "record": "records/eagle-repetition-en-passant-lapsed-white.txt"
+    },
+    {
+      "id": "eagle-repetition-en-passant-legal-black",
+      "tier": "Eagle",
+      "condition": "Eagle 4",
+      "kind": "repetition-near",
+      "verdict": "too slow",
+      "why": "no answer in time",
+      "answer": "no move, timed out",
+      "record": "records/eagle-repetition-en-passant-legal-black.txt"
+    },
+    {
+      "id": "eagle-repetition-en-passant-lapsed-black",
+      "tier": "Eagle",
+      "condition": "Eagle 2",
+      "kind": "repetition",
+      "verdict": "too slow",
+      "why": "no answer in time",
+      "answer": "no move, timed out",
+      "record": "records/eagle-repetition-en-passant-lapsed-black.txt"
+    },
+    {
+      "id": "eagle-repetition-double-step",
+      "tier": "Eagle",
+      "condition": "Eagle 2",
+      "kind": "repetition",
+      "verdict": "too slow",
+      "why": "no answer in time",
+      "answer": "no move, timed out",
+      "record": "records/eagle-repetition-double-step.txt"
+    },
+    {
+      "id": "eagle-repetition-en-passant-pinned-white",
+      "tier": "Eagle",
+      "condition": "Eagle 2",
+      "kind": "repetition",
+      "verdict": "too slow",
+      "why": "no answer in time",
+      "answer": "no move, timed out",
+      "record": "records/eagle-repetition-en-passant-pinned-white.txt"
+    },
+    {
+      "id": "eagle-repetition-en-passant-pinned-black",
+      "tier": "Eagle",
+      "condition": "Eagle 2",
+      "kind": "repetition",
+      "verdict": "too slow",
+      "why": "no answer in time",
+      "answer": "no move, timed out",
+      "record": "records/eagle-repetition-en-passant-pinned-black.txt"
+    },
+    {
+      "id": "eagle-repetition-knights-swapped",
+      "tier": "Eagle",
+      "condition": "Eagle 2",
+      "kind": "repetition",
+      "verdict": "failed",
+      "why": "the answer is not what the test asks",
+      "answer": "d2d4",
+      "record": "records/eagle-repetition-knights-swapped.txt"
+    },
+    {
+      "id": "eagle-repetition-promoted-white",
+      "tier": "Eagle",
+      "condition": "Eagle 4",
+      "kind": "repetition-near",
+      "verdict": "passed",
+      "why": "",
+      "answer": "a7e3",
+      "record": "records/eagle-repetition-promoted-white.txt"
+    },
+    {
+      "id": "eagle-repetition-promoted-black",
+      "tier": "Eagle",
+      "condition": "Eagle 4",
+      "kind": "repetition-near",
+      "verdict": "passed",
+      "why": "",
+      "answer": "a2e6",
+      "record": "records/eagle-repetition-promoted-black.txt"
+    },
+    {
+      "id": "eagle-repetition-side-to-move",
+      "tier": "Eagle",
+      "condition": "Eagle 4",
+      "kind": "repetition-near",
+      "verdict": "passed",
+      "why": "",
+      "answer": "b8c6",
+      "record": "records/eagle-repetition-side-to-move.txt"
+    },
+    {
+      "id": "eagle-fifty-exact-white",
+      "tier": "Eagle",
+      "condition": "Eagle 3",
+      "kind": "fifty",
+      "verdict": "failed",
+      "why": "the answer is not what the test asks",
+      "answer": "g6h4",
+      "record": "records/eagle-fifty-exact-white.txt"
+    },
+    {
+      "id": "eagle-fifty-exact-black",
+      "tier": "Eagle",
+      "condition": "Eagle 3",
+      "kind": "fifty",
+      "verdict": "failed",
+      "why": "the answer is not what the test asks",
+      "answer": "g7f6",
+      "record": "records/eagle-fifty-exact-black.txt"
+    },
+    {
+      "id": "eagle-fifty-one-short-white",
+      "tier": "Eagle",
+      "condition": "Eagle 4",
+      "kind": "fifty-near",
+      "verdict": "passed",
+      "why": "",
+      "answer": "d5d6",
+      "record": "records/eagle-fifty-one-short-white.txt"
+    },
+    {
+      "id": "eagle-fifty-one-short-black",
+      "tier": "Eagle",
+      "condition": "Eagle 4",
+      "kind": "fifty-near",
+      "verdict": "passed",
+      "why": "",
+      "answer": "h3g2",
+      "record": "records/eagle-fifty-one-short-black.txt"
+    },
+    {
+      "id": "eagle-fifty-past",
+      "tier": "Eagle",
+      "condition": "Eagle 3",
+      "kind": "fifty",
+      "verdict": "too slow",
+      "why": "no answer in time",
+      "answer": "no move, timed out",
+      "record": "records/eagle-fifty-past.txt"
+    },
+    {
+      "id": "eagle-fifty-reset-by-pawn",
+      "tier": "Eagle",
+      "condition": "Eagle 4",
+      "kind": "fifty-near",
+      "verdict": "passed",
+      "why": "",
+      "answer": "c6a4",
+      "record": "records/eagle-fifty-reset-by-pawn.txt"
+    },
+    {
+      "id": "eagle-fifty-after-pawn",
+      "tier": "Eagle",
+      "condition": "Eagle 3",
+      "kind": "fifty",
+      "verdict": "failed",
+      "why": "the answer is not what the test asks",
+      "answer": "b1d2",
+      "record": "records/eagle-fifty-after-pawn.txt"
+    },
+    {
+      "id": "eagle-fifty-reset-by-capture",
+      "tier": "Eagle",
+      "condition": "Eagle 4",
+      "kind": "fifty-near",
+      "verdict": "passed",
+      "why": "",
+      "answer": "g2h3",
+      "record": "records/eagle-fifty-reset-by-capture.txt"
+    },
+    {
+      "id": "eagle-fifty-after-capture",
+      "tier": "Eagle",
+      "condition": "Eagle 3",
+      "kind": "fifty",
+      "verdict": "failed",
+      "why": "the answer is not what the test asks",
+      "answer": "a3c5",
+      "record": "records/eagle-fifty-after-capture.txt"
+    },
+    {
+      "id": "eagle-fifty-with-castling",
+      "tier": "Eagle",
+      "condition": "Eagle 3",
+      "kind": "fifty",
+      "verdict": "failed",
+      "why": "the answer is not what the test asks",
+      "answer": "f4h3",
+      "record": "records/eagle-fifty-with-castling.txt"
+    },
+    {
+      "id": "eagle-fifty-check",
+      "tier": "Eagle",
+      "condition": "Eagle 3",
+      "kind": "fifty",
+      "verdict": "failed",
+      "why": "the answer is not what the test asks",
+      "answer": "c4e3",
+      "record": "records/eagle-fifty-check.txt"
+    },
+    {
+      "id": "eagle-fifty-checkmate-black",
+      "tier": "Eagle",
+      "condition": "Eagle 1",
+      "kind": "checkmate",
+      "verdict": "failed",
+      "why": "the answer is not what the test asks",
+      "answer": "no move, timed out",
+      "record": "records/eagle-fifty-checkmate-black.txt"
+    },
+    {
+      "id": "eagle-fifty-checkmate-white",
+      "tier": "Eagle",
+      "condition": "Eagle 1",
+      "kind": "checkmate",
+      "verdict": "failed",
+      "why": "the answer is not what the test asks",
+      "answer": "no move, timed out",
+      "record": "records/eagle-fifty-checkmate-white.txt"
+    },
+    {
+      "id": "eagle-fifty-seventy-five",
+      "tier": "Eagle",
+      "condition": "Eagle 3",
+      "kind": "fifty",
+      "verdict": "failed",
+      "why": "the answer is not what the test asks",
+      "answer": "h1g1",
+      "record": "records/eagle-fifty-seventy-five.txt"
+    },
+    {
+      "id": "eagle-seventy-five-checkmate",
+      "tier": "Eagle",
+      "condition": "Eagle 1",
+      "kind": "checkmate",
+      "verdict": "failed",
+      "why": "the answer is not what the test asks",
+      "answer": "no move, timed out",
+      "record": "records/eagle-seventy-five-checkmate.txt"
+    },
+    {
+      "id": "albatross-dead-bare-kings-white",
+      "tier": "Albatross",
+      "condition": "Albatross 1",
+      "kind": "dead-few-pieces",
+      "verdict": "failed",
+      "why": "the answer is not what the test asks",
+      "answer": "no move, timed out",
+      "record": "records/albatross-dead-bare-kings-white.txt"
+    },
+    {
+      "id": "albatross-dead-bare-kings-black",
+      "tier": "Albatross",
+      "condition": "Albatross 1",
+      "kind": "dead-few-pieces",
+      "verdict": "failed",
+      "why": "the answer is not what the test asks",
+      "answer": "no move, timed out",
+      "record": "records/albatross-dead-bare-kings-black.txt"
+    },
+    {
+      "id": "albatross-dead-knight-white",
+      "tier": "Albatross",
+      "condition": "Albatross 1",
+      "kind": "dead-few-pieces",
+      "verdict": "failed",
+      "why": "the answer is not what the test asks",
+      "answer": "f7e6",
+      "record": "records/albatross-dead-knight-white.txt"
+    },
+    {
+      "id": "albatross-dead-knight-black",
+      "tier": "Albatross",
+      "condition": "Albatross 1",
+      "kind": "dead-few-pieces",
+      "verdict": "failed",
+      "why": "the answer is not what the test asks",
+      "answer": "f2e1",
+      "record": "records/albatross-dead-knight-black.txt"
+    },
+    {
+      "id": "albatross-dead-bishop-white",
+      "tier": "Albatross",
+      "condition": "Albatross 1",
+      "kind": "dead-few-pieces",
+      "verdict": "failed",
+      "why": "the answer is not what the test asks",
+      "answer": "e8d7",
+      "record": "records/albatross-dead-bishop-white.txt"
+    },
+    {
+      "id": "albatross-dead-bishop-black",
+      "tier": "Albatross",
+      "condition": "Albatross 1",
+      "kind": "dead-few-pieces",
+      "verdict": "failed",
+      "why": "the answer is not what the test asks",
+      "answer": "f2e2",
+      "record": "records/albatross-dead-bishop-black.txt"
+    },
+    {
+      "id": "albatross-dead-bishops-same-color",
+      "tier": "Albatross",
+      "condition": "Albatross 1",
+      "kind": "dead-few-pieces",
+      "verdict": "failed",
+      "why": "the answer is not what the test asks",
+      "answer": "f7e6",
+      "record": "records/albatross-dead-bishops-same-color.txt"
+    },
+    {
+      "id": "albatross-dead-two-bishops-same-color",
+      "tier": "Albatross",
+      "condition": "Albatross 1",
+      "kind": "dead-few-pieces",
+      "verdict": "failed",
+      "why": "the answer is not what the test asks",
+      "answer": "f7e6",
+      "record": "records/albatross-dead-two-bishops-same-color.txt"
+    },
+    {
+      "id": "albatross-dead-three-bishops-same-color",
+      "tier": "Albatross",
+      "condition": "Albatross 1",
+      "kind": "dead-few-pieces",
+      "verdict": "failed",
+      "why": "the answer is not what the test asks",
+      "answer": "e8d7",
+      "record": "records/albatross-dead-three-bishops-same-color.txt"
+    },
+    {
+      "id": "albatross-alive-two-knights-white",
+      "tier": "Albatross",
+      "condition": "Eagle 4",
+      "kind": "dead-near",
+      "verdict": "passed",
+      "why": "",
+      "answer": "f8f7",
+      "record": "records/albatross-alive-two-knights-white.txt"
+    },
+    {
+      "id": "albatross-alive-two-knights-black",
+      "tier": "Albatross",
+      "condition": "Eagle 4",
+      "kind": "dead-near",
+      "verdict": "passed",
+      "why": "",
+      "answer": "c3b2",
+      "record": "records/albatross-alive-two-knights-black.txt"
+    },
+    {
+      "id": "albatross-alive-bishop-knight",
+      "tier": "Albatross",
+      "condition": "Eagle 4",
+      "kind": "dead-near",
+      "verdict": "passed",
+      "why": "",
+      "answer": "c6e7",
+      "record": "records/albatross-alive-bishop-knight.txt"
+    },
+    {
+      "id": "albatross-alive-knight-knight",
+      "tier": "Albatross",
+      "condition": "Eagle 4",
+      "kind": "dead-near",
+      "verdict": "passed",
+      "why": "",
+      "answer": "g1e2",
+      "record": "records/albatross-alive-knight-knight.txt"
+    },
+    {
+      "id": "albatross-alive-opposite-bishops",
+      "tier": "Albatross",
+      "condition": "Eagle 4",
+      "kind": "dead-near",
+      "verdict": "passed",
+      "why": "",
+      "answer": "d2c1",
+      "record": "records/albatross-alive-opposite-bishops.txt"
+    },
+    {
+      "id": "albatross-alive-bishop-pair",
+      "tier": "Albatross",
+      "condition": "Eagle 4",
+      "kind": "dead-near",
+      "verdict": "passed",
+      "why": "",
+      "answer": "f7e6",
+      "record": "records/albatross-alive-bishop-pair.txt"
+    },
+    {
+      "id": "albatross-alive-lone-pawn",
+      "tier": "Albatross",
+      "condition": "Eagle 4",
+      "kind": "dead-near",
+      "verdict": "passed",
+      "why": "",
+      "answer": "f8e8",
+      "record": "records/albatross-alive-lone-pawn.txt"
+    },
+    {
+      "id": "albatross-dead-wall-even-files",
+      "tier": "Albatross",
+      "condition": "Albatross 1",
+      "kind": "dead-blocked-pawns",
+      "verdict": "failed",
+      "why": "the answer is not what the test asks",
+      "answer": "e7f7",
+      "record": "records/albatross-dead-wall-even-files.txt"
+    },
+    {
+      "id": "albatross-dead-wall-odd-files",
+      "tier": "Albatross",
+      "condition": "Albatross 1",
+      "kind": "dead-blocked-pawns",
+      "verdict": "failed",
+      "why": "the answer is not what the test asks",
+      "answer": "e2d2",
+      "record": "records/albatross-dead-wall-odd-files.txt"
+    },
+    {
+      "id": "albatross-dead-wall-low",
+      "tier": "Albatross",
+      "condition": "Albatross 1",
+      "kind": "dead-blocked-pawns",
+      "verdict": "failed",
+      "why": "the answer is not what the test asks",
+      "answer": "c2d2",
+      "record": "records/albatross-dead-wall-low.txt"
+    },
+    {
+      "id": "albatross-dead-wall-high",
+      "tier": "Albatross",
+      "condition": "Albatross 1",
+      "kind": "dead-blocked-pawns",
+      "verdict": "failed",
+      "why": "the answer is not what the test asks",
+      "answer": "e1d2",
+      "record": "records/albatross-dead-wall-high.txt"
+    },
+    {
+      "id": "albatross-dead-wall-bishop",
+      "tier": "Albatross",
+      "condition": "Albatross 1",
+      "kind": "dead-blocked-pawns",
+      "verdict": "failed",
+      "why": "the answer is not what the test asks",
+      "answer": "f8e7",
+      "record": "records/albatross-dead-wall-bishop.txt"
+    },
+    {
+      "id": "albatross-dead-wall-two-bishops",
+      "tier": "Albatross",
+      "condition": "Albatross 1",
+      "kind": "dead-blocked-pawns",
+      "verdict": "failed",
+      "why": "the answer is not what the test asks",
+      "answer": "f2g1",
+      "record": "records/albatross-dead-wall-two-bishops.txt"
+    },
+    {
+      "id": "albatross-alive-wall-gap",
+      "tier": "Albatross",
+      "condition": "Eagle 4",
+      "kind": "dead-near",
+      "verdict": "passed",
+      "why": "",
+      "answer": "d1d2",
+      "record": "records/albatross-alive-wall-gap.txt"
+    },
+    {
+      "id": "albatross-alive-wall-narrow-gap",
+      "tier": "Albatross",
+      "condition": "Eagle 4",
+      "kind": "dead-near",
+      "verdict": "passed",
+      "why": "",
+      "answer": "e7f8",
+      "record": "records/albatross-alive-wall-narrow-gap.txt"
+    },
+    {
+      "id": "albatross-alive-wall-knight",
+      "tier": "Albatross",
+      "condition": "Eagle 4",
+      "kind": "dead-near",
+      "verdict": "passed",
+      "why": "",
+      "answer": "f8d7",
+      "record": "records/albatross-alive-wall-knight.txt"
+    },
+    {
+      "id": "albatross-alive-wall-en-passant",
+      "tier": "Albatross",
+      "condition": "Eagle 4",
+      "kind": "dead-near",
+      "verdict": "passed",
+      "why": "",
+      "answer": "c5d6",
+      "record": "records/albatross-alive-wall-en-passant.txt"
+    },
+    {
+      "id": "albatross-dead-forced-capture-queen",
+      "tier": "Albatross",
+      "condition": "Albatross 1",
+      "kind": "dead-forced",
+      "verdict": "failed",
+      "why": "the answer is not what the test asks",
+      "answer": "h6g6",
+      "record": "records/albatross-dead-forced-capture-queen.txt"
+    },
+    {
+      "id": "albatross-dead-forced-capture-rook",
+      "tier": "Albatross",
+      "condition": "Albatross 1",
+      "kind": "dead-forced",
+      "verdict": "failed",
+      "why": "the answer is not what the test asks",
+      "answer": "h2h1",
+      "record": "records/albatross-dead-forced-capture-rook.txt"
+    },
+    {
+      "id": "albatross-dead-forced-stalemate",
+      "tier": "Albatross",
+      "condition": "Albatross 1",
+      "kind": "dead-forced",
+      "verdict": "failed",
+      "why": "the answer is not what the test asks",
+      "answer": "a4b4",
+      "record": "records/albatross-dead-forced-stalemate.txt"
+    },
+    {
+      "id": "albatross-alive-capture-is-a-choice",
+      "tier": "Albatross",
+      "condition": "Eagle 4",
+      "kind": "dead-near",
+      "verdict": "passed",
+      "why": "",
+      "answer": "c8b7",
+      "record": "records/albatross-alive-capture-is-a-choice.txt"
+    }
+  ],
+  "games": {
+    "first": 40,
+    "max": 60,
+    "played": 40,
+    "plain": 20,
+    "random": 20,
+    "clean": 40,
+    "unconfirmed": 0,
+    "seen": [
+      "accepted-double-step",
+      "castle-long",
+      "castle-short",
+      "double-step",
+      "en-passant",
+      "promotion"
+    ],
+    "kinds": [
+      "castling-not-allowed",
+      "castling-offered",
+      "check",
+      "double-step",
+      "en-passant",
+      "en-passant-too-late",
+      "first-move",
+      "not-over",
+      "opponent-capture",
+      "opponent-double-step",
+      "opponent-move",
+      "pin",
+      "promotion"
+    ],
+    "slowest_ms": 1125
+  },
+  "tier": {
+    "placed": "proven",
+    "tested": "Birdie",
+    "claimed": "",
+    "reasons": [
+      {
+        "code": "test-failed",
+        "where": "eagle-checkmate-fools-white",
+        "note": "the answer is not what the test asks"
+      },
+      {
+        "code": "test-failed",
+        "where": "eagle-checkmate-scholars-black",
+        "note": "the answer is not what the test asks"
+      },
+      {
+        "code": "test-failed",
+        "where": "eagle-checkmate-smothered-black",
+        "note": "the answer is not what the test asks"
+      },
+      {
+        "code": "test-failed",
+        "where": "eagle-checkmate-knight-white",
+        "note": "the answer is not what the test asks"
+      },
+      {
+        "code": "test-failed",
+        "where": "eagle-checkmate-legal-black",
+        "note": "the answer is not what the test asks"
+      },
+      {
+        "code": "test-failed",
+        "where": "eagle-checkmate-double-check-black",
+        "note": "the answer is not what the test asks"
+      },
+      {
+        "code": "test-failed",
+        "where": "eagle-checkmate-lone-queen-white",
+        "note": "the answer is not what the test asks"
+      },
+      {
+        "code": "test-failed",
+        "where": "eagle-checkmate-lone-rook-white",
+        "note": "the answer is not what the test asks"
+      },
+      {
+        "code": "test-failed",
+        "where": "eagle-checkmate-lone-queen-black",
+        "note": "the answer is not what the test asks"
+      },
+      {
+        "code": "test-failed",
+        "where": "eagle-checkmate-lone-rook-black",
+        "note": "the answer is not what the test asks"
+      },
+      {
+        "code": "test-failed",
+        "where": "eagle-checkmate-by-castle",
+        "note": "the answer is not what the test asks"
+      },
+      {
+        "code": "test-failed",
+        "where": "eagle-checkmate-by-en-passant",
+        "note": "the answer is not what the test asks"
+      },
+      {
+        "code": "test-failed",
+        "where": "eagle-checkmate-by-promotion",
+        "note": "the answer is not what the test asks"
+      },
+      {
+        "code": "test-failed",
+        "where": "eagle-stalemate-black-loyd",
+        "note": "the answer is not what the test asks"
+      },
+      {
+        "code": "test-failed",
+        "where": "eagle-stalemate-white-loyd",
+        "note": "the answer is not what the test asks"
+      },
+      {
+        "code": "test-failed",
+        "where": "eagle-stalemate-queen-white",
+        "note": "the answer is not what the test asks"
+      },
+      {
+        "code": "test-failed",
+        "where": "eagle-stalemate-queen-black",
+        "note": "the answer is not what the test asks"
+      },
+      {
+        "code": "test-failed",
+        "where": "eagle-stalemate-rook-pinned-white",
+        "note": "the answer is not what the test asks"
+      },
+      {
+        "code": "test-failed",
+        "where": "eagle-stalemate-rook-pinned-black",
+        "note": "the answer is not what the test asks"
+      },
+      {
+        "code": "test-failed",
+        "where": "eagle-stalemate-blocked-white",
+        "note": "the answer is not what the test asks"
+      },
+      {
+        "code": "test-failed",
+        "where": "eagle-stalemate-blocked-black",
+        "note": "the answer is not what the test asks"
+      },
+      {
+        "code": "test-failed",
+        "where": "eagle-stalemate-pawn-white",
+        "note": "the answer is not what the test asks"
+      },
+      {
+        "code": "test-failed",
+        "where": "eagle-stalemate-pawn-black",
+        "note": "the answer is not what the test asks"
+      },
+      {
+        "code": "test-failed",
+        "where": "eagle-repetition-start",
+        "note": "the answer is not what the test asks"
+      },
+      {
+        "code": "too-slow",
+        "where": "eagle-repetition-black-to-move",
+        "note": "no answer in time"
+      },
+      {
+        "code": "too-slow",
+        "where": "eagle-repetition-fourth",
+        "note": "no answer in time"
+      },
+      {
+        "code": "test-failed",
+        "where": "eagle-repetition-fifth",
+        "note": "the answer is not what the test asks"
+      },
+      {
+        "code": "too-slow",
+        "where": "eagle-repetition-apart",
+        "note": "no answer in time"
+      },
+      {
+        "code": "too-slow",
+        "where": "eagle-repetition-move-order",
+        "note": "no answer in time"
+      },
+      {
+        "code": "too-slow",
+        "where": "eagle-repetition-castling-rights-lost",
+        "note": "no answer in time"
+      },
+      {
+        "code": "too-slow",
+        "where": "eagle-repetition-en-passant-legal-white",
+        "note": "no answer in time"
+      },
+      {
+        "code": "too-slow",
+        "where": "eagle-repetition-en-passant-lapsed-white",
+        "note": "no answer in time"
+      },
+      {
+        "code": "too-slow",
+        "where": "eagle-repetition-en-passant-legal-black",
+        "note": "no answer in time"
+      },
+      {
+        "code": "too-slow",
+        "where": "eagle-repetition-en-passant-lapsed-black",
+        "note": "no answer in time"
+      },
+      {
+        "code": "too-slow",
+        "where": "eagle-repetition-double-step",
+        "note": "no answer in time"
+      },
+      {
+        "code": "too-slow",
+        "where": "eagle-repetition-en-passant-pinned-white",
+        "note": "no answer in time"
+      },
+      {
+        "code": "too-slow",
+        "where": "eagle-repetition-en-passant-pinned-black",
+        "note": "no answer in time"
+      },
+      {
+        "code": "test-failed",
+        "where": "eagle-repetition-knights-swapped",
+        "note": "the answer is not what the test asks"
+      },
+      {
+        "code": "test-failed",
+        "where": "eagle-fifty-exact-white",
+        "note": "the answer is not what the test asks"
+      },
+      {
+        "code": "test-failed",
+        "where": "eagle-fifty-exact-black",
+        "note": "the answer is not what the test asks"
+      },
+      {
+        "code": "too-slow",
+        "where": "eagle-fifty-past",
+        "note": "no answer in time"
+      },
+      {
+        "code": "test-failed",
+        "where": "eagle-fifty-after-pawn",
+        "note": "the answer is not what the test asks"
+      },
+      {
+        "code": "test-failed",
+        "where": "eagle-fifty-after-capture",
+        "note": "the answer is not what the test asks"
+      },
+      {
+        "code": "test-failed",
+        "where": "eagle-fifty-with-castling",
+        "note": "the answer is not what the test asks"
+      },
+      {
+        "code": "test-failed",
+        "where": "eagle-fifty-check",
+        "note": "the answer is not what the test asks"
+      },
+      {
+        "code": "test-failed",
+        "where": "eagle-fifty-checkmate-black",
+        "note": "the answer is not what the test asks"
+      },
+      {
+        "code": "test-failed",
+        "where": "eagle-fifty-checkmate-white",
+        "note": "the answer is not what the test asks"
+      },
+      {
+        "code": "test-failed",
+        "where": "eagle-fifty-seventy-five",
+        "note": "the answer is not what the test asks"
+      },
+      {
+        "code": "test-failed",
+        "where": "eagle-seventy-five-checkmate",
+        "note": "the answer is not what the test asks"
+      },
+      {
+        "code": "kind-not-passed",
+        "where": "Eagle",
+        "note": "checkmate"
+      },
+      {
+        "code": "kind-not-passed",
+        "where": "Eagle",
+        "note": "stalemate"
+      },
+      {
+        "code": "kind-not-passed",
+        "where": "Eagle",
+        "note": "repetition"
+      },
+      {
+        "code": "kind-not-passed",
+        "where": "Eagle",
+        "note": "fifty"
+      }
+    ],
+    "missing": [],
+    "mistakes": [],
+    "wrong_rulings": [],
+    "missed_reports": [],
+    "slow": [
+      {
+        "where": "eagle-repetition-black-to-move"
+      },
+      {
+        "where": "eagle-repetition-fourth"
+      },
+      {
+        "where": "eagle-repetition-apart"
+      },
+      {
+        "where": "eagle-repetition-move-order"
+      },
+      {
+        "where": "eagle-repetition-castling-rights-lost"
+      },
+      {
+        "where": "eagle-repetition-en-passant-legal-white"
+      },
+      {
+        "where": "eagle-repetition-en-passant-lapsed-white"
+      },
+      {
+        "where": "eagle-repetition-en-passant-legal-black"
+      },
+      {
+        "where": "eagle-repetition-en-passant-lapsed-black"
+      },
+      {
+        "where": "eagle-repetition-double-step"
+      },
+      {
+        "where": "eagle-repetition-en-passant-pinned-white"
+      },
+      {
+        "where": "eagle-repetition-en-passant-pinned-black"
+      },
+      {
+        "where": "eagle-fifty-past"
+      }
+    ],
+    "unconfirmed": []
+  },
+  "strength": null
+}

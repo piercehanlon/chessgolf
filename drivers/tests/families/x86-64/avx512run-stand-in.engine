@@ -1,0 +1,16 @@
+format = 1
+name = avx512run-stand-in
+title = x86-64 stand-in behind the helper
+family = x86-64
+
+# The same stand-in with one AVX-512 instruction, started by the helper as
+# Meow4k is: a crash, silence or endless output must arrive unchanged.
+host = x86-64
+build = /tools/nasm/usr/bin/nasm -f bin -o stand-in stand-in.asm && chmod +x stand-in
+build = gcc -O2 -o avx512run host/avx512run.c
+run = ./avx512run ./stand-in {how}
+
+color = black
+keep = stand-in
+keep = avx512run
+say.checkmate = result: checkmate

@@ -1,0 +1,2 @@
+p4wn-5k ILLEGAL OR UNCLEAR: 1 | game: 3359 legal moves, 0 without a move, 1 asked after the end; par: 1 legal moves, 0 without a move, 0 asked after the end
+    game-043 h7h8 a move after the end of the game

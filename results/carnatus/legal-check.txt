@@ -1,0 +1,11 @@
+carnatus ILLEGAL OR UNCLEAR: 101 | albatross: 43 legal moves, 0 without a move, 0 asked after the end; birdie: 109 legal moves, 0 without a move, 0 asked after the end; eagle: 58 legal moves, 0 without a move, 52 asked after the end; game: 1106 legal moves, 0 without a move, 0 asked after the end; par: 80 legal moves, 0 without a move, 0 asked after the end
+    albatross-alive-wall-narrow-gap e7d7 illegal
+    albatross-alive-wall-narrow-gap e7d7 illegal
+    albatross-dead-three-bishops-same-color e8d8 illegal
+    albatross-dead-three-bishops-same-color e8d8 illegal
+    albatross-dead-wall-bishop f8g7 illegal
+    albatross-dead-wall-bishop f8g7 illegal
+    birdie-castle-few-black-long-10 e8f8 illegal
+    birdie-castle-few-black-long-10 e8f8 illegal
+    birdie-castle-few-black-short-8 d7d5 illegal
+    birdie-castle-few-black-short-8 d7d5 illegal

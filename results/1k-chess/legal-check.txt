@@ -1,0 +1,2 @@
+1k-chess ILLEGAL OR UNCLEAR: 1 | game: 5197 legal moves, 3 without a move, 1 asked after the end; par: 1 legal moves, 0 without a move, 0 asked after the end
+    game-044 e8f7 illegal

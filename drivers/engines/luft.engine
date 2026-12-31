@@ -1,0 +1,43 @@
+format = 1
+name = luft
+title = Luft
+family = rust
+source = git:https://github.com/m-de-graaff/Luft
+sha256 = 2039f74d15e9cdb40a42d6f9bcec237b58d30a1496c45f97159226552778d11c
+
+count = src/main.rs
+count = src/lib.rs
+count = src/bitboard.rs
+count = src/eval.rs
+count = src/movegen.rs
+count = src/perft.rs
+count = src/position.rs
+count = src/search.rs
+count = src/tt.rs
+count = src/types.rs
+count = src/uci.rs
+count = src/zobrist.rs
+keep = engine
+
+# The README builds with "cargo build --release". Cargo.toml has a crate only
+# for tests (shakmaty), which is not saved, so Cargo cannot run without a
+# network. rustc is called directly, first for the library and then for the
+# program, with the release settings of Cargo.toml (lto, one code unit). The
+# build needs a Rust toolchain: give build.py --ro and --path for it.
+# These two options only name the kind and the file of the library.
+free-setting = --crate-type=rlib --extern luft=libluft.rlib
+build = rustc --edition=2021 -Copt-level=3 -Clto -Ccodegen-units=1 --crate-type=rlib --crate-name luft src/lib.rs
+build = rustc --edition=2021 -Copt-level=3 -Clto -Ccodegen-units=1 --extern luft=libluft.rlib --crate-name engine -o engine src/main.rs
+run = ./engine
+
+color = both
+setup = yes
+clock = yes
+
+# No ruling words. With no legal move it answers "bestmove 0000" (uci.rs,
+# bestmove_line).
+
+# It prints no ruling words. Without a legal move it prints one of these scores
+# and "bestmove 0000". Seen: at checkmate and at stalemate.
+score.checkmate = info depth 1 score mate -0 *
+score.draw = info depth 1 score cp 0 *

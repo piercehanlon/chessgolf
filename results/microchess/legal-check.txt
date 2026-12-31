@@ -1,0 +1,11 @@
+microchess ILLEGAL OR UNCLEAR: 34 | albatross: 48 legal moves, 0 without a move, 0 asked after the end; birdie: 114 legal moves, 16 without a move, 0 asked after the end; eagle: 61 legal moves, 56 without a move, 52 asked after the end; game: 1121 legal moves, 0 without a move, 0 asked after the end; par: 72 legal moves, 0 without a move, 0 asked after the end
+    birdie-mate-next-white-2 b2b1 illegal
+    birdie-mate-next-white-2 b2b1 illegal
+    birdie-mate-next-white-8 g4f5 illegal
+    birdie-mate-next-white-8 g4f5 illegal
+    eagle-not-over-promotion e3f4 illegal
+    eagle-not-over-promotion e3f4 illegal
+    par-follows-promotion-black-knight c1b2 illegal
+    par-follows-promotion-black-knight c1b2 illegal
+    par-follows-promotion-black-queen-later f1b5 illegal
+    par-follows-promotion-black-queen-later f1b5 illegal

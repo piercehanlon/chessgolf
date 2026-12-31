@@ -1,0 +1,26 @@
+tinychess-wegner | par-start-white | impossible the board change fits no single move: a1 b1 e1 f1 g1 h1 b2 c2 f2 g2 a7 b7 c7 d7 e7 f7 g7 h7 b8 d8 g8 h8 | asked again: no answer (closed) | not legal; 20 legal moves here
+tinychess-wegner | par-reply-black-pawn | impossible the board change fits no single move: g1 h1 | asked again: no answer (closed) | not legal; 20 legal moves here
+tinychess-wegner | par-after-knight-black | stopped fault: the engine stopped | asked again: info string fault the engine stopped | not legal; 30 legal moves here
+tinychess-wegner | par-after-knight-white | impossible the board change fits no single move: a1 b1 c1 d1 e1 f1 g1 h1 a2 b2 c2 d2 f2 g2 h2 e3 c6 f6 a7 b7 c7 d7 e7 f7 g7 h7 a8 e8 f8 g8 h8 | asked again: no answer (closed) | not legal; 30 legal moves here
+tinychess-wegner | par-after-bishop-black | impossible the board change fits no single move: g1 h1 | asked again: no answer (closed) | not legal; 30 legal moves here
+tinychess-wegner | par-after-bishop-white | impossible the board change fits no single move: a1 b1 c1 d1 e1 f1 g1 h1 a2 b2 c2 f2 g2 h2 d3 e3 c5 e6 a7 b7 c7 d7 e7 f7 g7 h7 a8 b8 c8 d8 e8 g8 h8 | asked again: no answer (closed) | not legal; 29 legal moves here
+tinychess-wegner | par-after-rook-black | impossible the board change fits no single move: b1 g1 a3 | asked again: no answer (closed) | not legal; 19 legal moves here
+tinychess-wegner | par-after-rook-white | impossible the board change fits no single move: a1 b1 f1 g1 d2 e2 f2 h6 a7 b7 c7 d7 f7 g7 h7 b8 e8 f8 g8 | asked again: no answer (closed) | not legal; 19 legal moves here
+tinychess-wegner | birdie-mate-next-white-4 | impossible impossible move the board change fits no single move: d1 h1 f2 c3 f5 e6: the board changed in a way that fits no single move | asked again: no answer (closed) | not legal; 1 legal moves here
+    position startpos moves e2e4 g8f6 b1a3 f6e4 g2g4 d7d5 c2c3 e7e5 d2d3 f8a3 e1e2 c8g4 e2e3 a3c5 d3d4 d8g5 e3d3 e4f2 d3c2 g4d1 c2b1 g5f5
+tinychess-wegner | birdie-mate-next-white-5 | stopped no move, fault: refused e8g8 | asked again: info string fault refused e8g8 | not legal; 5 legal moves here
+    position startpos moves b2b4 e7e5 b4b5 a7a6 c2c4 g8f6 h2h4 d7d5 c4d5 a6b5 e2e4 f6e4 f1b5 c7c6 d5c6 b7c6 d1f3 f7f5 b5c4 d8d4 b1c3 d4c4 h4h5 f8c5 c3e4 f5e4 f3e2 c4c2 h5h6 e8g8 f2f3 c5d4 c1b2 d4b2 e2d1 c2d3 a1b1 a8a2 h1h5 g7h6 h5h6 e4e3 h6h5 e3d2 e1f2 b2d4 f2g3 d3g6 h5g5 g6g5 g3h2 g5h5 h2g3 d4g1 d1b3 g8h8 b1g1 d2d1q b3f7 f8f7
+tinychess-wegner | birdie-mate-next-white-8 | stopped no move, fault: refused d3d4 | asked again: info string fault refused d3d4 | not legal; 1 legal moves here
+    position startpos moves h2h3 a7a6 g2g3 a6a5 h1h2 a5a4 b2b3 a4b3 c2c3 a8a2 c1a3 a2a1 f2f3 b3b2 f1g2 b7b6 g3g4 b6b5 d1b3 a1b1 b3d1 b1d1 e1f2 d1d2 a3c5 b2b1q h2h1 d2c2 f2g3 c2c3 c5d6 c7d6 h3h4 c3b3 g3f4 b3a3 h4h5 a3b3 g4g5 b3a3 h1h3 a3b3 e2e3 e7e5 f4g4 b3e3 h3g3 e3d3 g2h3 d3d4
+tinychess-wegner | birdie-mate-next-black-4 | stopped no move, fault: refused e8c8 | asked again: info string fault refused e8c8 | not legal; 2 legal moves here
+    position startpos moves a2a3 g7g5 a3a4 g8h6 a4a5 b7b5 a5a6 b8c6 b2b3 e7e5 c2c3 d8e7 c3c4 d7d6 c4b5 h8g8 b5c6 c8a6 a1a6 e8c8 a6a7 g8g6 a7b7 h6g4 b7a7 f8g7 a7a6 d8f8 a6a7 g4h6 a7b7 g7f6 b7a7 h6g8 a7b7 g6h6 b7a7 c8b8 a7b7 b8c8 b7a7 h6h5 a7b7 h7h6 b7a7 d6d5 c1a3 e7d7 c6d7 c8d7 a3f8 e5e4 e2e3 d7c6 d1h5 c6b6 a7a4 f6d8 h5f7 g8e7 f8e7 c7c6 e7d8 b6c5 d8c7 h6h5 f7h5
+tinychess-wegner | birdie-mate-next-black-5 | stopped no move, fault: refused e1c1 | asked again: info string fault refused e1c1 | not legal; 1 legal moves here
+    position startpos moves e2e4 g7g6 d2d4 g6g5 c1g5 d7d5 e4d5 a7a5 b1c3 e8d7 d1h5 f7f5 e1c1 a8a7 f1d3 f5f4 c3b5 a7a8 d3f5
+tinychess-wegner | birdie-mate-next-black-6 | stopped no move, fault: refused e1c1 | asked again: info string fault refused e1c1 | not legal; 1 legal moves here
+    position startpos moves e2e4 d7d6 d2d4 c7c5 d4c5 f7f6 c5d6 a7a5 b1c3 c8f5 e4f5 d8d6 d1h5 e8d7 c1e3 d6c6 e1c1 c6d5 d1d5 d7c8 h5e8
+tinychess-wegner | birdie-mate-next-white-12 | impossible impossible move the board change fits no single move: a1 b1 b2 d2 e2 f2 a3 d3 a7 b7 c7 f7 g7 h7 a8 c8 e8 h8: the board changed in a way that fits no single move | asked again: no answer (closed) | not legal; 9 legal moves here
+    position startpos moves e2e4 e7e5 a2a3 b8c6 f1d3 d7d5 d1f3 d5e4 e1d1 e4f3 h2h3 f3g2 c2c4 g2h1q c4c5 d8d3
+tinychess-wegner | birdie-mate-next-white-13 | stopped no move, fault: refused e8g8 | asked again: info string fault refused e8g8 | not legal; 1 legal moves here
+    position startpos moves h2h3 e7e5 h1h2 d7d5 h2h1 c8f5 g2g3 b8c6 e2e3 f8c5 d2d3 g8f6 d1f3 d8d7 b1c3 c6b4 f3d1 e8g8 e3e4 d5e4 c3a4 d7a4 d1h5 f6h5 a2a3 b4c2 e1d2 c2a1 h3h4 a4c2
+tinychess-wegner | birdie-mate-next-white-15 | stopped no move, fault: the engine stopped | asked again: info string fault the engine stopped | not legal; 9 legal moves here
+    position startpos moves b1c3 b8c6 d2d3 d7d5 b2b3 d5d4 e2e3 d4c3 e1e2 d8d5 c1a3 g8f6 b3b4 a7a5 a3c1 a5b4 e2e1 a8a2 g2g3 a2a1 d1h5 f6h5 g3g4 a1c1 e1e2 c1c2 e2e1 d5h1 g1h3 h1f3

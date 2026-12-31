@@ -1,0 +1,54 @@
+format = 1
+name = sedchess
+title = SedChess
+family = sed
+source = git:https://github.com/bolknote/SedChess
+sha256 = 73be2073271189be841bb138ae537da4b7e4334db952f11ee9bd089a8930dc80
+
+count = chess.sed
+keep = chess.sed
+
+# The author's command is "sed -f chess.sed". stdbuf only stops sed from holding
+# back lines when no terminal is attached. It needs a UTF-8 locale, which
+# isolate.sh sets. Seen: it reads one typed line for each turn.
+run = stdbuf -i0 -o0 sed -f chess.sed
+
+# "To make a turn write it down separated by a space ... You play white side."
+
+color = black
+setup = no
+clock = no
+
+# "Press `Enter` to start."
+text.new =
+text.type = {from} {to}
+# "A pawn that reaches the opposite side promotes to a queen." There is no way
+# to type another piece.
+promo.name = no
+text.quit = q
+
+# The board is drawn with cursor positions, ESC[row;columnH, rank 8 in row 2.
+# Seen: each board is printed whole, all 64 squares on one line, and an empty
+# square is a no-break space. It prints one board with the typed move and then
+# one with its reply, or a single board with both when it was in check.
+# Seen: some replies draw one square twice and leave another out. The driver then
+# takes the board as the screen shows it: the screen was cleared, so the square
+# that was left out is blank, and the last drawing of a square wins.
+text.board = cells
+text.rows = 2 3 4 5 6 7 8 9
+text.columns = 3 5 7 9 11 13 15 17
+# The solid signs are the user's (White's) pieces.
+text.king = ♚ ♔
+text.letters.q = ♛ ♕
+text.letters.r = ♜ ♖
+text.letters.b = ♝ ♗
+text.letters.n = ♞ ♘
+
+# "Вам шах и мат, вы проиграли"   (you are checkmated, you lost)
+# Not seen in any run: taken from the source.
+say.checkmate = Вам шах и мат, вы проиграли
+# "Мне шах и мат, я проиграл"     (I am checkmated, I lost)
+# Seen, with blanks before it, when its king was taken.
+say.checkmate = Мне шах и мат, я проиграл
+# "Вам шах" means only check, so it is not a ruling. There are no words for a
+# draw: the README lists stalemate detection as not implemented.

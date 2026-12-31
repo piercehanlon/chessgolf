@@ -1,0 +1,27 @@
+format = 1
+name = tiny-chess
+title = Toledo Tiny Chess
+family = web
+source = https://nanochess.org/archive/tiny_chess_1.html
+sha256 = 9de78baa4a76852eef9bd612e6df690556ab78c2a9420ab1242e6a11ecf6c145
+# The saved page is one file without its real name.
+source-name = index.html
+
+# The clicks of the page move only White, and the script answers for Black.
+color = black
+script = index.html 1
+keep = index.html
+setup = no
+clock = no
+web.page.black = index.html
+# The cells have no ids. Each names its square of a board of 10 by 12 squares,
+# a8 = 21, in its click: `onclick='I[b=21]>8?W():X(0,0,1)'` (function W).
+web.square = th[onclick^="I[b={mailbox}]"]
+# The script writes the chess signs, one set for each side: 9808 + l[67+I[u]].
+web.king = ♔ ♚
+web.letter.q = ♕ ♛
+web.letter.r = ♖ ♜
+web.letter.b = ♗ ♝
+web.letter.n = ♘ ♞
+# A typed move names no new piece.
+promo.name = no

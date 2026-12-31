@@ -1,0 +1,3 @@
+tiny-dragon | game-001 | impossible b8b7 | replayed from the start: the same answers, then b8b7 again | a knight never moves like this
+tiny-dragon | game-002 | impossible b8b7 | replayed from the start: the same answers, then b8b7 again | a knight never moves like this
+tiny-dragon | the other 158 games | not replayed | the same kind

@@ -1,0 +1,10 @@
+chesskelet-js ILLEGAL OR UNCLEAR: 9 | game: 2303 legal moves, 0 without a move, 0 asked after the end; par: 1 legal moves, 0 without a move, 0 asked after the end
+    game-006 d7d5 illegal
+    game-018 d7d5 illegal
+    game-022 e3d2 illegal
+    game-024 e3d2 illegal
+    game-031 d7d5 illegal
+    game-034 d7d6 illegal
+    game-036 e4e3 illegal
+    game-052 d7d6 illegal
+    game-060 d7d6 illegal

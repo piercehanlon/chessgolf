@@ -1,0 +1,45 @@
+format = 1
+name = pschess-compact
+title = PSChess (compact)
+family = postscript
+source = git:https://github.com/nst/PSChess
+sha256 = 99a354acfcec7f12c9a9faa1a9a1a0217fe874be9a79f71e391aa8ef28fd700d
+
+# The one-file version of PSChess. It plays differently from the version in four
+# files (pschess.engine): white's castling takes the right to castle from black.
+count = pschess_compact.ps
+keep = pschess_compact.ps
+
+# The author's README sends the file to a printer. It reads no other file, so
+# the file protection of Ghostscript stays on.
+# There is no display here, and Ghostscript does not start without a device.
+setting = -dNODISPLAY
+# Ghostscript sends its output in blocks, so a board stops half way while it
+# thinks. This definition, which is ours, makes "=", which ends every printed
+# line, send its text at once. It changes nothing that is printed.
+setting = -c "/= {//= exec flush} def" -f
+# Some systems confine Ghostscript (AppArmor) so that it cannot read the
+# engine's folder but can read /tmp, so the file is copied there first.
+run = sh -c 'cp -- *.ps /tmp && cd /tmp && exec gs -dNODISPLAY -c "/= {//= exec flush} def" -f pschess_compact.ps'
+
+
+# "The user plays by entering moves like d2d4." A line of four characters is a
+# move.
+text.type = {from}{to}
+text.prompt = >
+# "pawns convert into queens only". A fifth character would not be read as a move.
+promo.name = no
+
+# The board is eight lines, rank 8 first, uppercase for White. Some of the lines
+# go on with other text after the eight squares, such as the last move.
+text.board = rows
+text.row = ????????*
+
+# A typed move that it does not take.
+text.reject = *invalid move
+text.reject = *white checked
+
+# Printed beside the board by _player_UpdateGameStateBecauseCannotMove.
+say.checkmate = *black check mate
+say.checkmate = *white check mate
+say.stalemate = *stale mate

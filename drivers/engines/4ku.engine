@@ -1,0 +1,23 @@
+format = 1
+name = 4ku
+title = 4ku
+family = cpp
+source = git:https://github.com/kz04px/4ku
+sha256 = f2ab19f5f0646fde5cf94163d73541d41c730b6477f8b53427d8a33efd4a66d8
+
+count = src/main.cpp
+keep = engine
+
+# The author's Makefile builds with -march=native. x86-64-v3 does not depend on
+# the computer that builds.
+# The author's own option. It only switches off the asserts of src/main.cpp,
+# none of which changes anything, so it changes neither the moves nor what the
+# engine knows.
+free-setting = -DNDEBUG
+build = g++ -std=c++17 -O3 -march=x86-64-v3 -pthread -DNDEBUG -o engine src/main.cpp
+
+color = both
+
+# After "go", 4ku reads on until it sees "wtime" (White) or "btime" (Black),
+# and never answers "go movetime".
+uci.go = go wtime {movetime} btime {movetime}

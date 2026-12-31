@@ -1,0 +1,7 @@
+leanchess | game-012 | illegal e7d7 | replayed from the start: the same answers, then e7d7 again
+leanchess | game-036 | illegal c7c6 | replayed from the start: the same answers, then c7c6 again
+leanchess | game-060 | illegal e8f7 | replayed from the start: the same answers, then e8f7 again
+leanchess | game-074 | impossible d4g1 | replayed from the start: the same answers, then d4g1 again
+leanchess | game-100 | illegal f8g7 | replayed from the start: the same answers, then f8g7 again
+leanchess | the other invalid results and the games without an answer | not replayed
+leanchess | the comments in its engine file were changed after the run | rebuilt: the program is byte for byte the same, and two of the replays above were repeated with the same result

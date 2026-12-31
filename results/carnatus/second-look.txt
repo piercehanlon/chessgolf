@@ -1,0 +1,12 @@
+carnatus | par-opponent-castles-white-short-check | illegal h2g2 | asked again: 'h2g2' | not legal; 9 legal moves here
+    position fen 5b2/3n1k2/3p4/1P1p4/4n3/BQ2P2N/6Br/R4RK1 b - - 1 25
+carnatus | par-opponent-promotes-black-bishop | illegal h7h8 | asked again: 'h7h8' | not legal; 7 legal moves here
+    position fen rn2k3/7P/1p5N/5r2/P7/3K4/4P1B1/1bR4R w q - 0 29
+carnatus | par-follows-castling-white-long | illegal a2c2 | asked again: 'a2c2' | not legal; 1 legal moves here
+    position fen rnb2b1r/pp1p1pp1/2pk3n/8/8/1PN1QPPN/q1P1P2P/2KR1B1R b - - 3 10
+carnatus | par-follows-castling-black-long | illegal d1g4 | asked again: 'd1g4' | not legal; 3 legal moves here
+    position fen 2kr1bnr/ppp1p1pp/5p2/2q3B1/4p3/6PN/PPnK1P1P/RN1Q1B1R w - - 2 11
+carnatus | birdie-mate-next-black-2 | illegal e7e5 | asked again: 'e7e5' | not legal; 1 legal moves here
+    position fen 2b2b1r/p2kppp1/8/1NPQ3p/8/8/PPP1PPPP/R1B1KB1R b KQ - 1 11
+carnatus | birdie-mate-next-white-3 | illegal b4b8 | asked again: 'b4b8' | not legal; 2 legal moves here
+    position fen rn2kbnr/4pppp/8/2p5/1RP5/8/1K1qb2P/8 w k - 2 21

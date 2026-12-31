@@ -1,0 +1,1 @@
+arasan no illegal move. 0 | albatross: 32 legal moves, 9 without a move, 0 asked after the end; birdie: 45 legal moves, 75 without a move, 0 asked after the end; eagle: 23 legal moves, 50 without a move, 29 asked after the end; game: 483 legal moves, 0 without a move, 0 asked after the end; par: 57 legal moves, 29 without a move, 0 asked after the end

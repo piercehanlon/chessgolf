@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<meta charset="utf-8">
+<title>fake</title>
+<p id="q"></p>
+<table id="u"></table>
+<p id="p" hidden><button>Q</button><button>N</button></p>
+<script>
+// A stand-in for a web engine. It moves what is clicked and knows no chess.
+const HOW = "@HOW@", ENGINE_WHITE = @WHITE@;
+const cells = {}, table = document.getElementById("u");
+for (let rank = 7; rank >= 0; rank--) {
+  const row = table.insertRow();
+  for (let file = 0; file < 8; file++) {
+    const id = rank * 16 + file, cell = row.insertCell();
+    cell.id = id;
+    cell.style.width = cell.style.height = "20px";
+    if (rank < 2 || rank > 5) {
+      cell.textContent = rank === 1 || rank === 6 ? "P" : "RNBQKBNR"[file];
+      if (rank < 2) cell.style.color = "white";
+    }
+    cells[id] = cell;
+    cell.onclick = () => click(id);
+  }
+}
+const square = (name) => (name.charCodeAt(1) - 49) * 16 + name.charCodeAt(0) - 97;
+function move(from, to) {
+  cells[to].textContent = cells[from].textContent;
+  cells[to].style.color = cells[from].style.color;
+  cells[from].textContent = "";
+  cells[from].style.color = "";
+}
+function answer() {
+  const q = document.getElementById("q");
+  if (HOW === "crash") throw new Error("boom");
+  if (HOW === "throws") {
+    Promise.reject(new Error("rejected"));
+    setTimeout(() => {
+      throw new Error("turn");
+    });
+  }
+  if (HOW === "flood") for (;;) console.log("flood ".repeat(20));
+  if (HOW === "wrong-ruling" || HOW === "ruling-only") q.textContent = "I declare checkmate";
+  if (HOW === "silence" || HOW === "ruling-only") return;
+  // "standing" writes the same words after every move, and "done" moves once
+  // and then leaves its words standing.
+  if (HOW === "standing" || HOW === "done") q.textContent = "I declare checkmate";
+  if (HOW === "done" && answers > 0) return;
+  if (HOW === "garbage") {
+    for (const name of ["a8", "b8", "c8"]) cells[square(name)].textContent = "";
+    return;
+  }
+  const moves = ENGINE_WHITE ? ["d2d4", "c2c4"] : ["e7e5", "d7d5", "c7c5"];
+  const reply = HOW === "illegal" ? "a1a8" : moves[answers++];
+  move(square(reply.slice(0, 2)), square(reply.slice(2)));
+  fetch("https://example.com/").then(
+    () => console.log("network reached"),
+    () => console.log("network blocked"),
+  );
+}
+let first = null, answers = 0;
+function click(id) {
+  if (first === null) {
+    first = id;
+    return;
+  }
+  // The "late" pages draw after the click, the typed move and the answer in one
+  // step: a plain one, one that takes a second piece, one that moves a second.
+  if (HOW.startsWith("late")) {
+    const from = first;
+    first = null;
+    queueMicrotask(() => {
+      move(from, id);
+      if (HOW === "late-takes") {
+        cells[square("d7")].textContent = "";
+        move(square("c7"), square("c6"));
+        return;
+      }
+      if (HOW === "late-moves") move(square("h2"), square("h3"));
+      answer();
+    });
+    return;
+  }
+  // "frozen" takes no click, and "slow-draw" draws a second after it.
+  if (HOW === "frozen" || HOW === "slow-draw") {
+    const from = first;
+    first = null;
+    if (HOW === "slow-draw")
+      setTimeout(() => {
+        move(from, id);
+        setTimeout(answer, 200);
+      }, 1000);
+    return;
+  }
+  move(first, id);
+  // Like a page that asks which piece a pawn becomes.
+  if (cells[id].textContent === "P" && id >= square("a8")) {
+    for (const button of document.querySelectorAll("#p button"))
+      button.onclick = () => {
+        cells[id].textContent = button.textContent;
+        document.getElementById("p").hidden = true;
+        setTimeout(answer, 50);
+      };
+    document.getElementById("p").hidden = false;
+    first = null;
+    return;
+  }
+  // Like a page that castles: a second piece moves with this one.
+  if (HOW === "two" && first === square("e1") && id === square("g1"))
+    move(square("h1"), square("f1"));
+  first = null;
+  // "two" answers before the click can be read from outside: a microtask runs
+  // before anything else reaches the page.
+  if (HOW === "two") queueMicrotask(answer);
+  else setTimeout(answer, 50);
+}
+if (ENGINE_WHITE) setTimeout(answer, 9);
+if (HOW === "throws") throw new Error("load");
+</script>

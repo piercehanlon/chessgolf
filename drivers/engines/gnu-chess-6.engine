@@ -1,0 +1,192 @@
+format = 1
+name = gnu-chess-6
+title = GNU Chess 6
+family = cpp
+source = https://ftp.gnu.org/gnu/chess/gnuchess-6.3.0.tar.gz
+sha256 = 0b37bec2098c2ad695b7443e5d7944dc6dc8284f8d01fcc30bdb94dd033ca23a
+
+# Every source and header file that goes into the program. lexpgn.cc is the file
+# the compiler is given; the archive ships it next to the flex input lexpgn.ll.
+count = lib/gettext.h
+count = src/adapter/adapter.cpp
+count = src/adapter/adapter.h
+count = src/adapter/attack.cpp
+count = src/adapter/attack.h
+count = src/adapter/board.cpp
+count = src/adapter/board.h
+count = src/adapter/book.cpp
+count = src/adapter/book.h
+count = src/adapter/book_make.cpp
+count = src/adapter/book_make.h
+count = src/adapter/book_merge.cpp
+count = src/adapter/book_merge.h
+count = src/adapter/colour.cpp
+count = src/adapter/colour.h
+count = src/adapter/engine.cpp
+count = src/adapter/engine.h
+count = src/adapter/epd.cpp
+count = src/adapter/epd.h
+count = src/adapter/fen.cpp
+count = src/adapter/fen.h
+count = src/adapter/game.cpp
+count = src/adapter/game.h
+count = src/adapter/hash.cpp
+count = src/adapter/hash.h
+count = src/adapter/io.cpp
+count = src/adapter/io.h
+count = src/adapter/line.cpp
+count = src/adapter/line.h
+count = src/adapter/list.cpp
+count = src/adapter/list.h
+count = src/adapter/main.cpp
+count = src/adapter/main.h
+count = src/adapter/move.cpp
+count = src/adapter/move.h
+count = src/adapter/move_do.cpp
+count = src/adapter/move_do.h
+count = src/adapter/move_gen.cpp
+count = src/adapter/move_gen.h
+count = src/adapter/move_legal.cpp
+count = src/adapter/move_legal.h
+count = src/adapter/option.cpp
+count = src/adapter/option.h
+count = src/adapter/parse.cpp
+count = src/adapter/parse.h
+count = src/adapter/pgn.cpp
+count = src/adapter/pgn.h
+count = src/adapter/piece.cpp
+count = src/adapter/piece.h
+count = src/adapter/posix.cpp
+count = src/adapter/posix.h
+count = src/adapter/random.cpp
+count = src/adapter/random.h
+count = src/adapter/san.cpp
+count = src/adapter/san.h
+count = src/adapter/search.cpp
+count = src/adapter/search.h
+count = src/adapter/square.cpp
+count = src/adapter/square.h
+count = src/adapter/uci.cpp
+count = src/adapter/uci.h
+count = src/adapter/util.cpp
+count = src/adapter/util.h
+count = src/components.cc
+count = src/components.h
+count = src/engine/attack.cpp
+count = src/engine/attack.h
+count = src/engine/board.cpp
+count = src/engine/board.h
+count = src/engine/book.cpp
+count = src/engine/book.h
+count = src/engine/colour.h
+count = src/engine/eval.cpp
+count = src/engine/eval.h
+count = src/engine/fen.cpp
+count = src/engine/fen.h
+count = src/engine/hash.cpp
+count = src/engine/hash.h
+count = src/engine/list.cpp
+count = src/engine/list.h
+count = src/engine/main.cpp
+count = src/engine/material.cpp
+count = src/engine/material.h
+count = src/engine/move.cpp
+count = src/engine/move.h
+count = src/engine/move_check.cpp
+count = src/engine/move_check.h
+count = src/engine/move_do.cpp
+count = src/engine/move_do.h
+count = src/engine/move_evasion.cpp
+count = src/engine/move_evasion.h
+count = src/engine/move_gen.cpp
+count = src/engine/move_gen.h
+count = src/engine/move_legal.cpp
+count = src/engine/move_legal.h
+count = src/engine/option.cpp
+count = src/engine/option.h
+count = src/engine/pawn.cpp
+count = src/engine/pawn.h
+count = src/engine/piece.cpp
+count = src/engine/piece.h
+count = src/engine/posix.cpp
+count = src/engine/posix.h
+count = src/engine/protocol.cpp
+count = src/engine/protocol.h
+count = src/engine/pst.cpp
+count = src/engine/pst.h
+count = src/engine/pv.cpp
+count = src/engine/pv.h
+count = src/engine/random.cpp
+count = src/engine/random.h
+count = src/engine/recog.cpp
+count = src/engine/recog.h
+count = src/engine/search.cpp
+count = src/engine/search.h
+count = src/engine/search_full.cpp
+count = src/engine/search_full.h
+count = src/engine/see.cpp
+count = src/engine/see.h
+count = src/engine/sort.cpp
+count = src/engine/sort.h
+count = src/engine/square.cpp
+count = src/engine/square.h
+count = src/engine/trans.cpp
+count = src/engine/trans.h
+count = src/engine/util.cpp
+count = src/engine/util.h
+count = src/engine/value.cpp
+count = src/engine/value.h
+count = src/engine/vector.cpp
+count = src/engine/vector.h
+count = src/frontend/atak.cc
+count = src/frontend/cmd.cc
+count = src/frontend/common.h
+count = src/frontend/debug.cc
+count = src/frontend/engine.cc
+count = src/frontend/epd.cc
+count = src/frontend/genmove.cc
+count = src/frontend/init.cc
+count = src/frontend/inlines.h
+count = src/frontend/input.cc
+count = src/frontend/lexpgn.cc
+count = src/frontend/lexpgn.h
+count = src/frontend/move.cc
+count = src/frontend/output.cc
+count = src/frontend/pgn.cc
+count = src/frontend/players.cc
+count = src/frontend/solve.cc
+count = src/frontend/swap.cc
+count = src/frontend/util.cc
+count = src/frontend/version.h
+count = src/main.cc
+keep = gnuchess
+
+# The sources include config.h, which the author's configure script writes. We
+# do not run configure. These are the lines of that file that the sources need
+# to compile and that are not file names. They count. readline and translations
+# stay off.
+setting = #define PACKAGE_NAME "GNU Chess"
+setting = #define PACKAGE_STRING "GNU Chess 6.3.0"
+setting = #define VERSION "6.3.0"
+# configure also writes src/GCint.h, which gives the standard integer types.
+setting = #include <stdint.h>
+
+# Where the include files are.
+free-setting = -Isrc -Ilib
+# The data folder of an installed copy, used only to build the path of the
+# opening book, which stays off.
+free-setting = -DPKGDATADIR="."
+
+build = printf '#define PACKAGE_NAME "GNU Chess"\n#define PACKAGE_STRING "GNU Chess 6.3.0"\n#define VERSION "6.3.0"\n' > src/config.h
+build = printf '#include <stdint.h>\n' > src/GCint.h
+build = g++ -O2 -pthread -Isrc -Ilib -DPKGDATADIR='"."' -o gnuchess src/adapter/adapter.cpp src/adapter/attack.cpp src/adapter/board.cpp src/adapter/book.cpp src/adapter/book_make.cpp src/adapter/book_merge.cpp src/adapter/colour.cpp src/adapter/engine.cpp src/adapter/epd.cpp src/adapter/fen.cpp src/adapter/game.cpp src/adapter/hash.cpp src/adapter/io.cpp src/adapter/line.cpp src/adapter/list.cpp src/adapter/main.cpp src/adapter/move.cpp src/adapter/move_do.cpp src/adapter/move_gen.cpp src/adapter/move_legal.cpp src/adapter/option.cpp src/adapter/parse.cpp src/adapter/pgn.cpp src/adapter/piece.cpp src/adapter/posix.cpp src/adapter/random.cpp src/adapter/san.cpp src/adapter/search.cpp src/adapter/square.cpp src/adapter/uci.cpp src/adapter/util.cpp src/components.cc src/engine/attack.cpp src/engine/board.cpp src/engine/book.cpp src/engine/eval.cpp src/engine/fen.cpp src/engine/hash.cpp src/engine/list.cpp src/engine/main.cpp src/engine/material.cpp src/engine/move.cpp src/engine/move_check.cpp src/engine/move_do.cpp src/engine/move_evasion.cpp src/engine/move_gen.cpp src/engine/move_legal.cpp src/engine/option.cpp src/engine/pawn.cpp src/engine/piece.cpp src/engine/posix.cpp src/engine/protocol.cpp src/engine/pst.cpp src/engine/pv.cpp src/engine/random.cpp src/engine/recog.cpp src/engine/search.cpp src/engine/search_full.cpp src/engine/see.cpp src/engine/sort.cpp src/engine/square.cpp src/engine/trans.cpp src/engine/util.cpp src/engine/value.cpp src/engine/vector.cpp src/frontend/atak.cc src/frontend/cmd.cc src/frontend/debug.cc src/frontend/engine.cc src/frontend/epd.cc src/frontend/genmove.cc src/frontend/init.cc src/frontend/input.cc src/frontend/lexpgn.cc src/frontend/move.cc src/frontend/output.cc src/frontend/pgn.cc src/frontend/players.cc src/frontend/solve.cc src/frontend/swap.cc src/frontend/util.cc src/main.cc 
+compiler = g++ --version
+# --uci is the author's switch for the UCI protocol.
+run = ./gnuchess --uci
+
+color = both
+
+# With no legal move it prints "bestmove a1a1". The author explains a1a1 in src/engine/move.h and src/adapter/move.h:
+# "const int MoveNone = 0; // HACK: a1a1 cannot be a legal move". So it stands
+# for "no move".
+sign.none = a1a1

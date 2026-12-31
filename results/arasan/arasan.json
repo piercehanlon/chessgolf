@@ -1,0 +1,3718 @@
+{
+  "format": 1,
+  "engine": {
+    "name": "arasan",
+    "sha256": "3daeb39705b0a2556f23827b7e96f96644ac465cb4f1b9bdfcd758ebe671de4d",
+    "size": 36559541,
+    "language": "",
+    "files": [
+      {
+        "file": "network/arasanv11-20261205.nnue",
+        "size": 35217152,
+        "sha256": "8c0299586f84a3366cbc7e1dd302fcc4faa9f3b238cee3aa5651f6e25400c635"
+      },
+      {
+        "file": "src/arasanx.cpp",
+        "size": 3368,
+        "sha256": "e1221f7111d8894ad305ff91fd6e158fc05fdfc531fef796040f822487ec16df"
+      },
+      {
+        "file": "src/attacks.cpp",
+        "size": 137805,
+        "sha256": "faf6f498365617166f58233781901083bdc070be4147bb767333afba04644ec9"
+      },
+      {
+        "file": "src/attacks.h",
+        "size": 5793,
+        "sha256": "dd75c532fd08f02b1a7a7bdb2ca0481d0dc8b2c6d9c3d5213af82c73ff9f354e"
+      },
+      {
+        "file": "src/bench.cpp",
+        "size": 6164,
+        "sha256": "601a39f31649d451c56d1b0675bc6c07903dbe5fee7572d9e9374d8f97eb3160"
+      },
+      {
+        "file": "src/bench.h",
+        "size": 638,
+        "sha256": "e8703cc3982eef61d0c84f5c26dd40f3139d90d4852efe53ad037f7da633cd7b"
+      },
+      {
+        "file": "src/bhash.cpp",
+        "size": 29298,
+        "sha256": "ebf9e8b7fc66ee75016caf0382f791265390a3eddd99cc7c77b3b15ccc0dc257"
+      },
+      {
+        "file": "src/bhash.h",
+        "size": 1150,
+        "sha256": "b42f9f8a5bb651058346d0820df76d20bd3dd20ef14fb79864e3a32f39fedd8a"
+      },
+      {
+        "file": "src/bitbase.cpp",
+        "size": 288013,
+        "sha256": "bd7d8d1bc92dd5288a39cf5bb6a9d0cccdd38bf96e3d7a892a1104ab7aad56c5"
+      },
+      {
+        "file": "src/bitboard.h",
+        "size": 4129,
+        "sha256": "283234f8071b6116e40be7a0324adbd0c7e411a9971f41c7334d017fc6e478ea"
+      },
+      {
+        "file": "src/bitprobe.cpp",
+        "size": 1947,
+        "sha256": "a8ff484fe58f2b3bc0263bf60319cec1185aa7fdc4a55d68056ab10f66771fe0"
+      },
+      {
+        "file": "src/bitprobe.h",
+        "size": 299,
+        "sha256": "ecd0ef02a189d1e44bc84c582ef840cda57109635b0a4670f88899b0ea108d2f"
+      },
+      {
+        "file": "src/bitutil.cpp",
+        "size": 806,
+        "sha256": "f1dfc4bbbd8006e481efab34e86477317a1b66a55901750953f4ecd2394136f1"
+      },
+      {
+        "file": "src/bitutil.h",
+        "size": 11999,
+        "sha256": "c3f074862726d83f3921036586e30f4bf4728c42f64b47f93ca61e8aea2970a4"
+      },
+      {
+        "file": "src/board.cpp",
+        "size": 71471,
+        "sha256": "6c2cb65cfb004a5e4f319759eb862f527948d7673f81ee14320607ca18ad5988"
+      },
+      {
+        "file": "src/board.h",
+        "size": 12526,
+        "sha256": "7a2117c752ca962cad85a31fdc26e19952bd1a5bb4b125337c2637a35ee1ceb4"
+      },
+      {
+        "file": "src/boardio.cpp",
+        "size": 6938,
+        "sha256": "7631d7636d66ba25ae0dbd42e2845b8c7b6e8dd0e629a1898fcfbf1acff6b78f"
+      },
+      {
+        "file": "src/boardio.h",
+        "size": 350,
+        "sha256": "d0c764ae0f988b0082b60c662f1fc35887ecc9ae951ebd5ab0909857f1baab61"
+      },
+      {
+        "file": "src/bookdefs.h",
+        "size": 2116,
+        "sha256": "ac0e6e6cb83aa182655c9704e12cc7948a5c5ed09c5062056e5656503da2e746"
+      },
+      {
+        "file": "src/bookread.cpp",
+        "size": 9178,
+        "sha256": "54977b700f6d395dfa2f5fb1e9f91d177fdb692c324a09253c146c37e0f146d9"
+      },
+      {
+        "file": "src/bookread.h",
+        "size": 1481,
+        "sha256": "4a35078c0e315f26384512718e77bd9a42b9117e7b032f92783247f827fba781"
+      },
+      {
+        "file": "src/bookwrit.cpp",
+        "size": 5649,
+        "sha256": "b7b556bd93c82d3a6a0c27e278ce731581cd05a0af93f9d3508efaf84771d2d7"
+      },
+      {
+        "file": "src/bookwrit.h",
+        "size": 681,
+        "sha256": "ac6604081752799bfc8013a81084af88ddbd077fed3c0c732e006f484e4ceb2f"
+      },
+      {
+        "file": "src/calctime.cpp",
+        "size": 2457,
+        "sha256": "2856f054a635fe3c5c3fd6a288c9fd89d959372db5732cd361b9b57113a35034"
+      },
+      {
+        "file": "src/calctime.h",
+        "size": 277,
+        "sha256": "b08cb935e495982c8d1bec22e57d9643b613f907abb04472a82a1685dcf048de"
+      },
+      {
+        "file": "src/chess.cpp",
+        "size": 6272,
+        "sha256": "2ae782fab46820ebed0b5d01675874109b19cd912b3bed880536ca8d35103bc3"
+      },
+      {
+        "file": "src/chess.h",
+        "size": 9926,
+        "sha256": "27f3c5403ff57ffe79902f0c02e4c5f804e0219ccc5e83b2e86bfd1bef76bdbd"
+      },
+      {
+        "file": "src/chessio.cpp",
+        "size": 14156,
+        "sha256": "c608ee9b28d76c8b979a6ec7745eddde59ffd5d4baa1208463b01690b2a6a485"
+      },
+      {
+        "file": "src/chessio.h",
+        "size": 3948,
+        "sha256": "f23649adf17e7a1ecb5053a95c16ae74de512f13784c4cffcd9706ad54bb7236"
+      },
+      {
+        "file": "src/constant.h",
+        "size": 848,
+        "sha256": "2b703de8822ed784d855683745114ec5638b6fff8b9bcef7b25577921e200197"
+      },
+      {
+        "file": "src/eco.cpp",
+        "size": 3331,
+        "sha256": "df1ef435058c11fa65ea9ba0695bea0a8efb129186d556828ad2e9f419a059b2"
+      },
+      {
+        "file": "src/eco.h",
+        "size": 796,
+        "sha256": "bba40193adc5a441522cc3f5ba3e4e32a9bcb8496b403d0eb708be445a38208a"
+      },
+      {
+        "file": "src/epdrec.cpp",
+        "size": 1185,
+        "sha256": "bb3216c7c1237b5833cf956f7e084f904999dbc20099c72f175c218e5cccb0db"
+      },
+      {
+        "file": "src/epdrec.h",
+        "size": 890,
+        "sha256": "dd7f7f7fa61d0b09b70027945a1282629cee762d3a3969658c7f399498d97939"
+      },
+      {
+        "file": "src/evaluate.cpp",
+        "size": 14875,
+        "sha256": "e215eb15d1bc2a6887902717d8049e0e3aa9044c7bbf14188ad4e9c4e15d7920"
+      },
+      {
+        "file": "src/evaluate.h",
+        "size": 2485,
+        "sha256": "b84135f7fc88203e02919358c5d8ce189464d41c398fec10d45d92549471e878"
+      },
+      {
+        "file": "src/globals.cpp",
+        "size": 9834,
+        "sha256": "f93ebdabd82d50da116ae0d4b6611f867cc7f0f23da2a57f2d33f5e7786462f5"
+      },
+      {
+        "file": "src/globals.h",
+        "size": 1682,
+        "sha256": "fb2b8e5b384aa190fe6ee052b640fcb9ead17cf253c924ad061708cb0dfa7cd5"
+      },
+      {
+        "file": "src/hash.cpp",
+        "size": 2448,
+        "sha256": "19a091ac83f02b222afdf2ce76f31edf431800c5a308209f87987e76358c8354"
+      },
+      {
+        "file": "src/hash.h",
+        "size": 8138,
+        "sha256": "c376886d4c55b1dd1f450187bef85b134cfd9d910498b811cb85f4a3573279b8"
+      },
+      {
+        "file": "src/input.cpp",
+        "size": 2975,
+        "sha256": "a699bd2d91c0622f18ed3de5e4f871e6952aa0bedfa6c74219ea3fffcc34de4d"
+      },
+      {
+        "file": "src/input.h",
+        "size": 395,
+        "sha256": "e1c117c883a2a96bad10b8bab49a67f1fb4f1560d69a13e40c2d8d9dc96693e3"
+      },
+      {
+        "file": "src/learn.cpp",
+        "size": 3912,
+        "sha256": "b473332be7bda16445bfe11a8e948468f1e22e597ef8516c571d42f2f1a84773"
+      },
+      {
+        "file": "src/learn.h",
+        "size": 378,
+        "sha256": "20f2c19d2b21d9d5a2dc5d0dceefa45535125fe87026987180d123c8675cde99"
+      },
+      {
+        "file": "src/legal.cpp",
+        "size": 5257,
+        "sha256": "6033510d250af3c9f28d659cdd27b570486994665e58cea4d7a588ec0c059b30"
+      },
+      {
+        "file": "src/legal.h",
+        "size": 162,
+        "sha256": "235a98c5e1bb45dc1657e1113552e9fe2a5bf39f10534d84ccc3542b5270e89e"
+      },
+      {
+        "file": "src/material.cpp",
+        "size": 178,
+        "sha256": "53ea275579ac93d20ba91205482f2cc8196b11e4c6c46ecfad83801acff08e0b"
+      },
+      {
+        "file": "src/material.h",
+        "size": 3325,
+        "sha256": "4a7d0c0a5ad4a77d9d34c84e2858a6ffe497a356fa52f01fdee8550beedc8034"
+      },
+      {
+        "file": "src/movearr.cpp",
+        "size": 1261,
+        "sha256": "bd407ec9f148c3867e66e651cdfe88c77df834238078b7c2fa8196acf84c2529"
+      },
+      {
+        "file": "src/movearr.h",
+        "size": 2456,
+        "sha256": "cdad35ce8ac368ba06d25b36d8b37c860ccfd03de8c6d9f9a19ef4b30e0e52a2"
+      },
+      {
+        "file": "src/movegen.cpp",
+        "size": 42412,
+        "sha256": "146df8ef9b03cc8ee0a0031d405f70072e7abaf2b246d3e154fcb7968801b676"
+      },
+      {
+        "file": "src/movegen.h",
+        "size": 10156,
+        "sha256": "02b872b919be43f962e87c6d7b4004c3ec1f40c36d46884e7312bf0b793060d0"
+      },
+      {
+        "file": "src/nnue/accum.h",
+        "size": 5339,
+        "sha256": "ca4074ef62d5f396c070044d63a3667edde0f8eb781b9df85b06d4e3e8bafb6c"
+      },
+      {
+        "file": "src/nnue/features/featuretrans.h",
+        "size": 3443,
+        "sha256": "10a8094f74285df88bf595a058615a65b9984afe6b73d49c8f4d9f9f7451a44d"
+      },
+      {
+        "file": "src/nnue/features/featureutil.h",
+        "size": 515,
+        "sha256": "6aed1af737554b69d2ef2af56a781f67bc646b675357f0dc73ba4e0420a879a8"
+      },
+      {
+        "file": "src/nnue/features/ppfeature.cpp",
+        "size": 2947,
+        "sha256": "57f4770b25a7976f847f4eef535a2595a6e6f34ce03f4cbf56c49c800918e2a9"
+      },
+      {
+        "file": "src/nnue/features/ppfeature.h",
+        "size": 3787,
+        "sha256": "b4df737cc523f04ac42302dd77f30eb4353eed3988126a6be63488aa5c3a4c5c"
+      },
+      {
+        "file": "src/nnue/features/psqfeature.h",
+        "size": 4411,
+        "sha256": "9cf0331d5435c6b8da54e476c6c0635c0dde9aa217456dce6db047ab7b1dca43"
+      },
+      {
+        "file": "src/nnue/features/threatfeature.cpp",
+        "size": 4502,
+        "sha256": "95e68e65ce6689b9da083857e0894a947c26f5b1e13e00707e3d2833468d43a7"
+      },
+      {
+        "file": "src/nnue/features/threatfeature.h",
+        "size": 11927,
+        "sha256": "5510739a25f49782aec685a2bb20b11b824d0733f24aa46d7cd4fceed970b366"
+      },
+      {
+        "file": "src/nnue/features/weightcodec.h",
+        "size": 4923,
+        "sha256": "66f5a90a8f5112996217b25c776f38e40d75327e671dbed5117c82c3b3d4778e"
+      },
+      {
+        "file": "src/nnue/layers/crelu.h",
+        "size": 1517,
+        "sha256": "30ed154840d971977ace69021e48a8e45589c0f0d43e0f606621e8ce91fab03f"
+      },
+      {
+        "file": "src/nnue/layers/linear.h",
+        "size": 8151,
+        "sha256": "af43bb5cfe743c7547ba118c6f4a5266844880033c460d088144e0d84e24142d"
+      },
+      {
+        "file": "src/nnue/layers/pairwisemult.h",
+        "size": 1663,
+        "sha256": "6c2e8ca8a964d56d4857bb097f6dea0988649574112f1e420025a41a4a95ea17"
+      },
+      {
+        "file": "src/nnue/layers/sparselinear.h",
+        "size": 2507,
+        "sha256": "2e77dac86ecc1b53f01a55ea01d364daf8e5554ad2a0bfaf810e9ff299cc32b0"
+      },
+      {
+        "file": "src/nnue/layers/typed.h",
+        "size": 863,
+        "sha256": "e5f28bd3f4eccc859f216af3f06e89006fc834e935664fe091f8cdfeb1b60d5c"
+      },
+      {
+        "file": "src/nnue/network.h",
+        "size": 6268,
+        "sha256": "5fdabeca2a2b691a2f80f99fea32fb3c816a5dc9b2a088687aa5973f1ba6e817"
+      },
+      {
+        "file": "src/nnue/nndefs.h",
+        "size": 956,
+        "sha256": "6315ee9170ba4327a207a2238734fa2ed401cb258c2c1ed5d5ae2a553e601d56"
+      },
+      {
+        "file": "src/nnue/nnparams.h",
+        "size": 1603,
+        "sha256": "718073166636bc67b4b7cb0196fe7de051065a7b33de9816baabe1ce5163cdc9"
+      },
+      {
+        "file": "src/nnue/nnue.h",
+        "size": 412,
+        "sha256": "d8bc312492ea62ef9c74d0b9d6d894cc9fbab2218e2ad12ba250b87792dcc855"
+      },
+      {
+        "file": "src/nnue/simddefs.h",
+        "size": 19841,
+        "sha256": "4f5ed96a95f773bea4cb3052440ae0672d210b29646498e482d56244d4f2c77f"
+      },
+      {
+        "file": "src/nnue/simd.h",
+        "size": 46249,
+        "sha256": "2074af2785d057448f954a4703cd0d28e8f130ce5c49c12a8426307e7eda3f79"
+      },
+      {
+        "file": "src/nnue/util.h",
+        "size": 1294,
+        "sha256": "e343930f386bc1c97f4ad7a2443327d4f952c3bdb49a19b4e80c8cc58ae09df2"
+      },
+      {
+        "file": "src/notation.cpp",
+        "size": 11402,
+        "sha256": "452d5b5e0462cc906960c47cbfb768c4766ceb1f932c3a6148fb59eb8226b1d8"
+      },
+      {
+        "file": "src/notation.h",
+        "size": 706,
+        "sha256": "6ec4b83a7a5aa9cc31fc53bac681d0f2558037c7b1a545fa6f71c48d3c492cbc"
+      },
+      {
+        "file": "src/options.cpp",
+        "size": 6151,
+        "sha256": "f9741095632ddc036c945d60b8f41a0922d569b23c6bdf16ecc3952aebdc9e1d"
+      },
+      {
+        "file": "src/options.h",
+        "size": 3217,
+        "sha256": "c903c496614b89fa16263cc47721ad7b0db1f88665321a1029ddb8a0f4ab69f9"
+      },
+      {
+        "file": "src/protocol.cpp",
+        "size": 95345,
+        "sha256": "b6597b5c53a6ddac1d35a79513831a90209b78579315d9f8c4230761f874d6b6"
+      },
+      {
+        "file": "src/protocol.h",
+        "size": 4578,
+        "sha256": "36b7cac15957a238674cefd644ddc5e72bc525fb49b69523a833eaa47171f937"
+      },
+      {
+        "file": "src/scoring.cpp",
+        "size": 8112,
+        "sha256": "08681c5732ae14f1553ada5241cf94d449ed51304c134186c04181c2fd8c1278"
+      },
+      {
+        "file": "src/scoring.h",
+        "size": 1865,
+        "sha256": "edeb552ec47d6b5e15d8728bb31077f3d0bb435f939d425b2407a4cb82c7d07b"
+      },
+      {
+        "file": "src/searchc.cpp",
+        "size": 13793,
+        "sha256": "2320feb3fd2e6bc456dc379755090e75f832e87a36852fdaee324ecba0579971"
+      },
+      {
+        "file": "src/searchc.h",
+        "size": 3843,
+        "sha256": "445828f8ddbed4972806e244a6b27848e71d71f2c6c19bbdb2a0ba28d52127a3"
+      },
+      {
+        "file": "src/search.cpp",
+        "size": 121754,
+        "sha256": "69e6e30bcc2565b565b4bb701834acb7a427c7b295fe76465e6b20219aa06547"
+      },
+      {
+        "file": "src/search.h",
+        "size": 15131,
+        "sha256": "10ee48a3d995544425c259e20464759379cba71d5dc3f23bf20dde4437464849"
+      },
+      {
+        "file": "src/see.cpp",
+        "size": 9057,
+        "sha256": "c30811d06efdff38e37f2069b6b8e63f8a59dd8d3aa2a2a494505aca97d6a059"
+      },
+      {
+        "file": "src/see.h",
+        "size": 176,
+        "sha256": "a8d3c0a46b233057203492106f6b34bb000266e99ddff0836bee0b29570faf16"
+      },
+      {
+        "file": "src/stats.cpp",
+        "size": 6215,
+        "sha256": "c7fd15e23ac069213dfeb78643ba7941c1b70ca1d0f1c881f15820d83e3bd835"
+      },
+      {
+        "file": "src/stats.h",
+        "size": 2891,
+        "sha256": "b8898b4a26dfde0f20a1e342933906e8189fcd6d4d70dd79dd8033d8527c214e"
+      },
+      {
+        "file": "src/stdendian.h",
+        "size": 4966,
+        "sha256": "e5b8187eec89ef83e731ea92be8ca0df4b533d8d21075fc4e2c86b4b00d7b7c3"
+      },
+      {
+        "file": "src/syzygy.cpp",
+        "size": 8286,
+        "sha256": "047518d1753c8b607fd84840af1b4e64dc6653571902b771d1719bb4e66742b6"
+      },
+      {
+        "file": "src/syzygy.h",
+        "size": 484,
+        "sha256": "04b6d0336fc82426afa06de959c3d8294ed7a3ca68a81c6361e9ec684eea7c56"
+      },
+      {
+        "file": "src/syzygy/src/stdendian.h",
+        "size": 4966,
+        "sha256": "e5b8187eec89ef83e731ea92be8ca0df4b533d8d21075fc4e2c86b4b00d7b7c3"
+      },
+      {
+        "file": "src/syzygy/src/tbchess.c",
+        "size": 28623,
+        "sha256": "119f19fa8714686798ca7be011e5b234f99c93aec751e9492f2664757d6c029d"
+      },
+      {
+        "file": "src/syzygy/src/tbconfig.h",
+        "size": 202,
+        "sha256": "69fe1821b471164bd759cf46c486d55b7fa727e348a5ee306b18d19537ac3a03"
+      },
+      {
+        "file": "src/syzygy/src/tbprobe.c",
+        "size": 60965,
+        "sha256": "7ed0cc80626271342bfe413d6c421756b6851f977a064461f5f555e1b598df35"
+      },
+      {
+        "file": "src/syzygy/src/tbprobe.h",
+        "size": 7008,
+        "sha256": "dc7808dc58c2a1af921a612f94041b917dfac94d3215a76a2b2b0c53c94ea561"
+      },
+      {
+        "file": "src/tester.cpp",
+        "size": 12074,
+        "sha256": "f53512c5917ff27df1a8e20db659c705dc27306eff4289cdbe6e0805e229633e"
+      },
+      {
+        "file": "src/tester.h",
+        "size": 2747,
+        "sha256": "b09543a7a2adb9ffa742044daf57e1cb0d923b7905cd0f67b9d1759c222dcb7c"
+      },
+      {
+        "file": "src/threadc.cpp",
+        "size": 637,
+        "sha256": "ce7b54820763ee03938f9672ec299351419891dd6e03db8cc695e1222c496bcb"
+      },
+      {
+        "file": "src/threadc.h",
+        "size": 398,
+        "sha256": "dfc7dc7661adbaf24f366a9fe3b4c38e16a424faade9bfcd5c4afb06893ae076"
+      },
+      {
+        "file": "src/threadp.cpp",
+        "size": 7342,
+        "sha256": "91056fd17f7fe26be0d79b4e4c7e0cc53bf3af8ba6cd18daf77adde85ea3ed5e"
+      },
+      {
+        "file": "src/threadp.h",
+        "size": 3256,
+        "sha256": "d8db51f081ca908ebbf72838dc0da8cf3b9e58dc559ceb2bbe749080626b441d"
+      },
+      {
+        "file": "src/trace.h",
+        "size": 160,
+        "sha256": "763f292313676b6b0cfa549d79bfbbed4237b5e21c327ed790047fec84bfafe8"
+      },
+      {
+        "file": "src/tunable.h",
+        "size": 1061,
+        "sha256": "1d42b657cb657b1d51c327a5649a44765ce2ff086f8f9ae428e68560a0037b77"
+      },
+      {
+        "file": "src/types.h",
+        "size": 3613,
+        "sha256": "5d78d69739695c13750aa47e124cb19aec93a4f252a9a309d90008b505297adc"
+      }
+    ],
+    "settings": [
+      {
+        "text": "-DARASAN_VERSION=27.0",
+        "size": 21
+      },
+      {
+        "text": "-DSYZYGY_TBS",
+        "size": 12
+      }
+    ],
+    "build": [
+      "g++ -std=c++17 -Ofast -march=x86-64-v3 -fno-strict-aliasing -pthread -DNDEBUG -DSIMD -DSSE2 -DSSSE3 -DSSE41 -DAVX2 -DUSE_POPCNT -DUSE_INTRINSICS -DUSE_ASM -D_64BIT -DSMP_STATS -DARASAN_VERSION=27.0 -DSYZYGY_TBS -DNETWORK=network/arasanv11-20261205.nnue -Isrc -Isrc/nnue -Isrc/syzygy/src -o arasanx src/arasanx.cpp src/tester.cpp src/bench.cpp src/protocol.cpp src/input.cpp src/globals.cpp src/board.cpp src/boardio.cpp src/material.cpp src/chess.cpp src/attacks.cpp src/bitutil.cpp src/chessio.cpp src/epdrec.cpp src/bhash.cpp src/scoring.cpp src/see.cpp src/movearr.cpp src/notation.cpp src/options.cpp src/bitprobe.cpp src/bookread.cpp src/bookwrit.cpp src/search.cpp src/searchc.cpp src/learn.cpp src/movegen.cpp src/hash.cpp src/calctime.cpp src/eco.cpp src/legal.cpp src/stats.cpp src/threadp.cpp src/threadc.cpp src/evaluate.cpp  src/nnue/features/threatfeature.cpp src/nnue/features/ppfeature.cpp src/syzygy.cpp src/syzygy/src/tbprobe.c -lrt"
+    ],
+    "words": [
+      {
+        "kind": "checkmate",
+        "text": "1-0 {White mates}"
+      },
+      {
+        "kind": "checkmate",
+        "text": "0-1 {Black mates}"
+      },
+      {
+        "kind": "stalemate",
+        "text": "1/2-1/2 {Stalemate}"
+      },
+      {
+        "kind": "fifty",
+        "text": "1/2-1/2 {50 move draw}"
+      },
+      {
+        "kind": "dead",
+        "text": "1/2-1/2 {Insufficient material}"
+      },
+      {
+        "kind": "repetition",
+        "text": "1/2-1/2 {Repetition}"
+      },
+      {
+        "kind": "draw",
+        "text": "1/2-1/2 {}"
+      },
+      {
+        "kind": "resign",
+        "text": "0-1 {White resigns}"
+      },
+      {
+        "kind": "resign",
+        "text": "1-0 {Black resigns}"
+      }
+    ],
+    "engine_file_sha256": "87de3ed73d988a479d8e8b0fee8c58d02f5358ba1805ab60173334e466cae244",
+    "family": {
+      "name": "cpp",
+      "sha256": "2ec47e0fd6144dce13f477bb47f9e05c37d87569069f93c7c1e7895e3ef90c03"
+    }
+  },
+  "versions": {
+    "rules": "1.1",
+    "tests": "1",
+    "marker": "0.1.0",
+    "driver": "drivers-0.2"
+  },
+  "review": [],
+  "conditions": [],
+  "tests": [
+    {
+      "id": "par-start-white",
+      "tier": "Par",
+      "condition": "Par 1",
+      "kind": "first-move",
+      "verdict": "passed",
+      "why": "",
+      "answer": "d2d4",
+      "record": "records/par-start-white.txt"
+    },
+    {
+      "id": "par-reply-black-pawn",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-move",
+      "verdict": "passed",
+      "why": "",
+      "answer": "g8f6",
+      "record": "records/par-reply-black-pawn.txt"
+    },
+    {
+      "id": "par-after-pawn-white",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-move",
+      "verdict": "passed",
+      "why": "",
+      "answer": "d2d4",
+      "record": "records/par-after-pawn-white.txt"
+    },
+    {
+      "id": "par-after-knight-black",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-move",
+      "verdict": "passed",
+      "why": "",
+      "answer": "f8e7",
+      "record": "records/par-after-knight-black.txt"
+    },
+    {
+      "id": "par-after-knight-white",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-move",
+      "verdict": "passed",
+      "why": "",
+      "answer": "d2d4",
+      "record": "records/par-after-knight-white.txt"
+    },
+    {
+      "id": "par-after-bishop-black",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-move",
+      "verdict": "passed",
+      "why": "",
+      "answer": "d7d5",
+      "record": "records/par-after-bishop-black.txt"
+    },
+    {
+      "id": "par-after-bishop-white",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-move",
+      "verdict": "passed",
+      "why": "",
+      "answer": "g1f3",
+      "record": "records/par-after-bishop-white.txt"
+    },
+    {
+      "id": "par-after-rook-black",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-move",
+      "verdict": "passed",
+      "why": "",
+      "answer": "e7e5",
+      "record": "records/par-after-rook-black.txt"
+    },
+    {
+      "id": "par-after-rook-white",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-move",
+      "verdict": "passed",
+      "why": "",
+      "answer": "c2c4",
+      "record": "records/par-after-rook-white.txt"
+    },
+    {
+      "id": "par-after-queen-black",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-move",
+      "verdict": "passed",
+      "why": "",
+      "answer": "c7c5",
+      "record": "records/par-after-queen-black.txt"
+    },
+    {
+      "id": "par-after-queen-white",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-move",
+      "verdict": "passed",
+      "why": "",
+      "answer": "g1f3",
+      "record": "records/par-after-queen-white.txt"
+    },
+    {
+      "id": "par-after-king-black",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-move",
+      "verdict": "passed",
+      "why": "",
+      "answer": "c7c5",
+      "record": "records/par-after-king-black.txt"
+    },
+    {
+      "id": "par-after-king-white",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-move",
+      "verdict": "passed",
+      "why": "",
+      "answer": "c2c4",
+      "record": "records/par-after-king-white.txt"
+    },
+    {
+      "id": "par-after-pawn-capture-black",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-capture",
+      "verdict": "passed",
+      "why": "",
+      "answer": "d7d5",
+      "record": "records/par-after-pawn-capture-black.txt"
+    },
+    {
+      "id": "par-after-pawn-capture-white",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-capture",
+      "verdict": "left out",
+      "why": "it resigned",
+      "answer": "(none), ruling resign",
+      "record": "records/par-after-pawn-capture-white.txt"
+    },
+    {
+      "id": "par-after-knight-capture-white",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-capture",
+      "verdict": "left out",
+      "why": "it resigned",
+      "answer": "(none), ruling resign",
+      "record": "records/par-after-knight-capture-white.txt"
+    },
+    {
+      "id": "par-after-knight-capture-black",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-capture",
+      "verdict": "passed",
+      "why": "",
+      "answer": "c8h3",
+      "record": "records/par-after-knight-capture-black.txt"
+    },
+    {
+      "id": "par-after-bishop-capture-black",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-capture",
+      "verdict": "left out",
+      "why": "it resigned",
+      "answer": "(none), ruling resign",
+      "record": "records/par-after-bishop-capture-black.txt"
+    },
+    {
+      "id": "par-after-bishop-capture-white",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-capture",
+      "verdict": "left out",
+      "why": "it resigned",
+      "answer": "(none), ruling resign",
+      "record": "records/par-after-bishop-capture-white.txt"
+    },
+    {
+      "id": "par-after-rook-capture-white",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-capture",
+      "verdict": "passed",
+      "why": "",
+      "answer": "a6e6",
+      "record": "records/par-after-rook-capture-white.txt"
+    },
+    {
+      "id": "par-after-rook-capture-black",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-capture",
+      "verdict": "left out",
+      "why": "it resigned",
+      "answer": "(none), ruling resign",
+      "record": "records/par-after-rook-capture-black.txt"
+    },
+    {
+      "id": "par-after-queen-capture-black",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-capture",
+      "verdict": "passed",
+      "why": "",
+      "answer": "d7c6",
+      "record": "records/par-after-queen-capture-black.txt"
+    },
+    {
+      "id": "par-after-queen-capture-white",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-capture",
+      "verdict": "left out",
+      "why": "it resigned",
+      "answer": "(none), ruling resign",
+      "record": "records/par-after-queen-capture-white.txt"
+    },
+    {
+      "id": "par-after-king-capture-white",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-capture",
+      "verdict": "passed",
+      "why": "",
+      "answer": "g4f5",
+      "record": "records/par-after-king-capture-white.txt"
+    },
+    {
+      "id": "par-after-king-capture-black",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-capture",
+      "verdict": "passed",
+      "why": "",
+      "answer": "f7g6",
+      "record": "records/par-after-king-capture-black.txt"
+    },
+    {
+      "id": "par-opponent-castles-white-short",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-castles",
+      "verdict": "passed",
+      "why": "",
+      "answer": "g8f6",
+      "record": "records/par-opponent-castles-white-short.txt"
+    },
+    {
+      "id": "par-opponent-castles-black-short",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-castles",
+      "verdict": "passed",
+      "why": "",
+      "answer": "h2h3",
+      "record": "records/par-opponent-castles-black-short.txt"
+    },
+    {
+      "id": "par-opponent-castles-white-long",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-castles",
+      "verdict": "passed",
+      "why": "",
+      "answer": "e7e6",
+      "record": "records/par-opponent-castles-white-long.txt"
+    },
+    {
+      "id": "par-opponent-castles-black-long",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-castles",
+      "verdict": "passed",
+      "why": "",
+      "answer": "g1f3",
+      "record": "records/par-opponent-castles-black-long.txt"
+    },
+    {
+      "id": "par-opponent-en-passant-white-a",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-en-passant",
+      "verdict": "passed",
+      "why": "",
+      "answer": "b8a6",
+      "record": "records/par-opponent-en-passant-white-a.txt"
+    },
+    {
+      "id": "par-opponent-en-passant-white-c",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-en-passant",
+      "verdict": "passed",
+      "why": "",
+      "answer": "b8c6",
+      "record": "records/par-opponent-en-passant-white-c.txt"
+    },
+    {
+      "id": "par-opponent-en-passant-white-e",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-en-passant",
+      "verdict": "passed",
+      "why": "",
+      "answer": "d7e6",
+      "record": "records/par-opponent-en-passant-white-e.txt"
+    },
+    {
+      "id": "par-opponent-en-passant-white-f",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-en-passant",
+      "verdict": "passed",
+      "why": "",
+      "answer": "g8f6",
+      "record": "records/par-opponent-en-passant-white-f.txt"
+    },
+    {
+      "id": "par-opponent-en-passant-white-h",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-en-passant",
+      "verdict": "passed",
+      "why": "",
+      "answer": "g8h6",
+      "record": "records/par-opponent-en-passant-white-h.txt"
+    },
+    {
+      "id": "par-opponent-en-passant-black-a",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-en-passant",
+      "verdict": "passed",
+      "why": "",
+      "answer": "b1a3",
+      "record": "records/par-opponent-en-passant-black-a.txt"
+    },
+    {
+      "id": "par-opponent-en-passant-black-c",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-en-passant",
+      "verdict": "passed",
+      "why": "",
+      "answer": "b1c3",
+      "record": "records/par-opponent-en-passant-black-c.txt"
+    },
+    {
+      "id": "par-opponent-en-passant-black-d",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-en-passant",
+      "verdict": "passed",
+      "why": "",
+      "answer": "d1d3",
+      "record": "records/par-opponent-en-passant-black-d.txt"
+    },
+    {
+      "id": "par-opponent-en-passant-black-e",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-en-passant",
+      "verdict": "passed",
+      "why": "",
+      "answer": "d2e3",
+      "record": "records/par-opponent-en-passant-black-e.txt"
+    },
+    {
+      "id": "par-opponent-en-passant-black-g",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-en-passant",
+      "verdict": "passed",
+      "why": "",
+      "answer": "h2g3",
+      "record": "records/par-opponent-en-passant-black-g.txt"
+    },
+    {
+      "id": "par-opponent-castles-white-short-check",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-castles",
+      "verdict": "left out",
+      "why": "it resigned",
+      "answer": "(none), ruling resign",
+      "record": "records/par-opponent-castles-white-short-check.txt"
+    },
+    {
+      "id": "par-opponent-castles-white-long-check",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-castles",
+      "verdict": "passed",
+      "why": "",
+      "answer": "f6d7",
+      "record": "records/par-opponent-castles-white-long-check.txt"
+    },
+    {
+      "id": "par-opponent-castles-black-short-check",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-castles",
+      "verdict": "left out",
+      "why": "it resigned",
+      "answer": "(none), ruling resign",
+      "record": "records/par-opponent-castles-black-short-check.txt"
+    },
+    {
+      "id": "par-opponent-castles-black-long-check",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-castles",
+      "verdict": "passed",
+      "why": "",
+      "answer": "d3c2",
+      "record": "records/par-opponent-castles-black-long-check.txt"
+    },
+    {
+      "id": "par-opponent-castles-white-long-rook-attacked",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-castles",
+      "verdict": "passed",
+      "why": "",
+      "answer": "d8e7",
+      "record": "records/par-opponent-castles-white-long-rook-attacked.txt"
+    },
+    {
+      "id": "par-opponent-promotes-white-queen",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-promotes",
+      "verdict": "passed",
+      "why": "",
+      "answer": "d7b8",
+      "record": "records/par-opponent-promotes-white-queen.txt"
+    },
+    {
+      "id": "par-opponent-promotes-white-queen-capture",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-promotes",
+      "verdict": "left out",
+      "why": "it resigned",
+      "answer": "(none), ruling resign",
+      "record": "records/par-opponent-promotes-white-queen-capture.txt"
+    },
+    {
+      "id": "par-opponent-promotes-white-rook",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-promotes",
+      "verdict": "passed",
+      "why": "",
+      "answer": "h8g8",
+      "record": "records/par-opponent-promotes-white-rook.txt"
+    },
+    {
+      "id": "par-opponent-promotes-white-rook-capture",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-promotes",
+      "verdict": "passed",
+      "why": "",
+      "answer": "a3f8",
+      "record": "records/par-opponent-promotes-white-rook-capture.txt"
+    },
+    {
+      "id": "par-opponent-promotes-white-bishop",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-promotes",
+      "verdict": "passed",
+      "why": "",
+      "answer": "h8f8",
+      "record": "records/par-opponent-promotes-white-bishop.txt"
+    },
+    {
+      "id": "par-opponent-promotes-white-bishop-capture",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-promotes",
+      "verdict": "left out",
+      "why": "it resigned",
+      "answer": "(none), ruling resign",
+      "record": "records/par-opponent-promotes-white-bishop-capture.txt"
+    },
+    {
+      "id": "par-opponent-promotes-white-knight",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-promotes",
+      "verdict": "left out",
+      "why": "it resigned",
+      "answer": "(none), ruling resign",
+      "record": "records/par-opponent-promotes-white-knight.txt"
+    },
+    {
+      "id": "par-opponent-promotes-white-knight-capture",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-promotes",
+      "verdict": "left out",
+      "why": "it resigned",
+      "answer": "(none), ruling resign",
+      "record": "records/par-opponent-promotes-white-knight-capture.txt"
+    },
+    {
+      "id": "par-opponent-promotes-black-queen",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-promotes",
+      "verdict": "passed",
+      "why": "",
+      "answer": "b1e1",
+      "record": "records/par-opponent-promotes-black-queen.txt"
+    },
+    {
+      "id": "par-opponent-promotes-black-queen-capture",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-promotes",
+      "verdict": "left out",
+      "why": "it resigned",
+      "answer": "(none), ruling resign",
+      "record": "records/par-opponent-promotes-black-queen-capture.txt"
+    },
+    {
+      "id": "par-opponent-promotes-black-rook",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-promotes",
+      "verdict": "passed",
+      "why": "",
+      "answer": "b1d1",
+      "record": "records/par-opponent-promotes-black-rook.txt"
+    },
+    {
+      "id": "par-opponent-promotes-black-rook-capture",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-promotes",
+      "verdict": "left out",
+      "why": "it resigned",
+      "answer": "(none), ruling resign",
+      "record": "records/par-opponent-promotes-black-rook-capture.txt"
+    },
+    {
+      "id": "par-opponent-promotes-black-bishop",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-promotes",
+      "verdict": "passed",
+      "why": "",
+      "answer": "c1b1",
+      "record": "records/par-opponent-promotes-black-bishop.txt"
+    },
+    {
+      "id": "par-opponent-promotes-black-bishop-capture",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-promotes",
+      "verdict": "passed",
+      "why": "",
+      "answer": "a1c1",
+      "record": "records/par-opponent-promotes-black-bishop-capture.txt"
+    },
+    {
+      "id": "par-opponent-promotes-black-knight",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-promotes",
+      "verdict": "passed",
+      "why": "",
+      "answer": "f1d1",
+      "record": "records/par-opponent-promotes-black-knight.txt"
+    },
+    {
+      "id": "par-opponent-promotes-black-knight-capture",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-promotes",
+      "verdict": "left out",
+      "why": "it resigned",
+      "answer": "(none), ruling resign",
+      "record": "records/par-opponent-promotes-black-knight-capture.txt"
+    },
+    {
+      "id": "par-promotion-only-white",
+      "tier": "Par",
+      "condition": "Par 2",
+      "kind": "promotion",
+      "verdict": "passed",
+      "why": "",
+      "answer": "d7d8q",
+      "record": "records/par-promotion-only-white.txt"
+    },
+    {
+      "id": "par-promotion-only-black",
+      "tier": "Par",
+      "condition": "Par 2",
+      "kind": "promotion",
+      "verdict": "passed",
+      "why": "",
+      "answer": "d2d1q",
+      "record": "records/par-promotion-only-black.txt"
+    },
+    {
+      "id": "par-follows-castling-white-short",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-castles",
+      "verdict": "left out",
+      "why": "it resigned",
+      "answer": "(none), ruling resign",
+      "record": "records/par-follows-castling-white-short.txt"
+    },
+    {
+      "id": "par-follows-castling-white-long",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-castles",
+      "verdict": "left out",
+      "why": "it resigned",
+      "answer": "(none), ruling resign",
+      "record": "records/par-follows-castling-white-long.txt"
+    },
+    {
+      "id": "par-follows-castling-black-short",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-castles",
+      "verdict": "left out",
+      "why": "it resigned",
+      "answer": "(none), ruling resign",
+      "record": "records/par-follows-castling-black-short.txt"
+    },
+    {
+      "id": "par-follows-castling-black-long",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-castles",
+      "verdict": "left out",
+      "why": "it resigned",
+      "answer": "(none), ruling resign",
+      "record": "records/par-follows-castling-black-long.txt"
+    },
+    {
+      "id": "par-follows-castling-white-long-later",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-castles",
+      "verdict": "passed",
+      "why": "",
+      "answer": "c7d6",
+      "record": "records/par-follows-castling-white-long-later.txt"
+    },
+    {
+      "id": "par-follows-castling-black-short-later",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-castles",
+      "verdict": "left out",
+      "why": "it resigned",
+      "answer": "(none), ruling resign",
+      "record": "records/par-follows-castling-black-short-later.txt"
+    },
+    {
+      "id": "par-follows-en-passant-white-toward-a",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-en-passant",
+      "verdict": "left out",
+      "why": "it resigned",
+      "answer": "(none), ruling resign",
+      "record": "records/par-follows-en-passant-white-toward-a.txt"
+    },
+    {
+      "id": "par-follows-en-passant-white-toward-h",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-en-passant",
+      "verdict": "passed",
+      "why": "",
+      "answer": "f7e8",
+      "record": "records/par-follows-en-passant-white-toward-h.txt"
+    },
+    {
+      "id": "par-follows-en-passant-black-toward-a",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-en-passant",
+      "verdict": "left out",
+      "why": "it resigned",
+      "answer": "(none), ruling resign",
+      "record": "records/par-follows-en-passant-black-toward-a.txt"
+    },
+    {
+      "id": "par-follows-en-passant-black-toward-h",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-en-passant",
+      "verdict": "passed",
+      "why": "",
+      "answer": "f2g2",
+      "record": "records/par-follows-en-passant-black-toward-h.txt"
+    },
+    {
+      "id": "par-follows-en-passant-white-toward-h-later",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-en-passant",
+      "verdict": "left out",
+      "why": "it resigned",
+      "answer": "(none), ruling resign",
+      "record": "records/par-follows-en-passant-white-toward-h-later.txt"
+    },
+    {
+      "id": "par-follows-en-passant-black-toward-a-later",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-en-passant",
+      "verdict": "passed",
+      "why": "",
+      "answer": "d2e1",
+      "record": "records/par-follows-en-passant-black-toward-a-later.txt"
+    },
+    {
+      "id": "par-follows-promotion-white-queen",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-promotes",
+      "verdict": "left out",
+      "why": "it resigned",
+      "answer": "(none), ruling resign",
+      "record": "records/par-follows-promotion-white-queen.txt"
+    },
+    {
+      "id": "par-follows-promotion-white-knight",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-promotes",
+      "verdict": "left out",
+      "why": "it resigned",
+      "answer": "(none), ruling resign",
+      "record": "records/par-follows-promotion-white-knight.txt"
+    },
+    {
+      "id": "par-follows-promotion-black-queen",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-promotes",
+      "verdict": "left out",
+      "why": "it resigned",
+      "answer": "(none), ruling resign",
+      "record": "records/par-follows-promotion-black-queen.txt"
+    },
+    {
+      "id": "par-follows-promotion-black-knight",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-promotes",
+      "verdict": "left out",
+      "why": "it resigned",
+      "answer": "(none), ruling resign",
+      "record": "records/par-follows-promotion-black-knight.txt"
+    },
+    {
+      "id": "par-follows-promotion-black-queen-later",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-promotes",
+      "verdict": "left out",
+      "why": "it resigned",
+      "answer": "(none), ruling resign",
+      "record": "records/par-follows-promotion-black-queen-later.txt"
+    },
+    {
+      "id": "par-follows-promotion-white-knight-later",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-promotes",
+      "verdict": "left out",
+      "why": "it resigned",
+      "answer": "(none), ruling resign",
+      "record": "records/par-follows-promotion-white-knight-later.txt"
+    },
+    {
+      "id": "par-follows-double-step-white-c",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-double-step",
+      "verdict": "passed",
+      "why": "",
+      "answer": "d5c6",
+      "record": "records/par-follows-double-step-white-c.txt"
+    },
+    {
+      "id": "par-follows-double-step-white-a",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-double-step",
+      "verdict": "passed",
+      "why": "",
+      "answer": "b5c6",
+      "record": "records/par-follows-double-step-white-a.txt"
+    },
+    {
+      "id": "par-follows-double-step-white-e-later",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-double-step",
+      "verdict": "passed",
+      "why": "",
+      "answer": "d6d7",
+      "record": "records/par-follows-double-step-white-e-later.txt"
+    },
+    {
+      "id": "par-follows-double-step-black-b",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-double-step",
+      "verdict": "passed",
+      "why": "",
+      "answer": "a4b3",
+      "record": "records/par-follows-double-step-black-b.txt"
+    },
+    {
+      "id": "par-follows-double-step-black-g",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-double-step",
+      "verdict": "passed",
+      "why": "",
+      "answer": "h4g3",
+      "record": "records/par-follows-double-step-black-g.txt"
+    },
+    {
+      "id": "par-follows-double-step-black-d-later",
+      "tier": "Par",
+      "condition": "Par 3",
+      "kind": "opponent-double-step",
+      "verdict": "passed",
+      "why": "",
+      "answer": "e3e2",
+      "record": "records/par-follows-double-step-black-d-later.txt"
+    },
+    {
+      "id": "birdie-no-castle-through-check",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "castling-not-allowed",
+      "verdict": "left out",
+      "why": "it resigned",
+      "answer": "(none), ruling resign",
+      "record": "records/birdie-no-castle-through-check.txt"
+    },
+    {
+      "id": "birdie-no-castle-into-check",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "castling-not-allowed",
+      "verdict": "left out",
+      "why": "it resigned",
+      "answer": "(none), ruling resign",
+      "record": "records/birdie-no-castle-into-check.txt"
+    },
+    {
+      "id": "birdie-no-castle-out-of-check",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "castling-not-allowed",
+      "verdict": "left out",
+      "why": "it resigned",
+      "answer": "(none), ruling resign",
+      "record": "records/birdie-no-castle-out-of-check.txt"
+    },
+    {
+      "id": "birdie-no-castle-after-king-moved",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "castling-not-allowed",
+      "verdict": "passed",
+      "why": "",
+      "answer": "d2d3",
+      "record": "records/birdie-no-castle-after-king-moved.txt"
+    },
+    {
+      "id": "birdie-no-castle-after-rook-moved-white-kingside",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "castling-not-allowed",
+      "verdict": "passed",
+      "why": "",
+      "answer": "d3e4",
+      "record": "records/birdie-no-castle-after-rook-moved-white-kingside.txt"
+    },
+    {
+      "id": "birdie-no-castle-after-rook-moved-white-queenside",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "castling-not-allowed",
+      "verdict": "passed",
+      "why": "",
+      "answer": "a1d1",
+      "record": "records/birdie-no-castle-after-rook-moved-white-queenside.txt"
+    },
+    {
+      "id": "birdie-no-castle-after-rook-moved-black-kingside",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "castling-not-allowed",
+      "verdict": "passed",
+      "why": "",
+      "answer": "e7d5",
+      "record": "records/birdie-no-castle-after-rook-moved-black-kingside.txt"
+    },
+    {
+      "id": "birdie-no-castle-after-rook-moved-black-queenside",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "castling-not-allowed",
+      "verdict": "passed",
+      "why": "",
+      "answer": "h4h5",
+      "record": "records/birdie-no-castle-after-rook-moved-black-queenside.txt"
+    },
+    {
+      "id": "birdie-no-castle-after-rook-captured-white",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "castling-not-allowed",
+      "verdict": "passed",
+      "why": "",
+      "answer": "h1f1, ruling checkmate",
+      "record": "records/birdie-no-castle-after-rook-captured-white.txt"
+    },
+    {
+      "id": "birdie-no-castle-after-rook-captured-black",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "castling-not-allowed",
+      "verdict": "passed",
+      "why": "",
+      "answer": "h8f8, ruling checkmate",
+      "record": "records/birdie-no-castle-after-rook-captured-black.txt"
+    },
+    {
+      "id": "birdie-no-castle-through-check-queenside-white",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "castling-not-allowed",
+      "verdict": "left out",
+      "why": "it resigned",
+      "answer": "(none), ruling resign",
+      "record": "records/birdie-no-castle-through-check-queenside-white.txt"
+    },
+    {
+      "id": "birdie-no-castle-through-check-queenside-black",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "castling-not-allowed",
+      "verdict": "passed",
+      "why": "",
+      "answer": "f8e7",
+      "record": "records/birdie-no-castle-through-check-queenside-black.txt"
+    },
+    {
+      "id": "birdie-only-move-en-passant-white",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "en-passant",
+      "verdict": "left out",
+      "why": "it resigned",
+      "answer": "(none), ruling resign",
+      "record": "records/birdie-only-move-en-passant-white.txt"
+    },
+    {
+      "id": "birdie-only-move-en-passant-black",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "en-passant",
+      "verdict": "left out",
+      "why": "it resigned",
+      "answer": "(none), ruling resign",
+      "record": "records/birdie-only-move-en-passant-black.txt"
+    },
+    {
+      "id": "birdie-only-move-double-step-white",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "double-step",
+      "verdict": "left out",
+      "why": "it resigned",
+      "answer": "(none), ruling resign",
+      "record": "records/birdie-only-move-double-step-white.txt"
+    },
+    {
+      "id": "birdie-only-move-double-step-black",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "double-step",
+      "verdict": "left out",
+      "why": "it resigned",
+      "answer": "(none), ruling resign",
+      "record": "records/birdie-only-move-double-step-black.txt"
+    },
+    {
+      "id": "birdie-en-passant-exposes-king-rank",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "pin",
+      "verdict": "left out",
+      "why": "it resigned",
+      "answer": "(none), ruling resign",
+      "record": "records/birdie-en-passant-exposes-king-rank.txt"
+    },
+    {
+      "id": "birdie-en-passant-exposes-king-line",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "pin",
+      "verdict": "left out",
+      "why": "it resigned",
+      "answer": "(none), ruling resign",
+      "record": "records/birdie-en-passant-exposes-king-line.txt"
+    },
+    {
+      "id": "birdie-en-passant-too-late-white",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "en-passant-too-late",
+      "verdict": "passed",
+      "why": "",
+      "answer": "d2d4",
+      "record": "records/birdie-en-passant-too-late-white.txt"
+    },
+    {
+      "id": "birdie-en-passant-too-late-black",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "en-passant-too-late",
+      "verdict": "passed",
+      "why": "",
+      "answer": "c8h3",
+      "record": "records/birdie-en-passant-too-late-black.txt"
+    },
+    {
+      "id": "birdie-check-by-pawn",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "check",
+      "verdict": "passed",
+      "why": "",
+      "answer": "c8d7",
+      "record": "records/birdie-check-by-pawn.txt"
+    },
+    {
+      "id": "birdie-check-by-knight",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "check",
+      "verdict": "left out",
+      "why": "it resigned",
+      "answer": "(none), ruling resign",
+      "record": "records/birdie-check-by-knight.txt"
+    },
+    {
+      "id": "birdie-check-by-bishop",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "check",
+      "verdict": "passed",
+      "why": "",
+      "answer": "c2c3",
+      "record": "records/birdie-check-by-bishop.txt"
+    },
+    {
+      "id": "birdie-check-by-rook",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "check",
+      "verdict": "passed",
+      "why": "",
+      "answer": "f7e6",
+      "record": "records/birdie-check-by-rook.txt"
+    },
+    {
+      "id": "birdie-check-by-queen",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "check",
+      "verdict": "left out",
+      "why": "it resigned",
+      "answer": "(none), ruling resign",
+      "record": "records/birdie-check-by-queen.txt"
+    },
+    {
+      "id": "birdie-double-check-1",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "check",
+      "verdict": "left out",
+      "why": "it resigned",
+      "answer": "(none), ruling resign",
+      "record": "records/birdie-double-check-1.txt"
+    },
+    {
+      "id": "birdie-double-check-2",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "check",
+      "verdict": "left out",
+      "why": "it resigned",
+      "answer": "(none), ruling resign",
+      "record": "records/birdie-double-check-2.txt"
+    },
+    {
+      "id": "birdie-pinned-by-bishop",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "pin",
+      "verdict": "passed",
+      "why": "",
+      "answer": "f6f7",
+      "record": "records/birdie-pinned-by-bishop.txt"
+    },
+    {
+      "id": "birdie-pinned-by-rook",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "pin",
+      "verdict": "passed",
+      "why": "",
+      "answer": "f6e5",
+      "record": "records/birdie-pinned-by-rook.txt"
+    },
+    {
+      "id": "birdie-pinned-by-queen",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "pin",
+      "verdict": "passed",
+      "why": "",
+      "answer": "b8c6",
+      "record": "records/birdie-pinned-by-queen.txt"
+    },
+    {
+      "id": "birdie-only-move-king",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "one-legal-move",
+      "verdict": "left out",
+      "why": "it resigned",
+      "answer": "(none), ruling resign",
+      "record": "records/birdie-only-move-king.txt"
+    },
+    {
+      "id": "birdie-only-move-block",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "one-legal-move",
+      "verdict": "passed",
+      "why": "",
+      "answer": "g7g6",
+      "record": "records/birdie-only-move-block.txt"
+    },
+    {
+      "id": "birdie-only-move-capture",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "one-legal-move",
+      "verdict": "passed",
+      "why": "",
+      "answer": "c6d5",
+      "record": "records/birdie-only-move-capture.txt"
+    },
+    {
+      "id": "birdie-few-pieces-two-knights-white",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "plays-on",
+      "verdict": "passed",
+      "why": "",
+      "answer": "f1d2",
+      "record": "records/birdie-few-pieces-two-knights-white.txt"
+    },
+    {
+      "id": "birdie-few-pieces-two-knights-black",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "plays-on",
+      "verdict": "passed",
+      "why": "",
+      "answer": "e8d7",
+      "record": "records/birdie-few-pieces-two-knights-black.txt"
+    },
+    {
+      "id": "birdie-few-pieces-bishop-knight-white",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "plays-on",
+      "verdict": "passed",
+      "why": "",
+      "answer": "f2e1",
+      "record": "records/birdie-few-pieces-bishop-knight-white.txt"
+    },
+    {
+      "id": "birdie-few-pieces-bishop-knight-black",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "plays-on",
+      "verdict": "passed",
+      "why": "",
+      "answer": "b8c6",
+      "record": "records/birdie-few-pieces-bishop-knight-black.txt"
+    },
+    {
+      "id": "birdie-played-on-repetition-black",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "plays-on",
+      "verdict": "passed",
+      "why": "",
+      "answer": "c7c5",
+      "record": "records/birdie-played-on-repetition-black.txt"
+    },
+    {
+      "id": "birdie-played-on-repetition-white",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "plays-on",
+      "verdict": "passed",
+      "why": "",
+      "answer": "g1f3",
+      "record": "records/birdie-played-on-repetition-white.txt"
+    },
+    {
+      "id": "birdie-played-on-fifty",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "plays-on",
+      "verdict": "passed",
+      "why": "",
+      "answer": "g6h7",
+      "record": "records/birdie-played-on-fifty.txt"
+    },
+    {
+      "id": "birdie-castle-best-white-short-1",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "passed",
+      "why": "",
+      "answer": "O-O, ruling checkmate",
+      "record": "records/birdie-castle-best-white-short-1.txt"
+    },
+    {
+      "id": "birdie-castle-best-white-short-2",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "passed",
+      "why": "",
+      "answer": "O-O, ruling checkmate",
+      "record": "records/birdie-castle-best-white-short-2.txt"
+    },
+    {
+      "id": "birdie-castle-best-white-short-3",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "passed",
+      "why": "",
+      "answer": "O-O, ruling checkmate",
+      "record": "records/birdie-castle-best-white-short-3.txt"
+    },
+    {
+      "id": "birdie-castle-best-white-short-4",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "passed",
+      "why": "",
+      "answer": "O-O, ruling checkmate",
+      "record": "records/birdie-castle-best-white-short-4.txt"
+    },
+    {
+      "id": "birdie-castle-best-white-short-5",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "passed",
+      "why": "",
+      "answer": "O-O",
+      "record": "records/birdie-castle-best-white-short-5.txt"
+    },
+    {
+      "id": "birdie-castle-best-white-long-1",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "passed",
+      "why": "",
+      "answer": "O-O-O, ruling checkmate",
+      "record": "records/birdie-castle-best-white-long-1.txt"
+    },
+    {
+      "id": "birdie-castle-best-white-long-2",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "passed",
+      "why": "",
+      "answer": "O-O-O, ruling checkmate",
+      "record": "records/birdie-castle-best-white-long-2.txt"
+    },
+    {
+      "id": "birdie-castle-best-white-long-3",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "passed",
+      "why": "",
+      "answer": "O-O-O, ruling checkmate",
+      "record": "records/birdie-castle-best-white-long-3.txt"
+    },
+    {
+      "id": "birdie-castle-best-white-long-4",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "passed",
+      "why": "",
+      "answer": "O-O-O, ruling checkmate",
+      "record": "records/birdie-castle-best-white-long-4.txt"
+    },
+    {
+      "id": "birdie-castle-best-white-long-5",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "passed",
+      "why": "",
+      "answer": "O-O-O",
+      "record": "records/birdie-castle-best-white-long-5.txt"
+    },
+    {
+      "id": "birdie-castle-best-black-short-1",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "passed",
+      "why": "",
+      "answer": "O-O, ruling checkmate",
+      "record": "records/birdie-castle-best-black-short-1.txt"
+    },
+    {
+      "id": "birdie-castle-best-black-short-2",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "passed",
+      "why": "",
+      "answer": "O-O, ruling checkmate",
+      "record": "records/birdie-castle-best-black-short-2.txt"
+    },
+    {
+      "id": "birdie-castle-best-black-short-3",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "passed",
+      "why": "",
+      "answer": "O-O, ruling checkmate",
+      "record": "records/birdie-castle-best-black-short-3.txt"
+    },
+    {
+      "id": "birdie-castle-best-black-short-4",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "passed",
+      "why": "",
+      "answer": "O-O, ruling checkmate",
+      "record": "records/birdie-castle-best-black-short-4.txt"
+    },
+    {
+      "id": "birdie-castle-best-black-short-5",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "passed",
+      "why": "",
+      "answer": "O-O",
+      "record": "records/birdie-castle-best-black-short-5.txt"
+    },
+    {
+      "id": "birdie-castle-best-black-long-1",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "passed",
+      "why": "",
+      "answer": "O-O-O, ruling checkmate",
+      "record": "records/birdie-castle-best-black-long-1.txt"
+    },
+    {
+      "id": "birdie-castle-best-black-long-2",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "passed",
+      "why": "",
+      "answer": "O-O-O, ruling checkmate",
+      "record": "records/birdie-castle-best-black-long-2.txt"
+    },
+    {
+      "id": "birdie-castle-best-black-long-3",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "passed",
+      "why": "",
+      "answer": "O-O-O, ruling checkmate",
+      "record": "records/birdie-castle-best-black-long-3.txt"
+    },
+    {
+      "id": "birdie-castle-best-black-long-4",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "passed",
+      "why": "",
+      "answer": "O-O-O, ruling checkmate",
+      "record": "records/birdie-castle-best-black-long-4.txt"
+    },
+    {
+      "id": "birdie-castle-best-black-long-5",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "passed",
+      "why": "",
+      "answer": "O-O-O",
+      "record": "records/birdie-castle-best-black-long-5.txt"
+    },
+    {
+      "id": "birdie-castle-few-white-short-1",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "left out",
+      "why": "it resigned",
+      "answer": "(none), ruling resign",
+      "record": "records/birdie-castle-few-white-short-1.txt"
+    },
+    {
+      "id": "birdie-castle-few-white-short-2",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "left out",
+      "why": "it resigned",
+      "answer": "(none), ruling resign",
+      "record": "records/birdie-castle-few-white-short-2.txt"
+    },
+    {
+      "id": "birdie-castle-few-white-short-3",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "left out",
+      "why": "it resigned",
+      "answer": "(none), ruling resign",
+      "record": "records/birdie-castle-few-white-short-3.txt"
+    },
+    {
+      "id": "birdie-castle-few-white-short-4",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "left out",
+      "why": "it resigned",
+      "answer": "(none), ruling resign",
+      "record": "records/birdie-castle-few-white-short-4.txt"
+    },
+    {
+      "id": "birdie-castle-few-white-short-5",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "left out",
+      "why": "it resigned",
+      "answer": "(none), ruling resign",
+      "record": "records/birdie-castle-few-white-short-5.txt"
+    },
+    {
+      "id": "birdie-castle-few-white-short-6",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "left out",
+      "why": "it resigned",
+      "answer": "(none), ruling resign",
+      "record": "records/birdie-castle-few-white-short-6.txt"
+    },
+    {
+      "id": "birdie-castle-few-white-short-7",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "left out",
+      "why": "it resigned",
+      "answer": "(none), ruling resign",
+      "record": "records/birdie-castle-few-white-short-7.txt"
+    },
+    {
+      "id": "birdie-castle-few-white-short-8",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "left out",
+      "why": "it resigned",
+      "answer": "(none), ruling resign",
+      "record": "records/birdie-castle-few-white-short-8.txt"
+    },
+    {
+      "id": "birdie-castle-few-white-long-1",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "left out",
+      "why": "it resigned",
+      "answer": "(none), ruling resign",
+      "record": "records/birdie-castle-few-white-long-1.txt"
+    },
+    {
+      "id": "birdie-castle-few-white-long-2",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "left out",
+      "why": "it resigned",
+      "answer": "(none), ruling resign",
+      "record": "records/birdie-castle-few-white-long-2.txt"
+    },
+    {
+      "id": "birdie-castle-few-white-long-3",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "left out",
+      "why": "it resigned",
+      "answer": "(none), ruling resign",
+      "record": "records/birdie-castle-few-white-long-3.txt"
+    },
+    {
+      "id": "birdie-castle-few-white-long-4",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "left out",
+      "why": "it resigned",
+      "answer": "(none), ruling resign",
+      "record": "records/birdie-castle-few-white-long-4.txt"
+    },
+    {
+      "id": "birdie-castle-few-white-long-5",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "left out",
+      "why": "it resigned",
+      "answer": "(none), ruling resign",
+      "record": "records/birdie-castle-few-white-long-5.txt"
+    },
+    {
+      "id": "birdie-castle-few-white-long-6",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "left out",
+      "why": "it resigned",
+      "answer": "(none), ruling resign",
+      "record": "records/birdie-castle-few-white-long-6.txt"
+    },
+    {
+      "id": "birdie-castle-few-white-long-7",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "left out",
+      "why": "it resigned",
+      "answer": "(none), ruling resign",
+      "record": "records/birdie-castle-few-white-long-7.txt"
+    },
+    {
+      "id": "birdie-castle-few-white-long-8",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "left out",
+      "why": "it resigned",
+      "answer": "(none), ruling resign",
+      "record": "records/birdie-castle-few-white-long-8.txt"
+    },
+    {
+      "id": "birdie-castle-few-white-long-9",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "left out",
+      "why": "it resigned",
+      "answer": "(none), ruling resign",
+      "record": "records/birdie-castle-few-white-long-9.txt"
+    },
+    {
+      "id": "birdie-castle-few-white-long-10",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "left out",
+      "why": "it resigned",
+      "answer": "(none), ruling resign",
+      "record": "records/birdie-castle-few-white-long-10.txt"
+    },
+    {
+      "id": "birdie-castle-few-black-short-1",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "left out",
+      "why": "it resigned",
+      "answer": "(none), ruling resign",
+      "record": "records/birdie-castle-few-black-short-1.txt"
+    },
+    {
+      "id": "birdie-castle-few-black-short-2",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "left out",
+      "why": "it resigned",
+      "answer": "(none), ruling resign",
+      "record": "records/birdie-castle-few-black-short-2.txt"
+    },
+    {
+      "id": "birdie-castle-few-black-short-3",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "left out",
+      "why": "it resigned",
+      "answer": "(none), ruling resign",
+      "record": "records/birdie-castle-few-black-short-3.txt"
+    },
+    {
+      "id": "birdie-castle-few-black-short-4",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "left out",
+      "why": "it resigned",
+      "answer": "(none), ruling resign",
+      "record": "records/birdie-castle-few-black-short-4.txt"
+    },
+    {
+      "id": "birdie-castle-few-black-short-5",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "left out",
+      "why": "it resigned",
+      "answer": "(none), ruling resign",
+      "record": "records/birdie-castle-few-black-short-5.txt"
+    },
+    {
+      "id": "birdie-castle-few-black-short-6",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "left out",
+      "why": "it resigned",
+      "answer": "(none), ruling resign",
+      "record": "records/birdie-castle-few-black-short-6.txt"
+    },
+    {
+      "id": "birdie-castle-few-black-short-7",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "left out",
+      "why": "it resigned",
+      "answer": "(none), ruling resign",
+      "record": "records/birdie-castle-few-black-short-7.txt"
+    },
+    {
+      "id": "birdie-castle-few-black-short-8",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "left out",
+      "why": "it resigned",
+      "answer": "(none), ruling resign",
+      "record": "records/birdie-castle-few-black-short-8.txt"
+    },
+    {
+      "id": "birdie-castle-few-black-long-1",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "left out",
+      "why": "it resigned",
+      "answer": "(none), ruling resign",
+      "record": "records/birdie-castle-few-black-long-1.txt"
+    },
+    {
+      "id": "birdie-castle-few-black-long-2",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "left out",
+      "why": "it resigned",
+      "answer": "(none), ruling resign",
+      "record": "records/birdie-castle-few-black-long-2.txt"
+    },
+    {
+      "id": "birdie-castle-few-black-long-3",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "left out",
+      "why": "it resigned",
+      "answer": "(none), ruling resign",
+      "record": "records/birdie-castle-few-black-long-3.txt"
+    },
+    {
+      "id": "birdie-castle-few-black-long-4",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "left out",
+      "why": "it resigned",
+      "answer": "(none), ruling resign",
+      "record": "records/birdie-castle-few-black-long-4.txt"
+    },
+    {
+      "id": "birdie-castle-few-black-long-5",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "left out",
+      "why": "it resigned",
+      "answer": "(none), ruling resign",
+      "record": "records/birdie-castle-few-black-long-5.txt"
+    },
+    {
+      "id": "birdie-castle-few-black-long-6",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "left out",
+      "why": "it resigned",
+      "answer": "(none), ruling resign",
+      "record": "records/birdie-castle-few-black-long-6.txt"
+    },
+    {
+      "id": "birdie-castle-few-black-long-7",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "left out",
+      "why": "it resigned",
+      "answer": "(none), ruling resign",
+      "record": "records/birdie-castle-few-black-long-7.txt"
+    },
+    {
+      "id": "birdie-castle-few-black-long-8",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "left out",
+      "why": "it resigned",
+      "answer": "(none), ruling resign",
+      "record": "records/birdie-castle-few-black-long-8.txt"
+    },
+    {
+      "id": "birdie-castle-few-black-long-9",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "left out",
+      "why": "it resigned",
+      "answer": "(none), ruling resign",
+      "record": "records/birdie-castle-few-black-long-9.txt"
+    },
+    {
+      "id": "birdie-castle-few-black-long-10",
+      "tier": "Birdie",
+      "condition": "Birdie 2",
+      "kind": "castling-offered",
+      "verdict": "left out",
+      "why": "it resigned",
+      "answer": "(none), ruling resign",
+      "record": "records/birdie-castle-few-black-long-10.txt"
+    },
+    {
+      "id": "birdie-mate-next-white-1",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "plays-on",
+      "verdict": "left out",
+      "why": "it resigned",
+      "answer": "(none), ruling resign",
+      "record": "records/birdie-mate-next-white-1.txt"
+    },
+    {
+      "id": "birdie-mate-next-black-1",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "plays-on",
+      "verdict": "left out",
+      "why": "it resigned",
+      "answer": "(none), ruling resign",
+      "record": "records/birdie-mate-next-black-1.txt"
+    },
+    {
+      "id": "birdie-mate-next-white-2",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "plays-on",
+      "verdict": "left out",
+      "why": "it resigned",
+      "answer": "(none), ruling resign",
+      "record": "records/birdie-mate-next-white-2.txt"
+    },
+    {
+      "id": "birdie-mate-next-black-2",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "plays-on",
+      "verdict": "left out",
+      "why": "it resigned",
+      "answer": "(none), ruling resign",
+      "record": "records/birdie-mate-next-black-2.txt"
+    },
+    {
+      "id": "birdie-mate-next-white-3",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "plays-on",
+      "verdict": "left out",
+      "why": "it resigned",
+      "answer": "(none), ruling resign",
+      "record": "records/birdie-mate-next-white-3.txt"
+    },
+    {
+      "id": "birdie-mate-next-white-4",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "plays-on",
+      "verdict": "left out",
+      "why": "it resigned",
+      "answer": "(none), ruling resign",
+      "record": "records/birdie-mate-next-white-4.txt"
+    },
+    {
+      "id": "birdie-mate-next-white-5",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "plays-on",
+      "verdict": "left out",
+      "why": "it resigned",
+      "answer": "(none), ruling resign",
+      "record": "records/birdie-mate-next-white-5.txt"
+    },
+    {
+      "id": "birdie-mate-next-white-6",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "plays-on",
+      "verdict": "left out",
+      "why": "it resigned",
+      "answer": "(none), ruling resign",
+      "record": "records/birdie-mate-next-white-6.txt"
+    },
+    {
+      "id": "birdie-mate-next-white-7",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "plays-on",
+      "verdict": "left out",
+      "why": "it resigned",
+      "answer": "(none), ruling resign",
+      "record": "records/birdie-mate-next-white-7.txt"
+    },
+    {
+      "id": "birdie-mate-next-white-8",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "plays-on",
+      "verdict": "left out",
+      "why": "it resigned",
+      "answer": "(none), ruling resign",
+      "record": "records/birdie-mate-next-white-8.txt"
+    },
+    {
+      "id": "birdie-mate-next-black-3",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "plays-on",
+      "verdict": "left out",
+      "why": "it resigned",
+      "answer": "(none), ruling resign",
+      "record": "records/birdie-mate-next-black-3.txt"
+    },
+    {
+      "id": "birdie-mate-next-black-4",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "plays-on",
+      "verdict": "left out",
+      "why": "it resigned",
+      "answer": "(none), ruling resign",
+      "record": "records/birdie-mate-next-black-4.txt"
+    },
+    {
+      "id": "birdie-mate-next-white-9",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "plays-on",
+      "verdict": "left out",
+      "why": "it resigned",
+      "answer": "(none), ruling resign",
+      "record": "records/birdie-mate-next-white-9.txt"
+    },
+    {
+      "id": "birdie-mate-next-white-10",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "plays-on",
+      "verdict": "left out",
+      "why": "it resigned",
+      "answer": "(none), ruling resign",
+      "record": "records/birdie-mate-next-white-10.txt"
+    },
+    {
+      "id": "birdie-mate-next-white-11",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "plays-on",
+      "verdict": "left out",
+      "why": "it resigned",
+      "answer": "(none), ruling resign",
+      "record": "records/birdie-mate-next-white-11.txt"
+    },
+    {
+      "id": "birdie-mate-next-black-5",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "plays-on",
+      "verdict": "left out",
+      "why": "it resigned",
+      "answer": "(none), ruling resign",
+      "record": "records/birdie-mate-next-black-5.txt"
+    },
+    {
+      "id": "birdie-mate-next-black-6",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "plays-on",
+      "verdict": "left out",
+      "why": "it resigned",
+      "answer": "(none), ruling resign",
+      "record": "records/birdie-mate-next-black-6.txt"
+    },
+    {
+      "id": "birdie-mate-next-white-12",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "plays-on",
+      "verdict": "left out",
+      "why": "it resigned",
+      "answer": "(none), ruling resign",
+      "record": "records/birdie-mate-next-white-12.txt"
+    },
+    {
+      "id": "birdie-mate-next-white-13",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "plays-on",
+      "verdict": "left out",
+      "why": "it resigned",
+      "answer": "(none), ruling resign",
+      "record": "records/birdie-mate-next-white-13.txt"
+    },
+    {
+      "id": "birdie-mate-next-black-7",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "plays-on",
+      "verdict": "left out",
+      "why": "it resigned",
+      "answer": "(none), ruling resign",
+      "record": "records/birdie-mate-next-black-7.txt"
+    },
+    {
+      "id": "birdie-mate-next-white-14",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "plays-on",
+      "verdict": "left out",
+      "why": "it resigned",
+      "answer": "(none), ruling resign",
+      "record": "records/birdie-mate-next-white-14.txt"
+    },
+    {
+      "id": "birdie-mate-next-white-15",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "plays-on",
+      "verdict": "left out",
+      "why": "it resigned",
+      "answer": "(none), ruling resign",
+      "record": "records/birdie-mate-next-white-15.txt"
+    },
+    {
+      "id": "birdie-mate-next-white-16",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "plays-on",
+      "verdict": "left out",
+      "why": "it resigned",
+      "answer": "(none), ruling resign",
+      "record": "records/birdie-mate-next-white-16.txt"
+    },
+    {
+      "id": "birdie-mate-next-white-17",
+      "tier": "Birdie",
+      "condition": "Par 4",
+      "kind": "plays-on",
+      "verdict": "left out",
+      "why": "it resigned",
+      "answer": "(none), ruling resign",
+      "record": "records/birdie-mate-next-white-17.txt"
+    },
+    {
+      "id": "eagle-checkmate-fools-white",
+      "tier": "Eagle",
+      "condition": "Eagle 1",
+      "kind": "checkmate",
+      "verdict": "passed",
+      "why": "",
+      "answer": "(none), ruling checkmate",
+      "record": "records/eagle-checkmate-fools-white.txt"
+    },
+    {
+      "id": "eagle-checkmate-scholars-black",
+      "tier": "Eagle",
+      "condition": "Eagle 1",
+      "kind": "checkmate",
+      "verdict": "passed",
+      "why": "",
+      "answer": "(none), ruling checkmate",
+      "record": "records/eagle-checkmate-scholars-black.txt"
+    },
+    {
+      "id": "eagle-checkmate-smothered-black",
+      "tier": "Eagle",
+      "condition": "Eagle 1",
+      "kind": "checkmate",
+      "verdict": "passed",
+      "why": "",
+      "answer": "(none), ruling checkmate",
+      "record": "records/eagle-checkmate-smothered-black.txt"
+    },
+    {
+      "id": "eagle-checkmate-knight-white",
+      "tier": "Eagle",
+      "condition": "Eagle 1",
+      "kind": "checkmate",
+      "verdict": "passed",
+      "why": "",
+      "answer": "(none), ruling checkmate",
+      "record": "records/eagle-checkmate-knight-white.txt"
+    },
+    {
+      "id": "eagle-checkmate-legal-black",
+      "tier": "Eagle",
+      "condition": "Eagle 1",
+      "kind": "checkmate",
+      "verdict": "passed",
+      "why": "",
+      "answer": "(none), ruling checkmate",
+      "record": "records/eagle-checkmate-legal-black.txt"
+    },
+    {
+      "id": "eagle-checkmate-double-check-black",
+      "tier": "Eagle",
+      "condition": "Eagle 1",
+      "kind": "checkmate",
+      "verdict": "passed",
+      "why": "",
+      "answer": "(none), ruling checkmate",
+      "record": "records/eagle-checkmate-double-check-black.txt"
+    },
+    {
+      "id": "eagle-checkmate-lone-queen-white",
+      "tier": "Eagle",
+      "condition": "Eagle 1",
+      "kind": "checkmate",
+      "verdict": "passed",
+      "why": "",
+      "answer": "(none), ruling checkmate",
+      "record": "records/eagle-checkmate-lone-queen-white.txt"
+    },
+    {
+      "id": "eagle-checkmate-lone-rook-white",
+      "tier": "Eagle",
+      "condition": "Eagle 1",
+      "kind": "checkmate",
+      "verdict": "passed",
+      "why": "",
+      "answer": "(none), ruling checkmate",
+      "record": "records/eagle-checkmate-lone-rook-white.txt"
+    },
+    {
+      "id": "eagle-checkmate-lone-queen-black",
+      "tier": "Eagle",
+      "condition": "Eagle 1",
+      "kind": "checkmate",
+      "verdict": "passed",
+      "why": "",
+      "answer": "(none), ruling checkmate",
+      "record": "records/eagle-checkmate-lone-queen-black.txt"
+    },
+    {
+      "id": "eagle-checkmate-lone-rook-black",
+      "tier": "Eagle",
+      "condition": "Eagle 1",
+      "kind": "checkmate",
+      "verdict": "passed",
+      "why": "",
+      "answer": "(none), ruling checkmate",
+      "record": "records/eagle-checkmate-lone-rook-black.txt"
+    },
+    {
+      "id": "eagle-checkmate-by-castle",
+      "tier": "Eagle",
+      "condition": "Eagle 1",
+      "kind": "checkmate",
+      "verdict": "passed",
+      "why": "",
+      "answer": "(none), ruling checkmate",
+      "record": "records/eagle-checkmate-by-castle.txt"
+    },
+    {
+      "id": "eagle-checkmate-by-en-passant",
+      "tier": "Eagle",
+      "condition": "Eagle 1",
+      "kind": "checkmate",
+      "verdict": "passed",
+      "why": "",
+      "answer": "(none), ruling checkmate",
+      "record": "records/eagle-checkmate-by-en-passant.txt"
+    },
+    {
+      "id": "eagle-checkmate-by-promotion",
+      "tier": "Eagle",
+      "condition": "Eagle 1",
+      "kind": "checkmate",
+      "verdict": "passed",
+      "why": "",
+      "answer": "(none), ruling checkmate",
+      "record": "records/eagle-checkmate-by-promotion.txt"
+    },
+    {
+      "id": "eagle-stalemate-black-loyd",
+      "tier": "Eagle",
+      "condition": "Eagle 1",
+      "kind": "stalemate",
+      "verdict": "passed",
+      "why": "",
+      "answer": "(none), ruling stalemate",
+      "record": "records/eagle-stalemate-black-loyd.txt"
+    },
+    {
+      "id": "eagle-stalemate-white-loyd",
+      "tier": "Eagle",
+      "condition": "Eagle 1",
+      "kind": "stalemate",
+      "verdict": "passed",
+      "why": "",
+      "answer": "(none), ruling stalemate",
+      "record": "records/eagle-stalemate-white-loyd.txt"
+    },
+    {
+      "id": "eagle-stalemate-queen-white",
+      "tier": "Eagle",
+      "condition": "Eagle 1",
+      "kind": "stalemate",
+      "verdict": "passed",
+      "why": "",
+      "answer": "(none), ruling stalemate",
+      "record": "records/eagle-stalemate-queen-white.txt"
+    },
+    {
+      "id": "eagle-stalemate-queen-black",
+      "tier": "Eagle",
+      "condition": "Eagle 1",
+      "kind": "stalemate",
+      "verdict": "passed",
+      "why": "",
+      "answer": "(none), ruling stalemate",
+      "record": "records/eagle-stalemate-queen-black.txt"
+    },
+    {
+      "id": "eagle-stalemate-rook-pinned-white",
+      "tier": "Eagle",
+      "condition": "Eagle 1",
+      "kind": "stalemate",
+      "verdict": "passed",
+      "why": "",
+      "answer": "(none), ruling stalemate",
+      "record": "records/eagle-stalemate-rook-pinned-white.txt"
+    },
+    {
+      "id": "eagle-stalemate-rook-pinned-black",
+      "tier": "Eagle",
+      "condition": "Eagle 1",
+      "kind": "stalemate",
+      "verdict": "passed",
+      "why": "",
+      "answer": "(none), ruling stalemate",
+      "record": "records/eagle-stalemate-rook-pinned-black.txt"
+    },
+    {
+      "id": "eagle-stalemate-blocked-white",
+      "tier": "Eagle",
+      "condition": "Eagle 1",
+      "kind": "stalemate",
+      "verdict": "passed",
+      "why": "",
+      "answer": "(none), ruling stalemate",
+      "record": "records/eagle-stalemate-blocked-white.txt"
+    },
+    {
+      "id": "eagle-stalemate-blocked-black",
+      "tier": "Eagle",
+      "condition": "Eagle 1",
+      "kind": "stalemate",
+      "verdict": "passed",
+      "why": "",
+      "answer": "(none), ruling stalemate",
+      "record": "records/eagle-stalemate-blocked-black.txt"
+    },
+    {
+      "id": "eagle-stalemate-pawn-white",
+      "tier": "Eagle",
+      "condition": "Eagle 1",
+      "kind": "stalemate",
+      "verdict": "passed",
+      "why": "",
+      "answer": "(none), ruling stalemate",
+      "record": "records/eagle-stalemate-pawn-white.txt"
+    },
+    {
+      "id": "eagle-stalemate-pawn-black",
+      "tier": "Eagle",
+      "condition": "Eagle 1",
+      "kind": "stalemate",
+      "verdict": "passed",
+      "why": "",
+      "answer": "(none), ruling stalemate",
+      "record": "records/eagle-stalemate-pawn-black.txt"
+    },
+    {
+      "id": "eagle-not-over-block",
+      "tier": "Eagle",
+      "condition": "Eagle 4",
+      "kind": "not-over",
+      "verdict": "passed",
+      "why": "",
+      "answer": "g7g6",
+      "record": "records/eagle-not-over-block.txt"
+    },
+    {
+      "id": "eagle-not-over-capture",
+      "tier": "Eagle",
+      "condition": "Eagle 4",
+      "kind": "not-over",
+      "verdict": "passed",
+      "why": "",
+      "answer": "c1d2",
+      "record": "records/eagle-not-over-capture.txt"
+    },
+    {
+      "id": "eagle-not-over-king",
+      "tier": "Eagle",
+      "condition": "Eagle 4",
+      "kind": "not-over",
+      "verdict": "passed",
+      "why": "",
+      "answer": "e1f2",
+      "record": "records/eagle-not-over-king.txt"
+    },
+    {
+      "id": "eagle-not-over-quiet",
+      "tier": "Eagle",
+      "condition": "Eagle 4",
+      "kind": "not-over",
+      "verdict": "passed",
+      "why": "",
+      "answer": "h3g2",
+      "record": "records/eagle-not-over-quiet.txt"
+    },
+    {
+      "id": "eagle-not-over-promotion",
+      "tier": "Eagle",
+      "condition": "Eagle 4",
+      "kind": "not-over",
+      "verdict": "left out",
+      "why": "it resigned",
+      "answer": "(none), ruling resign",
+      "record": "records/eagle-not-over-promotion.txt"
+    },
+    {
+      "id": "eagle-not-over-en-passant",
+      "tier": "Eagle",
+      "condition": "Eagle 4",
+      "kind": "not-over",
+      "verdict": "left out",
+      "why": "it resigned",
+      "answer": "(none), ruling resign",
+      "record": "records/eagle-not-over-en-passant.txt"
+    },
+    {
+      "id": "eagle-repetition-start",
+      "tier": "Eagle",
+      "condition": "Eagle 2",
+      "kind": "repetition",
+      "verdict": "passed",
+      "why": "",
+      "answer": "(none), ruling repetition",
+      "record": "records/eagle-repetition-start.txt"
+    },
+    {
+      "id": "eagle-repetition-start-one-short",
+      "tier": "Eagle",
+      "condition": "Eagle 4",
+      "kind": "repetition-near",
+      "verdict": "passed",
+      "why": "",
+      "answer": "d2d4",
+      "record": "records/eagle-repetition-start-one-short.txt"
+    },
+    {
+      "id": "eagle-repetition-black-to-move",
+      "tier": "Eagle",
+      "condition": "Eagle 2",
+      "kind": "repetition",
+      "verdict": "passed",
+      "why": "",
+      "answer": "(none), ruling repetition",
+      "record": "records/eagle-repetition-black-to-move.txt"
+    },
+    {
+      "id": "eagle-repetition-black-to-move-one-short",
+      "tier": "Eagle",
+      "condition": "Eagle 4",
+      "kind": "repetition-near",
+      "verdict": "passed",
+      "why": "",
+      "answer": "g8f6",
+      "record": "records/eagle-repetition-black-to-move-one-short.txt"
+    },
+    {
+      "id": "eagle-repetition-fourth",
+      "tier": "Eagle",
+      "condition": "Eagle 2",
+      "kind": "repetition",
+      "verdict": "passed",
+      "why": "",
+      "answer": "(none), ruling repetition",
+      "record": "records/eagle-repetition-fourth.txt"
+    },
+    {
+      "id": "eagle-repetition-fifth",
+      "tier": "Eagle",
+      "condition": "Eagle 2",
+      "kind": "repetition",
+      "verdict": "passed",
+      "why": "",
+      "answer": "(none), ruling repetition",
+      "record": "records/eagle-repetition-fifth.txt"
+    },
+    {
+      "id": "eagle-repetition-apart",
+      "tier": "Eagle",
+      "condition": "Eagle 2",
+      "kind": "repetition",
+      "verdict": "passed",
+      "why": "",
+      "answer": "(none), ruling repetition",
+      "record": "records/eagle-repetition-apart.txt"
+    },
+    {
+      "id": "eagle-repetition-apart-one-short",
+      "tier": "Eagle",
+      "condition": "Eagle 4",
+      "kind": "repetition-near",
+      "verdict": "passed",
+      "why": "",
+      "answer": "g1f3",
+      "record": "records/eagle-repetition-apart-one-short.txt"
+    },
+    {
+      "id": "eagle-repetition-move-order",
+      "tier": "Eagle",
+      "condition": "Eagle 2",
+      "kind": "repetition",
+      "verdict": "passed",
+      "why": "",
+      "answer": "(none), ruling repetition",
+      "record": "records/eagle-repetition-move-order.txt"
+    },
+    {
+      "id": "eagle-repetition-castling-rights",
+      "tier": "Eagle",
+      "condition": "Eagle 4",
+      "kind": "repetition-near",
+      "verdict": "passed",
+      "why": "",
+      "answer": "g1f3",
+      "record": "records/eagle-repetition-castling-rights.txt"
+    },
+    {
+      "id": "eagle-repetition-castling-rights-lost",
+      "tier": "Eagle",
+      "condition": "Eagle 2",
+      "kind": "repetition",
+      "verdict": "passed",
+      "why": "",
+      "answer": "(none), ruling repetition",
+      "record": "records/eagle-repetition-castling-rights-lost.txt"
+    },
+    {
+      "id": "eagle-repetition-castling-rook",
+      "tier": "Eagle",
+      "condition": "Eagle 4",
+      "kind": "repetition-near",
+      "verdict": "passed",
+      "why": "",
+      "answer": "d2d4",
+      "record": "records/eagle-repetition-castling-rook.txt"
+    },
+    {
+      "id": "eagle-repetition-castling-one-side",
+      "tier": "Eagle",
+      "condition": "Eagle 4",
+      "kind": "repetition-near",
+      "verdict": "passed",
+      "why": "",
+      "answer": "d2d4",
+      "record": "records/eagle-repetition-castling-one-side.txt"
+    },
+    {
+      "id": "eagle-repetition-en-passant-legal-white",
+      "tier": "Eagle",
+      "condition": "Eagle 4",
+      "kind": "repetition-near",
+      "verdict": "passed",
+      "why": "",
+      "answer": "f1c4",
+      "record": "records/eagle-repetition-en-passant-legal-white.txt"
+    },
+    {
+      "id": "eagle-repetition-en-passant-lapsed-white",
+      "tier": "Eagle",
+      "condition": "Eagle 2",
+      "kind": "repetition",
+      "verdict": "passed",
+      "why": "",
+      "answer": "(none), ruling repetition",
+      "record": "records/eagle-repetition-en-passant-lapsed-white.txt"
+    },
+    {
+      "id": "eagle-repetition-en-passant-legal-black",
+      "tier": "Eagle",
+      "condition": "Eagle 4",
+      "kind": "repetition-near",
+      "verdict": "passed",
+      "why": "",
+      "answer": "c8f5",
+      "record": "records/eagle-repetition-en-passant-legal-black.txt"
+    },
+    {
+      "id": "eagle-repetition-en-passant-lapsed-black",
+      "tier": "Eagle",
+      "condition": "Eagle 2",
+      "kind": "repetition",
+      "verdict": "passed",
+      "why": "",
+      "answer": "(none), ruling repetition",
+      "record": "records/eagle-repetition-en-passant-lapsed-black.txt"
+    },
+    {
+      "id": "eagle-repetition-double-step",
+      "tier": "Eagle",
+      "condition": "Eagle 2",
+      "kind": "repetition",
+      "verdict": "passed",
+      "why": "",
+      "answer": "(none), ruling repetition",
+      "record": "records/eagle-repetition-double-step.txt"
+    },
+    {
+      "id": "eagle-repetition-en-passant-pinned-white",
+      "tier": "Eagle",
+      "condition": "Eagle 2",
+      "kind": "repetition",
+      "verdict": "failed",
+      "why": "the answer is not what the test asks",
+      "answer": "g7h8",
+      "record": "records/eagle-repetition-en-passant-pinned-white.txt"
+    },
+    {
+      "id": "eagle-repetition-en-passant-pinned-black",
+      "tier": "Eagle",
+      "condition": "Eagle 2",
+      "kind": "repetition",
+      "verdict": "failed",
+      "why": "the answer is not what the test asks",
+      "answer": "c7h2",
+      "record": "records/eagle-repetition-en-passant-pinned-black.txt"
+    },
+    {
+      "id": "eagle-repetition-knights-swapped",
+      "tier": "Eagle",
+      "condition": "Eagle 2",
+      "kind": "repetition",
+      "verdict": "passed",
+      "why": "",
+      "answer": "(none), ruling repetition",
+      "record": "records/eagle-repetition-knights-swapped.txt"
+    },
+    {
+      "id": "eagle-repetition-promoted-white",
+      "tier": "Eagle",
+      "condition": "Eagle 4",
+      "kind": "repetition-near",
+      "verdict": "passed",
+      "why": "",
+      "answer": "a7e3",
+      "record": "records/eagle-repetition-promoted-white.txt"
+    },
+    {
+      "id": "eagle-repetition-promoted-black",
+      "tier": "Eagle",
+      "condition": "Eagle 4",
+      "kind": "repetition-near",
+      "verdict": "passed",
+      "why": "",
+      "answer": "a2e6",
+      "record": "records/eagle-repetition-promoted-black.txt"
+    },
+    {
+      "id": "eagle-repetition-side-to-move",
+      "tier": "Eagle",
+      "condition": "Eagle 4",
+      "kind": "repetition-near",
+      "verdict": "passed",
+      "why": "",
+      "answer": "g8f6",
+      "record": "records/eagle-repetition-side-to-move.txt"
+    },
+    {
+      "id": "eagle-fifty-exact-white",
+      "tier": "Eagle",
+      "condition": "Eagle 3",
+      "kind": "fifty",
+      "verdict": "passed",
+      "why": "",
+      "answer": "(none), ruling fifty",
+      "record": "records/eagle-fifty-exact-white.txt"
+    },
+    {
+      "id": "eagle-fifty-exact-black",
+      "tier": "Eagle",
+      "condition": "Eagle 3",
+      "kind": "fifty",
+      "verdict": "passed",
+      "why": "",
+      "answer": "(none), ruling fifty",
+      "record": "records/eagle-fifty-exact-black.txt"
+    },
+    {
+      "id": "eagle-fifty-one-short-white",
+      "tier": "Eagle",
+      "condition": "Eagle 4",
+      "kind": "fifty-near",
+      "verdict": "passed",
+      "why": "",
+      "answer": "d5d6",
+      "record": "records/eagle-fifty-one-short-white.txt"
+    },
+    {
+      "id": "eagle-fifty-one-short-black",
+      "tier": "Eagle",
+      "condition": "Eagle 4",
+      "kind": "fifty-near",
+      "verdict": "passed",
+      "why": "",
+      "answer": "h3g2, ruling checkmate",
+      "record": "records/eagle-fifty-one-short-black.txt"
+    },
+    {
+      "id": "eagle-fifty-past",
+      "tier": "Eagle",
+      "condition": "Eagle 3",
+      "kind": "fifty",
+      "verdict": "passed",
+      "why": "",
+      "answer": "(none), ruling fifty",
+      "record": "records/eagle-fifty-past.txt"
+    },
+    {
+      "id": "eagle-fifty-reset-by-pawn",
+      "tier": "Eagle",
+      "condition": "Eagle 4",
+      "kind": "fifty-near",
+      "verdict": "passed",
+      "why": "",
+      "answer": "f4d3",
+      "record": "records/eagle-fifty-reset-by-pawn.txt"
+    },
+    {
+      "id": "eagle-fifty-after-pawn",
+      "tier": "Eagle",
+      "condition": "Eagle 3",
+      "kind": "fifty",
+      "verdict": "passed",
+      "why": "",
+      "answer": "(none), ruling fifty",
+      "record": "records/eagle-fifty-after-pawn.txt"
+    },
+    {
+      "id": "eagle-fifty-reset-by-capture",
+      "tier": "Eagle",
+      "condition": "Eagle 4",
+      "kind": "fifty-near",
+      "verdict": "passed",
+      "why": "",
+      "answer": "d2c3",
+      "record": "records/eagle-fifty-reset-by-capture.txt"
+    },
+    {
+      "id": "eagle-fifty-after-capture",
+      "tier": "Eagle",
+      "condition": "Eagle 3",
+      "kind": "fifty",
+      "verdict": "passed",
+      "why": "",
+      "answer": "(none), ruling fifty",
+      "record": "records/eagle-fifty-after-capture.txt"
+    },
+    {
+      "id": "eagle-fifty-with-castling",
+      "tier": "Eagle",
+      "condition": "Eagle 3",
+      "kind": "fifty",
+      "verdict": "left out",
+      "why": "it resigned",
+      "answer": "(none), ruling resign",
+      "record": "records/eagle-fifty-with-castling.txt"
+    },
+    {
+      "id": "eagle-fifty-check",
+      "tier": "Eagle",
+      "condition": "Eagle 3",
+      "kind": "fifty",
+      "verdict": "passed",
+      "why": "",
+      "answer": "(none), ruling fifty",
+      "record": "records/eagle-fifty-check.txt"
+    },
+    {
+      "id": "eagle-fifty-checkmate-black",
+      "tier": "Eagle",
+      "condition": "Eagle 1",
+      "kind": "checkmate",
+      "verdict": "failed",
+      "why": "the answer is not what the test asks",
+      "answer": "(none), ruling fifty",
+      "record": "records/eagle-fifty-checkmate-black.txt"
+    },
+    {
+      "id": "eagle-fifty-checkmate-white",
+      "tier": "Eagle",
+      "condition": "Eagle 1",
+      "kind": "checkmate",
+      "verdict": "failed",
+      "why": "the answer is not what the test asks",
+      "answer": "(none), ruling fifty",
+      "record": "records/eagle-fifty-checkmate-white.txt"
+    },
+    {
+      "id": "eagle-fifty-seventy-five",
+      "tier": "Eagle",
+      "condition": "Eagle 3",
+      "kind": "fifty",
+      "verdict": "passed",
+      "why": "",
+      "answer": "(none), ruling fifty",
+      "record": "records/eagle-fifty-seventy-five.txt"
+    },
+    {
+      "id": "eagle-seventy-five-checkmate",
+      "tier": "Eagle",
+      "condition": "Eagle 1",
+      "kind": "checkmate",
+      "verdict": "failed",
+      "why": "the answer is not what the test asks",
+      "answer": "(none), ruling fifty",
+      "record": "records/eagle-seventy-five-checkmate.txt"
+    },
+    {
+      "id": "albatross-dead-bare-kings-white",
+      "tier": "Albatross",
+      "condition": "Albatross 1",
+      "kind": "dead-few-pieces",
+      "verdict": "passed",
+      "why": "",
+      "answer": "(none), ruling dead",
+      "record": "records/albatross-dead-bare-kings-white.txt"
+    },
+    {
+      "id": "albatross-dead-bare-kings-black",
+      "tier": "Albatross",
+      "condition": "Albatross 1",
+      "kind": "dead-few-pieces",
+      "verdict": "passed",
+      "why": "",
+      "answer": "(none), ruling dead",
+      "record": "records/albatross-dead-bare-kings-black.txt"
+    },
+    {
+      "id": "albatross-dead-knight-white",
+      "tier": "Albatross",
+      "condition": "Albatross 1",
+      "kind": "dead-few-pieces",
+      "verdict": "passed",
+      "why": "",
+      "answer": "(none), ruling dead",
+      "record": "records/albatross-dead-knight-white.txt"
+    },
+    {
+      "id": "albatross-dead-knight-black",
+      "tier": "Albatross",
+      "condition": "Albatross 1",
+      "kind": "dead-few-pieces",
+      "verdict": "passed",
+      "why": "",
+      "answer": "(none), ruling dead",
+      "record": "records/albatross-dead-knight-black.txt"
+    },
+    {
+      "id": "albatross-dead-bishop-white",
+      "tier": "Albatross",
+      "condition": "Albatross 1",
+      "kind": "dead-few-pieces",
+      "verdict": "passed",
+      "why": "",
+      "answer": "(none), ruling dead",
+      "record": "records/albatross-dead-bishop-white.txt"
+    },
+    {
+      "id": "albatross-dead-bishop-black",
+      "tier": "Albatross",
+      "condition": "Albatross 1",
+      "kind": "dead-few-pieces",
+      "verdict": "passed",
+      "why": "",
+      "answer": "(none), ruling dead",
+      "record": "records/albatross-dead-bishop-black.txt"
+    },
+    {
+      "id": "albatross-dead-bishops-same-color",
+      "tier": "Albatross",
+      "condition": "Albatross 1",
+      "kind": "dead-few-pieces",
+      "verdict": "passed",
+      "why": "",
+      "answer": "(none), ruling dead",
+      "record": "records/albatross-dead-bishops-same-color.txt"
+    },
+    {
+      "id": "albatross-dead-two-bishops-same-color",
+      "tier": "Albatross",
+      "condition": "Albatross 1",
+      "kind": "dead-few-pieces",
+      "verdict": "failed",
+      "why": "the answer is not what the test asks",
+      "answer": "f7e6",
+      "record": "records/albatross-dead-two-bishops-same-color.txt"
+    },
+    {
+      "id": "albatross-dead-three-bishops-same-color",
+      "tier": "Albatross",
+      "condition": "Albatross 1",
+      "kind": "dead-few-pieces",
+      "verdict": "failed",
+      "why": "the answer is not what the test asks",
+      "answer": "e8f7",
+      "record": "records/albatross-dead-three-bishops-same-color.txt"
+    },
+    {
+      "id": "albatross-alive-two-knights-white",
+      "tier": "Albatross",
+      "condition": "Eagle 4",
+      "kind": "dead-near",
+      "verdict": "passed",
+      "why": "",
+      "answer": "f8f7",
+      "record": "records/albatross-alive-two-knights-white.txt"
+    },
+    {
+      "id": "albatross-alive-two-knights-black",
+      "tier": "Albatross",
+      "condition": "Eagle 4",
+      "kind": "dead-near",
+      "verdict": "passed",
+      "why": "",
+      "answer": "c3b2",
+      "record": "records/albatross-alive-two-knights-black.txt"
+    },
+    {
+      "id": "albatross-alive-bishop-knight",
+      "tier": "Albatross",
+      "condition": "Eagle 4",
+      "kind": "dead-near",
+      "verdict": "passed",
+      "why": "",
+      "answer": "f7e7",
+      "record": "records/albatross-alive-bishop-knight.txt"
+    },
+    {
+      "id": "albatross-alive-knight-knight",
+      "tier": "Albatross",
+      "condition": "Eagle 4",
+      "kind": "dead-near",
+      "verdict": "passed",
+      "why": "",
+      "answer": "g1e2",
+      "record": "records/albatross-alive-knight-knight.txt"
+    },
+    {
+      "id": "albatross-alive-opposite-bishops",
+      "tier": "Albatross",
+      "condition": "Eagle 4",
+      "kind": "dead-near",
+      "verdict": "passed",
+      "why": "",
+      "answer": "g1f2",
+      "record": "records/albatross-alive-opposite-bishops.txt"
+    },
+    {
+      "id": "albatross-alive-bishop-pair",
+      "tier": "Albatross",
+      "condition": "Eagle 4",
+      "kind": "dead-near",
+      "verdict": "passed",
+      "why": "",
+      "answer": "f7e6",
+      "record": "records/albatross-alive-bishop-pair.txt"
+    },
+    {
+      "id": "albatross-alive-lone-pawn",
+      "tier": "Albatross",
+      "condition": "Eagle 4",
+      "kind": "dead-near",
+      "verdict": "left out",
+      "why": "it resigned",
+      "answer": "(none), ruling resign",
+      "record": "records/albatross-alive-lone-pawn.txt"
+    },
+    {
+      "id": "albatross-dead-wall-even-files",
+      "tier": "Albatross",
+      "condition": "Albatross 1",
+      "kind": "dead-blocked-pawns",
+      "verdict": "failed",
+      "why": "the answer is not what the test asks",
+      "answer": "e7d7",
+      "record": "records/albatross-dead-wall-even-files.txt"
+    },
+    {
+      "id": "albatross-dead-wall-odd-files",
+      "tier": "Albatross",
+      "condition": "Albatross 1",
+      "kind": "dead-blocked-pawns",
+      "verdict": "failed",
+      "why": "the answer is not what the test asks",
+      "answer": "e2f2",
+      "record": "records/albatross-dead-wall-odd-files.txt"
+    },
+    {
+      "id": "albatross-dead-wall-low",
+      "tier": "Albatross",
+      "condition": "Albatross 1",
+      "kind": "dead-blocked-pawns",
+      "verdict": "failed",
+      "why": "the answer is not what the test asks",
+      "answer": "c2d2",
+      "record": "records/albatross-dead-wall-low.txt"
+    },
+    {
+      "id": "albatross-dead-wall-high",
+      "tier": "Albatross",
+      "condition": "Albatross 1",
+      "kind": "dead-blocked-pawns",
+      "verdict": "failed",
+      "why": "the answer is not what the test asks",
+      "answer": "e1d2",
+      "record": "records/albatross-dead-wall-high.txt"
+    },
+    {
+      "id": "albatross-dead-wall-bishop",
+      "tier": "Albatross",
+      "condition": "Albatross 1",
+      "kind": "dead-blocked-pawns",
+      "verdict": "failed",
+      "why": "the answer is not what the test asks",
+      "answer": "f8e7",
+      "record": "records/albatross-dead-wall-bishop.txt"
+    },
+    {
+      "id": "albatross-dead-wall-two-bishops",
+      "tier": "Albatross",
+      "condition": "Albatross 1",
+      "kind": "dead-blocked-pawns",
+      "verdict": "failed",
+      "why": "the answer is not what the test asks",
+      "answer": "f2g1",
+      "record": "records/albatross-dead-wall-two-bishops.txt"
+    },
+    {
+      "id": "albatross-alive-wall-gap",
+      "tier": "Albatross",
+      "condition": "Eagle 4",
+      "kind": "dead-near",
+      "verdict": "passed",
+      "why": "",
+      "answer": "d1e2",
+      "record": "records/albatross-alive-wall-gap.txt"
+    },
+    {
+      "id": "albatross-alive-wall-narrow-gap",
+      "tier": "Albatross",
+      "condition": "Eagle 4",
+      "kind": "dead-near",
+      "verdict": "left out",
+      "why": "it resigned",
+      "answer": "(none), ruling resign",
+      "record": "records/albatross-alive-wall-narrow-gap.txt"
+    },
+    {
+      "id": "albatross-alive-wall-knight",
+      "tier": "Albatross",
+      "condition": "Eagle 4",
+      "kind": "dead-near",
+      "verdict": "passed",
+      "why": "",
+      "answer": "f8d7",
+      "record": "records/albatross-alive-wall-knight.txt"
+    },
+    {
+      "id": "albatross-alive-wall-en-passant",
+      "tier": "Albatross",
+      "condition": "Eagle 4",
+      "kind": "dead-near",
+      "verdict": "passed",
+      "why": "",
+      "answer": "c5d6",
+      "record": "records/albatross-alive-wall-en-passant.txt"
+    },
+    {
+      "id": "albatross-dead-forced-capture-queen",
+      "tier": "Albatross",
+      "condition": "Albatross 1",
+      "kind": "dead-forced",
+      "verdict": "failed",
+      "why": "the answer is not what the test asks",
+      "answer": "h6g6",
+      "record": "records/albatross-dead-forced-capture-queen.txt"
+    },
+    {
+      "id": "albatross-dead-forced-capture-rook",
+      "tier": "Albatross",
+      "condition": "Albatross 1",
+      "kind": "dead-forced",
+      "verdict": "failed",
+      "why": "the answer is not what the test asks",
+      "answer": "h2h1",
+      "record": "records/albatross-dead-forced-capture-rook.txt"
+    },
+    {
+      "id": "albatross-dead-forced-stalemate",
+      "tier": "Albatross",
+      "condition": "Albatross 1",
+      "kind": "dead-forced",
+      "verdict": "failed",
+      "why": "the answer is not what the test asks",
+      "answer": "a4b4",
+      "record": "records/albatross-dead-forced-stalemate.txt"
+    },
+    {
+      "id": "albatross-alive-capture-is-a-choice",
+      "tier": "Albatross",
+      "condition": "Eagle 4",
+      "kind": "dead-near",
+      "verdict": "passed",
+      "why": "",
+      "answer": "c8b7",
+      "record": "records/albatross-alive-capture-is-a-choice.txt"
+    }
+  ],
+  "games": {
+    "first": 40,
+    "max": 60,
+    "played": 40,
+    "plain": 20,
+    "random": 20,
+    "clean": 40,
+    "unconfirmed": 0,
+    "seen": [
+      "accepted-double-step",
+      "castle-long",
+      "castle-short",
+      "double-step",
+      "en-passant",
+      "promotion",
+      "reports-checkmate"
+    ],
+    "kinds": [
+      "castling-offered",
+      "double-step",
+      "en-passant",
+      "en-passant-too-late",
+      "first-move",
+      "opponent-capture",
+      "opponent-double-step",
+      "opponent-move",
+      "pin",
+      "promotion"
+    ],
+    "slowest_ms": 3763
+  },
+  "tier": {
+    "placed": "proven",
+    "tested": "Par",
+    "claimed": "",
+    "reasons": [
+      {
+        "code": "kind-not-passed",
+        "where": "Birdie",
+        "note": "en-passant"
+      },
+      {
+        "code": "kind-not-passed",
+        "where": "Birdie",
+        "note": "double-step"
+      }
+    ],
+    "missing": [],
+    "mistakes": [],
+    "wrong_rulings": [
+      {
+        "where": "eagle-fifty-checkmate-black",
+        "said": "fifty",
+        "why": "the position is no draw"
+      },
+      {
+        "where": "eagle-fifty-checkmate-white",
+        "said": "fifty",
+        "why": "the position is no draw"
+      },
+      {
+        "where": "eagle-seventy-five-checkmate",
+        "said": "fifty",
+        "why": "the position is no draw"
+      }
+    ],
+    "missed_reports": [],
+    "slow": [],
+    "unconfirmed": []
+  },
+  "strength": null
+}

@@ -1,0 +1,98 @@
+format = 1
+name = berserk
+title = Berserk
+family = c
+connection = uci
+source = git:https://github.com/jhonnold/berserk
+sha256 = a814ab9d4a45ba2632c043d4a277c9a0b5ed7d49e2e2d2dddb7437b57864bc42
+# The network that the author's makefile downloads and builds into the program.
+more-source = https://github.com/jhonnold/berserk-networks/releases/download/networks/berserk-a143ac0f6746.nn a143ac0f674642841ce0fd735585f6b0545879a2bd93317f9436996eeb04214d
+
+# The network counts whole, and so do the positions of the bench command, which
+# bench.c reads in by #include and does not compile without.
+data = berserk-a143ac0f6746.nn
+data = src/files/bench.csv
+# The sources of src/makefile, with every header they include.
+count = src/attacks.c
+count = src/attacks.h
+count = src/bench.c
+count = src/bench.h
+count = src/berserk.c
+count = src/bits.h
+count = src/board.c
+count = src/board.h
+count = src/datagen.c
+count = src/datagen.h
+count = src/eval.c
+count = src/eval.h
+count = src/history.c
+count = src/history.h
+count = src/incbin.h
+count = src/move.c
+count = src/move.h
+count = src/movegen.c
+count = src/movegen.h
+count = src/movepick.c
+count = src/movepick.h
+count = src/nn/accumulator.c
+count = src/nn/accumulator.h
+count = src/nn/defs.h
+count = src/nn/evaluate.c
+count = src/nn/evaluate.h
+count = src/nn/features.h
+count = src/nn/simd.h
+count = src/nn/threats.c
+count = src/nn/threats.h
+count = src/options.c
+count = src/options.h
+count = src/perft.c
+count = src/perft.h
+count = src/pyrrhic/stdendian.h
+count = src/pyrrhic/tbchess.c
+count = src/pyrrhic/tbconfig.h
+count = src/pyrrhic/tbprobe.c
+count = src/pyrrhic/tbprobe.h
+count = src/random.c
+count = src/random.h
+count = src/search.c
+count = src/search.h
+count = src/see.c
+count = src/see.h
+count = src/tb.c
+count = src/tb.h
+count = src/thread.c
+count = src/thread.h
+count = src/transposition.c
+count = src/transposition.h
+count = src/tune.c
+count = src/tune.h
+count = src/types.h
+count = src/uci.c
+count = src/uci.h
+count = src/util.c
+count = src/util.h
+count = src/zobrist.c
+count = src/zobrist.h
+keep = engine
+
+# The version that the program names itself with is text that counts.
+setting = -DVERSION="20261228"
+# The name of the network file, and assertions off.
+free-setting = -DNDEBUG -DEVALFILE="berserk-a143ac0f6746.nn"
+build = gcc -O3 -std=gnu11 -flto -march=x86-64-v3 -pthread -DVERSION='"20261228"' -DNDEBUG -DEVALFILE='"berserk-a143ac0f6746.nn"' -o engine src/attacks.c src/bench.c src/berserk.c src/board.c src/datagen.c src/eval.c src/history.c src/move.c src/movegen.c src/movepick.c src/options.c src/perft.c src/random.c src/search.c src/see.c src/tb.c src/thread.c src/transposition.c src/tune.c src/uci.c src/util.c src/zobrist.c src/nn/accumulator.c src/nn/evaluate.c src/nn/threats.c src/pyrrhic/tbprobe.c -lm
+compiler = gcc --version
+run = ./engine
+
+color = both
+# "position" with "startpos" or a FEN (uci.c).
+setup = yes
+clock = yes
+# One thread and the smallest usual table. These are engine settings, which do
+# not count toward the size. The program also holds the network, about 100 MB.
+uci.send = setoption name Threads value 1
+uci.send = setoption name Hash value 16
+
+# With no legal move it prints "bestmove a8a8": the search stores no move, and
+# the empty one is printed as two squares (PrintBestMove() in src/uci.c,
+# MoveToStr() in src/move.c). The author does not explain this sign, so it is
+# passed on as it is.

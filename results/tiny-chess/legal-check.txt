@@ -1,0 +1,1 @@
+tiny-chess no illegal move. 0 | game: 3082 legal moves, 1 without a move, 0 asked after the end; par: 1 legal moves, 0 without a move, 0 asked after the end

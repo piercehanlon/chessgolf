@@ -1,0 +1,54 @@
+format = 1
+name = super-micro-chess
+title = Super Micro Chess
+family = c
+connection = text
+source = https://downloads.sourceforge.net/project/smmax/sm-fide%20760.c
+sha256 = 14a6556d456affe28e94062ba2314274178d205e7b93a28834c88d12ca2757cd
+
+count = sm-fide_760.c
+keep = smchess
+
+# Old C without types or headers. It reads lines with gets(), which newer
+# versions of the language leave out, so the version is named.
+# Seen: it builds with these settings and GCC, with warnings.
+build = gcc -O2 -std=gnu89 -o smchess sm-fide_760.c
+# It prints with putchar() and never flushes (main), so output must not be
+# buffered.
+run = stdbuf -o0 ./smchess
+
+color = both
+# An empty line makes it move for the side whose turn it is (main,
+# "F!*c)D(K,0,5)"), so the moves of both sides can be typed. The comment at the
+# top says the same.
+setup = yes
+# The search depth is fixed (main, "D(K,0,5)"). No time is read.
+clock = no
+
+# The board is printed before each line is read, from index 127 down to 0
+# (main, "X=128;W X--)"): rank 1 first and the h file at the left, so it is
+# turned by half a circle. The last row has no end of line. "+" is a black pawn
+# and "*" a white pawn, capitals are White.
+text.board = rows
+text.flipped = yes
+text.row = ????????
+text.empty = .
+text.pieces = +nkbrq*NKBRQ
+text.king = K k
+text.letters.q = Q q
+text.letters.r = R r
+text.letters.b = B b
+text.letters.n = N n
+
+# The comment at the top: "make a move using coordinate notation (eg a2a3)" and
+# "For under-promotion put in the 5th character of input move: 3 for Knight, 5
+# for Bishop, 6 for Rook, and 7 (default when no 5th char) for Queen."
+text.type = {from}{to}{promo}
+text.promo.q =
+text.promo.r = 6
+text.promo.b = 5
+text.promo.n = 3
+# "User input can be simply "enter" to have computer to play".
+text.go =
+
+# No ruling words: it prints only the board.

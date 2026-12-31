@@ -1,0 +1,29 @@
+format = 1
+name = x86-16
+title = 16-bit x86 (DOS or boot sector)
+
+# A 16-bit program runs in Unicorn's processor with the few BIOS and DOS calls
+# that the engines use (drivers/emulator/pc16.py), which turns typed lines into
+# keys and the screen into plain lines. The text connection then talks to it
+# like to any typed program. The engine file gives the build line with its
+# assembler, the run line and its tool lines. Those replace the line below, so
+# they name unicorn again.
+connection = text
+host = emulator
+tool = unicorn
+clock = no
+
+# Unicorn reserves about 1 GB of address space for its translations.
+memory = 2048
+processes = 16
+
+text.prompt = emulator: waiting for a key*
+text.board = rows
+text.row = ????????
+text.empty = .
+text.pieces = PNBRQKpnbrqk
+text.king = K k
+text.letters.q = Q q
+text.letters.r = R r
+text.letters.b = B b
+text.letters.n = N n

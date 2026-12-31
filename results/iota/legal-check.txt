@@ -1,0 +1,11 @@
+iota ILLEGAL OR UNCLEAR: 69 | albatross: 48 legal moves, 0 without a move, 0 asked after the end; birdie: 120 legal moves, 0 without a move, 0 asked after the end; eagle: 63 legal moves, 0 without a move, 52 asked after the end; game: 7623 legal moves, 0 without a move, 17 asked after the end; par: 86 legal moves, 0 without a move, 0 asked after the end
+    eagle-checkmate-by-castle e1c1b a move after the end of the game
+    eagle-checkmate-by-castle e1c1b a move after the end of the game
+    eagle-checkmate-by-en-passant f5g6b a move after the end of the game
+    eagle-checkmate-by-en-passant f5g6b a move after the end of the game
+    eagle-checkmate-by-promotion c7c8b a move after the end of the game
+    eagle-checkmate-by-promotion c7c8b a move after the end of the game
+    eagle-checkmate-double-check-black g5d8b a move after the end of the game
+    eagle-checkmate-double-check-black g5d8b a move after the end of the game
+    eagle-checkmate-fools-white d8h4b a move after the end of the game
+    eagle-checkmate-fools-white d8h4b a move after the end of the game

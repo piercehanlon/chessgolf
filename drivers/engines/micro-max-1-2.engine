@@ -1,0 +1,55 @@
+format = 1
+name = micro-max-1-2
+title = micro-Max 1.2
+family = c
+connection = text
+source = https://home.hccnet.nl/h.g.muller/max1.html
+sha256 = cd0605646aab34ac3aed8bc4ebade966a2f018de9eaf355c0f4c6a510044e8a4
+
+# The author gives this version as C text on a web page, in its one <pre>
+# block. That text, byte for byte as the page shows it, is the source that is
+# compiled and counted. The page around it is not counted.
+page-text = max1.html 1 umax1_2.c
+count = umax1_2.c
+keep = umax
+
+# The source is written in the old form of C, where types can be left out, such
+# as that of main(), so the version of the language is named. It includes no
+# header.
+# Seen: it builds with these settings and GCC, with warnings.
+build = gcc -O2 -std=gnu89 -o umax umax1_2.c
+# It prints with printf() and never flushes (main), so output must not be
+# buffered.
+run = stdbuf -o0 ./umax
+
+color = both
+# It moves for the side whose turn it is when it reads an empty line, so the
+# moves of both sides can be typed (main, "if(*c-10)").
+setup = yes
+# The search stops after a fixed number of nodes (main, "N<1e6"). No time is
+# read.
+clock = no
+
+# The board is printed before each line is read: eight lines, rank 8 first, each
+# square after a blank (main: printf(" %c",...)). The signs are those of the
+# array n[]: "+" is a black pawn and "*" a white pawn. The other letters are
+# German or Dutch: P knight, K king, L bishop, T rook, D queen. Capitals are
+# White.
+text.board = rows
+text.row = *? ? ? ? ? ? ? ?
+text.empty = .
+text.pieces = +pkltd*PKLTD
+text.king = K k
+text.letters.q = D d
+text.letters.r = T t
+text.letters.b = L l
+text.letters.n = P p
+
+# A typed move is two squares, such as e2e4 (main reads the first four signs).
+# It reads no letter for the new piece and always promotes to a queen
+# (D, "b[y]|=7").
+text.type = {from}{to}
+# An empty line makes the computer move (main, "if(*c-10)").
+text.go =
+
+# No ruling words: it prints only the board.

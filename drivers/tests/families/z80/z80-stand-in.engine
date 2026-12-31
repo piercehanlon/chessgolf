@@ -1,0 +1,13 @@
+format = 1
+name = z80-stand-in
+title = Z80 stand-in
+family = z80
+build = rustc -O --edition 2021 -C strip=symbols --crate-name emuz80 -o emuz80 host/zx81.rs
+build = python3 -I -B stand-in.py {how}
+run = ./emuz80 --tape stand-in.p --start 4009 --screen 433f,9,8,b --order 1032 --show 4100 --limit 1000000000000
+color = black
+setup = no
+promo.name = no
+text.flipped = yes
+text.type = {from}{to}
+say.resign = RESIGN*

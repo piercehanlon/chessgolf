@@ -1,0 +1,15 @@
+format = 1
+name = forth-stand-in
+title = Forth stand-in
+family = forth
+
+run = sh -c 'HOW={how} GFORTHPATH=/tools/gforth/usr/share/gforth/0.7.3:. exec stdbuf -oL /tools/gforth/usr/bin/gforth -i /tools/gforth/usr/lib/x86_64-linux-gnu/gforth/0.7.3/gforth.fi stand-in.fs'
+
+color = black
+setup = yes
+clock = no
+text.type = domove {from}{to}
+text.go = go
+text.prompt = *ok
+text.move = *Move found: {move}
+say.checkmate = * is checkmated

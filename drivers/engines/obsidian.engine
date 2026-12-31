@@ -1,0 +1,70 @@
+format = 1
+name = obsidian
+title = Obsidian
+family = cpp
+source = git:https://github.com/gab8192/Obsidian
+sha256 = 65d68bc5dc6c8a6db5f685cbfb15bff9cf65423f10c573859251d6e19991f26d
+# The network that the author's Makefile downloads and builds into the program.
+more-source = https://github.com/gab8192/Obsidian-nets/releases/download/nets/net89perm.bin b7aba52339040fd65f66b18e8e84a079f8bad19746a1633a65818ccfec358b8f
+
+# The network counts whole.
+data = net89perm.bin
+# Every source and header file of src/, with the copy of the Fathom table reader.
+count = src/bench.h
+count = src/bitboard.cpp
+count = src/bitboard.h
+count = src/cuckoo.cpp
+count = src/cuckoo.h
+count = src/evaluate.cpp
+count = src/evaluate.h
+count = src/fathom/src/stdendian.h
+count = src/fathom/src/tbchess.c
+count = src/fathom/src/tbconfig.h
+count = src/fathom/src/tbprobe.c
+count = src/fathom/src/tbprobe.h
+count = src/history.h
+count = src/incbin.h
+count = src/main.cpp
+count = src/move.h
+count = src/movegen.cpp
+count = src/movegen.h
+count = src/movepick.cpp
+count = src/movepick.h
+count = src/nnue.cpp
+count = src/nnue.h
+count = src/position.cpp
+count = src/position.h
+count = src/search.cpp
+count = src/search.h
+count = src/simd.h
+count = src/threads.cpp
+count = src/threads.h
+count = src/timeman.cpp
+count = src/timeman.h
+count = src/tt.cpp
+count = src/tt.h
+count = src/tuning.cpp
+count = src/tuning.h
+count = src/types.h
+count = src/uci.cpp
+count = src/uci.h
+count = src/ucioption.cpp
+count = src/util.h
+count = src/zobrist.cpp
+count = src/zobrist.h
+keep = obsidian
+
+# The name of the network file.
+free-setting = -DEvalFile="net89perm.bin"
+# Turns assertions off, as the author's Makefile does.
+free-setting = -DNDEBUG
+# The author's choice for processors with a fast PEXT: another way to find the
+# same moves of bishops and rooks.
+free-setting = -DUSE_PEXT -mbmi2
+
+build = gcc -O3 -march=x86-64-v3 -DNDEBUG -c src/fathom/src/tbprobe.c
+build = g++ -std=c++17 -O3 -funroll-loops -march=x86-64-v3 -mbmi2 -pthread -DNDEBUG -DUSE_PEXT -DEvalFile='"net89perm.bin"' -o obsidian src/bitboard.cpp src/cuckoo.cpp src/evaluate.cpp src/main.cpp src/movegen.cpp src/movepick.cpp src/nnue.cpp src/position.cpp src/search.cpp src/threads.cpp src/timeman.cpp src/tt.cpp src/tuning.cpp src/uci.cpp src/ucioption.cpp src/zobrist.cpp  tbprobe.o
+compiler = g++ --version
+run = ./obsidian
+
+color = both

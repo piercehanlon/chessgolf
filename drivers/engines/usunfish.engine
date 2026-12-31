@@ -1,0 +1,30 @@
+format = 1
+name = usunfish
+title = uSunfish
+family = python
+source = git:https://github.com/fizban99/micropython-usunfish
+sha256 = 0af51dfec3a8da3f452244b4932fef38871c679994097b4c1d1301bd035988d5
+
+# The UCI program uci.py and the three files that it imports. sunfish.py and
+# sunfish_fancy.py are other front ends and are not used.
+count = uci.py
+count = usunfish_engine.py
+count = usunfish_common.py
+count = usunfish_gmv.py
+keep = uci.py
+keep = usunfish_engine.py
+keep = usunfish_common.py
+keep = usunfish_gmv.py
+
+# The author writes that it also runs with CPython (README.md, "Installation");
+# without the micropython module the files use their own stand-ins.
+run = python3 uci.py
+
+color = both
+setup = yes
+clock = yes
+
+# The opening book is part of usunfish_common.py and counts with it, so the
+# author's default, OwnBook true, stays on.
+# With no legal move it sends "bestmove (none)" and the score of the position
+# itself, not a mate or draw score (uci.py, "go"), so it reports no result.

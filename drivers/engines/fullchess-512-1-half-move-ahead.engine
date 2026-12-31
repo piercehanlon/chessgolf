@@ -1,0 +1,44 @@
+format = 1
+name = fullchess-512-1-half-move-ahead
+title = FullChess-512, 1 half-move ahead
+family = x86-16
+source = git:https://github.com/cuneytinan/FullChess-512
+sha256 = 99121f7ffc9d1e97fc2d751a8f2b552632aa90ac4b3b67d8f412e8bfa1749e5b
+
+# The computer player that looks one half-move ahead (the author's
+# "fullchess-cpu").
+count = src/fullchess-cpu.asm
+keep = fcpu.img
+keep = host/pc16.py
+# The build gives the boot sector of the download again, byte for byte.
+reproduces = fcpu.img fullchess-cpu.bin
+tool = unicorn
+tool = nasm
+# The author's build.sh makes this version with -DPLY=1 -DSPIN, and -Dboot for
+# the boot sector. The boot sector uses only the BIOS. The DOS version (without
+# -Dboot) uses DOS calls that the emulator does not have.
+setting = -DPLY=1
+setting = -DSPIN
+setting = -Dboot
+build = /tools/nasm/usr/bin/nasm -f bin -DPLY=1 -DSPIN -Dboot src/fullchess-cpu.asm -o fcpu.img
+
+run = env PYTHONPATH=/tools/unicorn/usr/lib/python3/dist-packages LD_LIBRARY_PATH=/tools/unicorn/usr/lib/x86_64-linux-gnu python3 -B host/pc16.py file=fcpu.img mode=boot
+
+# The player is White. The computer answers each typed move by itself and plays
+# Black (README.md, "Versions"), so we cannot enter both sides.
+color = black
+setup = no
+
+# A move is exactly five keys: four for the squares, then Enter or the letter of
+# the new piece; any other fifth key means a queen (README.md, "How to play").
+# The emulator cannot type Enter, so q is the fifth key. For a rook, bishop or
+# knight the letter is the fifth key, and the q that follows is filled up to five
+# keys (qqqqq), which names no square and is silently ignored.
+text.type = {from}{to}{promo}q
+text.promo.q =
+text.promo.r = rqqqq
+text.promo.b = bqqqq
+text.promo.n = nqqqq
+
+# At checkmate or stalemate the computer shows nothing and, with no move of its
+# own, loops for good (fullchess-cpu.asm, header).

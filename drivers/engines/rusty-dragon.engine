@@ -1,0 +1,29 @@
+format = 1
+name = rusty-dragon
+title = Rusty Dragon
+family = rust
+source = git:https://github.com/g-c-3/rusty-dragon
+sha256 = 75be2a6c5f33487c359096f2b5332add9f089cdccd98aceef15ea6c6aef185d3
+
+count = Rusty Dragon.rs
+keep = engine
+
+# The one-line "Rusty Dragon.rs" at the top of the repository. It is the same
+# file as versions/Rusty Dragon (record).rs and uses only the standard library.
+# The build command follows the README.
+# The web version (wasm-engine/) is not built here: it needs the crate
+# wasm-bindgen, which is not saved.
+# The README presents this one-line file as the engine. It is the version that
+# is tested here.
+# The build needs a Rust toolchain: give build.py --ro and --path for it.
+# The file name has a space, so rustc needs a crate name.
+build = rustc -O --crate-name engine -o engine "Rusty Dragon.rs"
+run = ./engine
+
+color = both
+setup = yes
+# "go" reads only "depth"; without it the depth is 4.
+clock = no
+
+# No ruling words. Seen: at checkmate and at stalemate it prints only
+# "bestmove 0000", and at a threefold repetition and after 50 moves it just moves.

@@ -1,0 +1,44 @@
+format = 1
+name = tinychess-bobingstern
+title = TinyChess (Bobingstern)
+family = cpp
+source = git:https://github.com/Bobingstern/TinyChess
+sha256 = 9830ffaefa944d9885879aa18c437dca570de1fa08281b21118776e1dc8a6116
+
+# All files under src, as CMakeLists.txt takes them.
+count = src/board/board.cpp
+count = src/board/board.h
+count = src/board/pieces/bishops.cpp
+count = src/board/pieces/kings.cpp
+count = src/board/pieces/knights.cpp
+count = src/board/pieces/moveGenerator.cpp
+count = src/board/pieces/pawns.cpp
+count = src/board/pieces/queens.cpp
+count = src/board/pieces/rooks.cpp
+count = src/board/squares.h
+count = src/board/stagedMovegen.cpp
+count = src/board/utils.cpp
+count = src/engine/engine.cpp
+count = src/engine/engine.h
+count = src/engine/evaluation.cpp
+count = src/engine/perft.cpp
+count = src/engine/pieceSquareTables.cpp
+count = src/engine/search.cpp
+count = src/main.cpp
+keep = engine
+
+# CMakeLists.txt asks for C++11 and no level of optimization; the level only
+# changes speed. The README's g++ command leaves out src/engine, which the
+# program needs.
+build = g++ -std=c++11 -O2 -static -o engine src/board/board.cpp src/board/pieces/bishops.cpp src/board/pieces/kings.cpp src/board/pieces/knights.cpp src/board/pieces/moveGenerator.cpp src/board/pieces/pawns.cpp src/board/pieces/queens.cpp src/board/pieces/rooks.cpp src/board/stagedMovegen.cpp src/board/utils.cpp src/engine/engine.cpp src/engine/evaluation.cpp src/engine/perft.cpp src/engine/pieceSquareTables.cpp src/engine/search.cpp src/main.cpp 
+
+color = both
+setup = yes
+# It reads "go movetime" and "go wtime" (main.cpp).
+clock = yes
+# It has no options. It leaves when it gets "stop" (main.cpp).
+
+# It prints no ruling words. Without a legal move it prints one of these scores
+# and "bestmove 0000". Seen: at checkmate and at stalemate.
+score.checkmate = info score cp -100000 *
+score.draw = info score cp 0 *

@@ -1,0 +1,13 @@
+format = 1
+name = cpp-stand-in
+title = C++ stand-in
+family = cpp
+
+# A second program on the C++ profile: only what differs is here.
+count = stand-in.cpp
+keep = engine
+build = g++ -O2 -o engine stand-in.cpp
+run = ./engine {how}
+
+color = both
+say.checkmate = I declare *

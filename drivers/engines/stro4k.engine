@@ -1,0 +1,38 @@
+format = 1
+name = stro4k
+title = STRO4K
+family = x86-64
+source = git:https://github.com/ONE-RANDOM-HUMAN/STRO4K
+sha256 = 667be1a01a834f8ac6b83d06595987f8227da0d8433ad8f06e11b6d7cba22424
+
+# The engine is the assembly program. The Rust program in stro/ is a different
+# one, the author's version for development: it is not built.
+count = stro4k/src/combined.asm
+count = stro4k/src/common.asm
+count = stro4k/src/evaluate.asm
+count = stro4k/src/game.asm
+count = stro4k/src/movegen.asm
+count = stro4k/src/search.asm
+count = stro4k/src/uci.asm
+keep = STRO4K
+
+# The author's build program downloads code, so it is not run. These are its two
+# steps with its linker options. Its defines are left at the values in the source
+# (4 threads and a 32 MB table, as in build4kdefault), and AVX-512 is off.
+build = /tools/nasm/usr/bin/nasm -f elf64 -I stro4k/src/ -o combined.o stro4k/src/combined.asm
+build = ld -m elf_x86_64 --static -O3 --gc-sections --as-needed --omagic -o STRO4K combined.o
+run = ./STRO4K
+
+# The author's 4 KB file (4,082 bytes by its README) is the program compressed
+# and packed behind a shell script. Compressed programs are a category of their
+# own; here the source is counted and the program is not packed.
+
+# The engine reads "position startpos" only, no FEN, and needs "wtime" and
+# "winc" (or "btime" and "binc") in "go", which the family's uci.go gives.
+color = both
+
+# In a short trial the engine sent nothing when the game was already over by
+# checkmate, stalemate or repetition. By the source, its three helper threads
+# look for the signal to stop only in a position that is searched further, and
+# the first thread waits for them. It then has to be stopped, and meanwhile it
+# keeps the processor busy.

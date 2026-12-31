@@ -1,0 +1,11 @@
+4k-c ILLEGAL OR UNCLEAR: 52 | albatross: 48 legal moves, 0 without a move, 0 asked after the end; birdie: 120 legal moves, 0 without a move, 0 asked after the end; eagle: 63 legal moves, 0 without a move, 52 asked after the end; game: 547 legal moves, 0 without a move, 0 asked after the end; par: 86 legal moves, 0 without a move, 0 asked after the end
+    eagle-checkmate-by-castle a8a8 a move after the end of the game
+    eagle-checkmate-by-castle a8a8 a move after the end of the game
+    eagle-checkmate-by-en-passant a8a8 a move after the end of the game
+    eagle-checkmate-by-en-passant a8a8 a move after the end of the game
+    eagle-checkmate-by-promotion a8a8 a move after the end of the game
+    eagle-checkmate-by-promotion a8a8 a move after the end of the game
+    eagle-checkmate-double-check-black a8a8 a move after the end of the game
+    eagle-checkmate-double-check-black a8a8 a move after the end of the game
+    eagle-checkmate-fools-white a1a1 a move after the end of the game
+    eagle-checkmate-fools-white a1a1 a move after the end of the game

@@ -1,0 +1,43 @@
+format = 1
+name = fcp
+title = FCP
+family = forth
+source = https://gist.githubusercontent.com/fogus/1478126/raw
+sha256 = 328536a0ed330f1c3e56c4bce3ca6e43d2317af9c3c1769bea0189c4ddd85f8d
+more-source = https://www.quirkster.com/iano/forth/FCP-BOOK.F edf6326c88caca8303590f93b771b6e1cb34c048283661189bea52d21d1ebdd4
+
+# The first file is saved under the name "raw"; it is the author's FCP.F.
+source-name = FCP.F
+count = FCP.F
+# FCP.F ends with "INCLUDE fcp-book.f", so the book is loaded at every start.
+count = FCP-BOOK.F
+keep = FCP.F
+keep = FCP-BOOK.F
+
+# The program asks for the book by a name in small letters. The copy changes the
+# names only.
+run = sh -c 'cp FCP-BOOK.F fcp-book.f && GFORTHPATH=/tools/gforth/usr/share/gforth/0.7.3:. exec stdbuf -oL /tools/gforth/usr/bin/gforth -i /tools/gforth/usr/lib/x86_64-linux-gnu/gforth/0.7.3/gforth.fi FCP.F'
+
+color = both
+setup = yes
+clock = no
+
+# The author's command for the time of one move, in seconds. Without it a search
+# only ends at the deepest ply.
+text.new = 1 st
+# "domove e2e4" enters a move, "go" makes the computer move (fcp-help).
+text.type = domove {from}{to}{promo}
+text.go = go
+text.prompt = *ok
+# "Move found: e2-e4", after "Book " for a book move. Captures are e4xd5,
+# promotions e7-e8=q. "ep" follows an en passant capture, as in g5xf6ep: the driver
+# takes that ending off.
+text.move = *Move found: {move}
+text.reject = *Illegal move.*
+text.reject = *Can't move there.*
+text.reject = *Malformed move.*
+
+say.checkmate = * is checkmated*
+say.stalemate = Stalemate*
+say.repetition = Draw by repetition*
+say.fifty = Draw by fifty-move rule*

@@ -1,0 +1,11 @@
+firstchess ILLEGAL OR UNCLEAR: 162 | game: 0 legal moves, 0 without a move, 0 asked after the end; par: 0 legal moves, 0 without a move, 0 asked after the end
+    game-001 a8a8 illegal
+    game-002 a8a8 illegal
+    game-003 a8a8 illegal
+    game-004 a8a8 illegal
+    game-005 a8a8 illegal
+    game-006 a8a8 illegal
+    game-007 a8a8 illegal
+    game-008 a8a8 illegal
+    game-009 a8a8 illegal
+    game-010 a8a8 illegal

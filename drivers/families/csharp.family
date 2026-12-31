@@ -1,0 +1,21 @@
+format = 1
+name = csharp
+title = C#
+
+# C# engines that speak UCI, built and run with the .NET SDK named below.
+connection = uci
+tool = dotnet-9.0.321
+
+# The build line of an engine file names its project, so it is not here. It has
+# to leave the program as out/engine.dll with out/engine.runtimeconfig.json.
+#
+# EnableWriteXorExecute=0: without it the runtime ends at once with "File size
+# limit exceeded", because it makes a file larger than the limit allows.
+# EnableDiagnostics=0: no sockets for debuggers. Neither changes a move.
+run = env DOTNET_EnableWriteXorExecute=0 DOTNET_EnableDiagnostics=0 /tools/dotnet-9.0.321/dotnet out/engine.dll
+setup = yes
+clock = yes
+
+# Address space, not memory in use.
+memory = 4096
+processes = 64

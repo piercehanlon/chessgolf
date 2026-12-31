@@ -1,0 +1,13 @@
+format = 1
+name = forth
+title = Forth
+
+# A Forth program that reads typed lines and prints lines is run by Gforth
+# 0.7.3, the folder gforth under $CHESSGOLF_TOOLS. The folder is unpacked, not
+# installed, so the run line has to name where Gforth finds its files
+# (GFORTHPATH) and its own image (-i). The engine file gives the run line.
+# Gforth prints what it reads and " ok" after a line that it has done.
+tool = gforth
+connection = text
+memory = 1024
+processes = 16

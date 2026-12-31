@@ -1,0 +1,1 @@
+tinychess-wegner no illegal move. 0 | albatross: 0 legal moves, 54 without a move, 0 asked after the end; birdie: 0 legal moves, 76 without a move, 0 asked after the end; eagle: 0 legal moves, 18 without a move, 16 asked after the end; par: 0 legal moves, 22 without a move, 0 asked after the end

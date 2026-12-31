@@ -1,0 +1,15 @@
+format = 1
+name = regex-stand-in
+title = Regular expression stand-in
+family = regex
+
+run = python3 -I stand-in.py {how}
+
+color = black
+setup = no
+clock = no
+text.type = {from}{to}
+text.prompt = *Enter Your Move:
+# A prompt stays in front of the next line.
+text.move = *move {move}
+say.checkmate = *Checkmate*

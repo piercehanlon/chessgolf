@@ -1,0 +1,42 @@
+format = 1
+name = firstchess
+title = FirstChess
+family = c
+connection = text
+source = http://devwebcl.atarionline.pl/cc65/firstchess.c
+sha256 = dac95a321a41ad86d6d74dab5d5105d39192b9c9468e9a1302b8b1ce58fbb491
+
+count = firstchess.c
+keep = engine
+
+# The source was written for cc65. It includes conio.h, which GCC does not have,
+# and uses nothing from it, so the build makes an empty file of that name and
+# looks for headers in the build folder. Nothing else is changed.
+free-setting = -I.
+build = sh -c ': > conio.h && gcc -O2 -std=gnu89 -I. -o engine firstchess.c'
+compiler = gcc --version
+# It prints with printf() and never flushes (main), so output must not be
+# buffered.
+run = stdbuf -o0 ./engine
+
+# The computer always plays Black (main, "computer_side = BLACK") and answers
+# each typed move by itself, so we cannot enter both sides.
+color = black
+setup = no
+# The search depth is fixed (main, "max_depth = 5"). No time is read.
+clock = no
+
+# A typed move is two squares and a letter for the new piece (main).
+text.type = {from}{to}{promo}
+# Its move is printed as "Search result: move = e7e5; nodes = ..." (ComputerThink).
+# The program then makes another move on its own board than the one it prints:
+# main calls MakeMove(), which plays the move tried last in the search.
+text.move = *Search result: move = {move}; *
+text.prompt = fc>
+text.reject = Illegal move.
+
+# It prints no words about results.
+# Seen: it answers a8a8. Search() takes its bounds as unsigned char, so -MATE and
+# MATE arrive as 240 and 16 with any C compiler, cc65 too, and no move is ever
+# stored. The settings that make char unsigned, numbers wrap around or structures
+# packed change nothing.

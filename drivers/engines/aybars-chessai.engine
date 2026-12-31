@@ -1,0 +1,52 @@
+format = 1
+name = aybars-chessai
+title = Aybars_ChessAI
+family = web
+source = git:https://github.com/cuneytinan/Aybars_ChessAI
+sha256 = f3d64aadb42ed87a1005310eee23b389911496794b736a9196889425f61202a0
+
+# Each page has one script, which plays the chess and draws the board.
+script = index.html 1
+script = black.html 1
+keep = index.html
+keep = black.html
+
+# Nothing to build. There is one page for each color that the engine plays:
+# index.html sets D=0 (it plays Black), black.html sets D=8 (it plays White).
+
+color = both
+setup = no
+# The page thinks for a fixed time: O=2e3.
+clock = no
+
+web.page.black = index.html
+web.page.white = black.html
+# Each cell has the id of its square, 16 times the rank plus the file:
+#   `<td onclick=S(+id) id=${w^112}>`  (black.html: id=${w^7})
+# Seen in both pages: id 0 is a1, with a queen on id 3 and a king on id 4.
+web.square = [id="{0x88}"]
+# Y[N]='\xA0♟♚♛♞♜♝'[p&7], with white text for White.
+web.king = ♚
+web.letter.q = ♛
+web.letter.r = ♜
+web.letter.b = ♝
+web.letter.n = ♞
+# p[N]='3♕5♖6♗4♘'.replace(/(.)(.)/g,`<button onclick=A($1)>$2`)
+web.promote.q = #p button:text-is("♕")
+web.promote.r = #p button:text-is("♖")
+web.promote.b = #p button:text-is("♗")
+web.promote.n = #p button:text-is("♘")
+# <p id=q> shows the state of the game, such as "M=0  R=1", with "C!" for check.
+web.message = #q
+
+# The words come from this line of the source:
+#   T()?t?'B#':'W#':'SM':e<9&&l()?'DP':$>2?'3R':n>99?'50':0
+# Seen in games: after checkmate the whole message is B# (Black has mated) or
+# W# (White has mated). SM, DP, 3R and 50 are taken from the source: no game
+# reached those endings, so they have not been seen.
+say.checkmate = B#
+say.checkmate = W#
+say.stalemate = SM
+say.dead = DP
+say.repetition = 3R
+say.fifty = 50

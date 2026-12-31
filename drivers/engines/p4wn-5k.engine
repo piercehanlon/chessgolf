@@ -1,0 +1,47 @@
+format = 1
+name = p4wn-5k
+title = P4wn 5K
+family = web
+source = git:https://github.com/douglasbagnall/p4wn
+sha256 = 32ec95bc6f536b3b95030362833a4304356deabfe7a107948733fb38699adaf9
+script = 5k/index.html 1
+keep = 5k/index.html
+# The pictures of the pieces. They are only shown.
+show = 5k/0.gif
+show = 5k/1.gif
+show = 5k/2.gif
+show = 5k/3.gif
+show = 5k/4.gif
+show = 5k/5.gif
+show = 5k/6.gif
+show = 5k/9.gif
+show = 5k/10.gif
+show = 5k/11.gif
+show = 5k/12.gif
+show = 5k/13.gif
+show = 5k/14.gif
+# Black only. `B` picks up only pieces of the side to move (`M==(a&8)`), the
+# user moves first, and the script answers in the same click (`Z(2,M,...)`).
+# No button makes it move first. `onload="H()"` only prepares the script.
+color = black
+setup = no
+clock = no
+web.page.black = 5k/index.html
+# Each square is a picture named `i` and its square of a board of 10 by 12,
+# a1 = 21 (`d.images[x].src=y+'.gif'`). The piece is read from the picture's
+# name: 0 is empty, 1 to 6 are White's pawn, rook, knight, bishop, queen and
+# king, and 9 to 14 are Black's.
+web.square = img[name="i{mailbox-up}"]
+web.read = src
+web.empty = 0.gif
+web.white = 1.gif 2.gif 3.gif 4.gif 5.gif 6.gif
+web.king = 6.gif 14.gif
+web.letter.q = 5.gif 13.gif
+web.letter.r = 2.gif 10.gif
+web.letter.b = 4.gif 12.gif
+web.letter.n = 3.gif 11.gif
+# The new piece is chosen in a list before the move: Q, B, kn, R (`R[s]+=4-b`).
+web.promote.q = select[name="h"] option:nth-child(1)
+web.promote.r = select[name="h"] option:nth-child(4)
+web.promote.b = select[name="h"] option:nth-child(2)
+web.promote.n = select[name="h"] option:nth-child(3)

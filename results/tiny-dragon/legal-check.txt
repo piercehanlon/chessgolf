@@ -1,0 +1,11 @@
+tiny-dragon ILLEGAL OR UNCLEAR: 160 | game: 480 legal moves, 0 without a move, 0 asked after the end; par: 1 legal moves, 0 without a move, 0 asked after the end
+    game-001 b8b7 illegal
+    game-002 b8b7 illegal
+    game-003 b8b7 illegal
+    game-004 b8b7 illegal
+    game-005 b8b7 illegal
+    game-006 b8b7 illegal
+    game-007 b8b7 illegal
+    game-008 b8b7 illegal
+    game-009 b8b7 illegal
+    game-010 b8b7 illegal

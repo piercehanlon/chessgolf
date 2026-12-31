@@ -1,0 +1,53 @@
+format = 1
+name = phalanx
+title = Phalanx
+family = c
+connection = xboard
+source = https://deb.debian.org/debian/pool/main/p/phalanx/phalanx_25.orig.tar.gz
+sha256 = b3874d5dcd22c64626b2c955b18b27bcba3aa727855361a91eab57a6324b22dd
+
+# The .c files of OBJ in the makefile, and their header. getopt.c is not in that
+# list and is not compiled.
+count = phalanx.c
+count = bcreate.c
+count = search.c
+count = io.c
+count = data.c
+count = evaluate.c
+count = genmoves.c
+count = moving.c
+count = hash.c
+count = static.c
+count = levels.c
+count = book.c
+count = killers.c
+count = endgame.c
+count = learn.c
+count = easy.c
+count = phalanx.h
+keep = phalanx-bin
+
+# The books (pbook.phalanx, sbook.phalanx) and the opening names (eco.phalanx)
+# are neither counted nor copied: it works without them.
+# The options are those of the makefile, without -mtune=native, which depends on
+# the computer that builds, and without -DGNUFUN, which adds long names for the
+# command line options.
+# The makefile's option. It only selects which names the library declares.
+free-setting = -D_GNU_SOURCE
+build = gcc -O3 -Wall -std=gnu89 -D_GNU_SOURCE -o phalanx-bin phalanx.c bcreate.c search.c io.c data.c evaluate.c genmoves.c moving.c hash.c static.c levels.c book.c killers.c endgame.c learn.c easy.c
+run = ./phalanx-bin
+
+color = both
+# "setboard", and both sides can be entered (command()).
+setup = yes
+# It takes "level", "st" and "time" (command()).
+clock = yes
+
+# The results that it prints (io.c). "Drawn game" stands for every draw but
+# stalemate. Seen: every one but the two resignations.
+say.checkmate = 1-0 {White mates}
+say.checkmate = 0-1 {Black mates}
+say.stalemate = 1/2-1/2 {Stalemate}
+say.draw = 1/2-1/2 {Drawn game}
+say.resign = 0-1 {White resigns}
+say.resign = 1-0 {Black resigns}

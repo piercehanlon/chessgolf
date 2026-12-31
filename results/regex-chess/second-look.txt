@@ -1,0 +1,4 @@
+regex-chess | game-009 | stopped fault: refused a2a3 | asked again: info string fault refused a2a3 | not legal; 20 legal moves here
+    position startpos moves a2a3
+regex-chess | game-054 | stopped fault: refused a2a4 | asked again: info string fault refused a2a4 | not legal; 20 legal moves here
+    position startpos moves a2a4

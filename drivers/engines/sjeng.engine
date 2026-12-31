@@ -1,0 +1,77 @@
+format = 1
+name = sjeng
+title = Sjeng 11.2
+family = c
+connection = xboard
+source = https://deb.debian.org/debian/pool/main/s/sjeng/sjeng_11.2.orig.tar.gz
+sha256 = b4538d225bdcacd788df4be00f585d279e51ae899974be23baff44f385b151de
+
+# The files that Makefile.am names. blob2.c, which includes them all again, is
+# not used. The opening books are for other variants of chess, and sjeng.rc, a
+# sample file of settings, is not needed: without it the program uses its own
+# values (rcfile.c, read_rcfile()). Neither is counted or copied.
+count = attacks.c
+count = book.c
+count = crazy.c
+count = draw.c
+count = ecache.c
+count = epd.c
+count = eval.c
+count = learn.c
+count = leval.c
+count = moves.c
+count = neval.c
+count = newbook.c
+count = partner.c
+count = probe.c
+count = proof.c
+count = rcfile.c
+count = search.c
+count = see.c
+count = segtb.c
+count = seval.c
+count = sjeng.c
+count = ttable.c
+count = utils.c
+count = extvars.h
+count = protos.h
+count = sjeng.h
+count = squares.h
+keep = engine
+
+# newbook.c does not compile without the GNU database library (gdbm), which it uses for the
+# opening books that its command "book" builds and that it looks up in other variants of chess.
+# It is a general library of the system, without chess, like the other libraries: not counted.
+# Its header and its link name come from the folder of the tool gdbm.
+tool = gdbm
+# Every file includes config.h, which the program's configure script writes. The
+# build makes it empty and gives the two names that the source reads on Linux:
+# the version, which it prints, HAVE_LIBGDBM, without which newbook.c stops, and HAVE_SELECT, with which it notices a command
+# while it searches (utils.c, interrupt()). The others that configure would set
+# are not read, or choose a timer that Linux no longer has (sys/timeb.h).
+setting = -DVERSION="11.2"
+setting = -DHAVE_SELECT
+setting = -DHAVE_LIBGDBM
+build = touch config.h
+build = gcc -O2 -std=gnu89 -fcommon -DVERSION='"11.2"' -DHAVE_SELECT -DHAVE_LIBGDBM -I/tools/gdbm/include -o engine attacks.c book.c crazy.c draw.c ecache.c epd.c eval.c learn.c leval.c moves.c neval.c newbook.c partner.c probe.c proof.c rcfile.c search.c see.c segtb.c seval.c sjeng.c ttable.c utils.c -L/tools/gdbm/lib -lgdbm -lm
+# Where the header and the library of gdbm are, and the library itself (see above).
+free-setting = -I/tools/gdbm/include
+free-setting = -L/tools/gdbm/lib
+free-setting = -lgdbm
+# The source defines the same variable in several files.
+free-setting = -fcommon
+compiler = gcc --version
+run = ./engine
+
+color = both
+setup = yes
+clock = yes
+# Its tables take some hundreds of megabytes (rcfile.c, sizes without sjeng.rc).
+memory = 1024
+
+# What it prints at the end of a game (sjeng.c, after think()).
+say.checkmate = 0-1 {Black Mates}
+say.checkmate = 1-0 {White Mates}
+say.fifty = 1/2-1/2 {Fifty move rule}
+say.repetition = 1/2-1/2 {3 fold repetition}
+say.draw = 1/2-1/2 {Draw}

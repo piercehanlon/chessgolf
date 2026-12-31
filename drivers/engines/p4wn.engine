@@ -1,0 +1,32 @@
+format = 1
+name = p4wn
+title = P4wn
+source = git:https://github.com/douglasbagnall/p4wn
+sha256 = 32ec95bc6f536b3b95030362833a4304356deabfe7a107948733fb38699adaf9
+# The two scripts that `src/index.html` loads. `resolutionawareness.js` is in a
+# comment there and is not loaded.
+count = src/engine.js
+count = src/display.js
+keep = src/engine.js
+keep = src/display.js
+
+connection = uci
+# The page shows its pieces as pictures, which the driver cannot read. The lines
+# here load `engine.js` and do what `display.js` does: `p4_new_game`, `move` with
+# two squares for each move, and for the answer `findmove(3)` (the default level
+# 2 plus 1, with `P4WN_ADAPTIVE_LEVELS = false`) and `move`, which takes a queen
+# for a new piece as the page does by default. The move text that the page logs
+# is printed, and like the page no move is made after mate or stalemate. They
+# know no chess. `-e` only gives these lines to node.
+run = node -e 'const fs=require("fs"),vm=require("vm");vm.runInThisContext(fs.readFileSync("src/engine.js","utf8"));let g,r;require("readline").createInterface({input:process.stdin}).on("line",l=>{const w=l.trim().split(" ");if(w[0]=="uci")console.log("uciok");else if(w[0]=="isready")console.log("readyok");else if(w[0]=="quit")process.exit();else if(w[0]=="position"){g=p4_new_game();r=null;for(const u of w.slice(3)){r=g.move(u.slice(0,2),u.slice(2,4),{q:12,r:4,n:6,b:8}[u[4]]);if(!r.ok){console.log("refused "+u);process.exit(1)}}}else if(w[0]=="go"){if(r){console.log("moved "+r.string);if(r.flags&4){console.log("bestmove");return}}const m=g.findmove(3),u=p4_stringify_point(m[0])+p4_stringify_point(m[1]),a=g.move(m[0],m[1]);if(a.ok){console.log("moved "+a.string);console.log("bestmove "+u)}else console.log("bestmove")}})'
+# node reads the lines above from its command line.
+free-setting = -e
+memory = 4096
+color = both
+setup = yes
+clock = no
+# `p4_move2string` ends the move text with `#` for mate and with " stalemate".
+# A position that could be claimed as a draw only shows a button, which the user
+# presses, so it is no report of the engine.
+say.checkmate = moved *#
+say.stalemate = moved * stalemate

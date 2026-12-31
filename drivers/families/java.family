@@ -1,0 +1,50 @@
+format = 1
+name = java
+title = Java
+
+# Applets and other AWT components that are played with the mouse. The host in
+# drivers/java/ runs one without a screen: it types clicks and prints the board
+# that the component draws. It knows no chess (see AppletHost.java).
+#
+# What the host changes is the Java library and not the engine: the library's
+# headless flag is false while the component is constructed (Add-Opens in the
+# manifest of play.jar), and a subclass returns our picture from getGraphics().
+# On Debian and Ubuntu the Java library links to settings in /etc, which the
+# sandbox does not show: give build.py and driver `--ro /etc/java-17-openjdk`.
+connection = text
+
+# The folder of drivers/ with our host, copied into the build folder as host/.
+# The Java library of Debian and Ubuntu links to its settings below /etc.
+read-only = /etc/java-17-openjdk
+
+host = java
+build = sh host/make.sh
+
+# The arguments are the size of the component and the board as it is first
+# drawn, from which the host learns how each piece looks.
+run = java -Xms16m -Xmx64m -Xss16m -jar play.jar 320 320 rnbqkbnr pppppppp ........ ........ ........ ........ PPPPPPPP RNBQKBNR
+
+# A component cannot be set up in a position, and has no clock.
+setup = no
+clock = no
+# Two clicks cannot say which piece a pawn becomes.
+promo.name = no
+
+# Java reserves far more address space than it uses. On 16 processors with
+# OpenJDK 17, the lead engine peaks at 3470 MB of address space, 76 MB of memory
+# in use and 27 threads. It starts with 3072 MB and not with 2560 MB.
+memory = 4096
+processes = 64
+
+text.board = rows
+text.row = ????????
+text.empty = .
+text.pieces = PNBRQKpnbrqk
+text.king = K k
+text.letters.q = Q q
+text.letters.r = R r
+text.letters.b = B b
+text.letters.n = N n
+text.type = {from}{to}
+text.reject = not taken
+compiler = javac -J-Xms16m -J-Xmx256m -J-XX:+UseSerialGC --version

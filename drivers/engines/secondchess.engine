@@ -1,0 +1,36 @@
+format = 1
+name = secondchess
+title = SecondChess
+family = c
+connection = xboard
+source = git:https://github.com/emdio/secondchess
+sha256 = 00b0d182d0742415717d45a9614a4f8e87c075a168a9d4005d07d561790a8e01
+
+count = secondchess.c
+keep = chess
+
+# The author's Makefile: gcc with -O3 and -funroll-loops. The saved copy also
+# holds programs for Linux and Windows, which are not used, so the one built here
+# gets another name.
+# Search() calls Quiescent() before it is declared, which GCC now refuses. The
+# option only turns that error off.
+build = gcc -O3 -funroll-loops -Wno-implicit-function-declaration -o chess secondchess.c
+run = ./chess
+
+color = both
+# "force" lets both sides be entered (xboard()).
+setup = yes
+# It searches a fixed depth of 4 and reads no time (main(), ComputerThink()).
+clock = no
+
+# The word "xboard" switches to this mode (main()). A new piece is read as a
+# small letter (xboard(), "Bad letter for promo").
+# It has no "level" or "feature" commands, so do not wait long for features.
+xboard.level = no
+xboard.wait = 500
+# It has no "ping". An unknown line gets "Error (unknown command): <line>"
+# (xboard()), which shows that the moves sent before it were taken in.
+xboard.sync = zzsync
+
+# No ruling words. With no legal move it prints whatever is in the move that
+# its search never filled (ComputerThink()).

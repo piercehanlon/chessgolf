@@ -1,0 +1,41 @@
+format = 1
+name = micropython-sunfish
+title = micropython-sunfish
+family = python
+source = git:https://github.com/jacklinquan/micropython-sunfish
+sha256 = 3726b2fb6cd1005a4aba8ff815a267b3ec049a81d0b17fbeadf5f95cbeb36b40
+
+count = sunfish.py
+keep = sunfish.py
+
+connection = text
+# It is written for MicroPython (README.md). Python 3 reads it, but its main()
+# calls time.ticks_ms() and time.ticks_diff(), which only MicroPython's standard
+# library has, and stops at its first answer without them. The two lines before
+# the start stand in for these two clock functions. sunfish.py is run unchanged.
+free-setting = -c 'import runpy, time; time.ticks_ms = lambda: int(time.monotonic() * 1000); time.ticks_diff = lambda a, b: a - b; runpy.run_path("sunfish.py", run_name="__main__")'
+run = python3 -c 'import runpy, time; time.ticks_ms = lambda: int(time.monotonic() * 1000); time.ticks_diff = lambda a, b: a - b; runpy.run_path("sunfish.py", run_name="__main__")'
+
+# The person at the keyboard is White: main() reads a move first (README.md,
+# "Gameplay" and "Limitations"). Only White's moves can be entered. The game()
+# generator is for another program to call and is not used.
+color = black
+setup = no
+# It searches for a fixed time, about 1 second (main()).
+clock = no
+
+# "Your move: " and then two squares, such as e2e4. re.match reads only the
+# first four characters, and a pawn always becomes a queen (Position.move). A
+# move that gen_moves() does not list brings only the prompt again.
+text.type = {from}{to}
+promo.name = no
+text.prompt = Your move:*
+text.move = My move:*{move}
+text.reject = Please enter a move like*
+
+# "Checkmate!" is printed before the move when the search scores it as mate
+# (main()). "You won" and "You lost" are said to the person, who is White, once
+# a king has been captured.
+say.checkmate = Checkmate!
+say.white-wins = You won
+say.black-wins = You lost

@@ -1,0 +1,1 @@
+super-micro-chess no illegal move. 0 | albatross: 46 legal moves, 0 without a move, 0 asked after the end; birdie: 102 legal moves, 68 without a move, 0 asked after the end; eagle: 62 legal moves, 80 without a move, 76 asked after the end; game: 1559 legal moves, 0 without a move, 0 asked after the end; par: 70 legal moves, 0 without a move, 0 asked after the end

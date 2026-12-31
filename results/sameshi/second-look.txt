@@ -1,0 +1,4 @@
+sameshi | game-001 | illegal b6b4 | replayed from the start: the same answers, then b6b4 again | a double step from the wrong row
+sameshi | game-004 | illegal b6b4 | replayed from the start: the same answers, then b6b4 again | a double step from the wrong row
+sameshi | game-044 | illegal b7h1 | replayed from the start: the same answers, then b7h1 again | its own king would be in check
+sameshi | the other 62 invalid results | not replayed | the same kind as the first two

@@ -1,0 +1,9 @@
+chess-4kb ILLEGAL OR UNCLEAR: 8 | albatross: 48 legal moves, 0 without a move, 0 asked after the end; birdie: 119 legal moves, 0 without a move, 0 asked after the end; eagle: 60 legal moves, 54 without a move, 52 asked after the end; game: 939 legal moves, 2 without a move, 0 asked after the end; par: 81 legal moves, 0 without a move, 0 asked after the end
+    birdie-mate-next-black-4 a8a4 illegal
+    birdie-mate-next-black-4 a8a4 illegal
+    par-follows-castling-black-long d1c2 illegal
+    par-follows-castling-black-long d1c2 illegal
+    par-opponent-castles-black-long-check b1a3 illegal
+    par-opponent-castles-black-long-check b1a3 illegal
+    par-opponent-castles-white-long-check h4c4 illegal
+    par-opponent-castles-white-long-check h4c4 illegal

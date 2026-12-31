@@ -1,0 +1,7 @@
+toledo-chess-ioccc-2005 ILLEGAL OR UNCLEAR: 6 | game: 2506 legal moves, 0 without a move, 0 asked after the end; par: 1 legal moves, 0 without a move, 0 asked after the end
+    game-024 b4c3 illegal
+    game-043 f8c5 illegal
+    game-074 h4h3 illegal
+    game-095 e4e3 illegal
+    game-154 b4b3 illegal
+    game-156 e8c8 illegal

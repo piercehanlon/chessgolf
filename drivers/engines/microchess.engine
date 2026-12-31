@@ -1,0 +1,58 @@
+format = 1
+name = microchess
+title = Microchess
+family = 6502
+source = https://www.benlo.com/files/Microchess6502.txt
+sha256 = 0dd323338f8ed4f233a1f2c9012ef124030b8940fadf04f48c957b695cf81f31
+
+# Peter Jennings' program for the KIM-1, in the version that works over a serial
+# line. No assembler at hand takes its directives, so ours reads it unchanged.
+# It also names "cpu 65c02" and uses PHY and PLY in its added printing code.
+count = Microchess6502.txt
+keep = emu
+keep = microchess.bin
+build = sh host/make.sh
+build = ./asm6502 Microchess6502.txt -o microchess.bin
+
+# The source puts the program at $1000 and the serial chip at $7F70 to $7F73.
+# Keys: C sets up the board, P makes it play, E swaps the sides, and a move is
+# the digits of two squares and Enter. A square is its row and column as the
+# printed board numbers them. With the computer playing White, row 0 is rank 1
+# and column 0 is the h file. After E it plays Black: row 0 is rank 8 and column
+# 0 is the a file. We press E once, when it is first asked to play Black.
+# The board is printed with two signs for each square, which the driver cannot
+# read, so the move is taken from the three bytes under the board: piece, from,
+# to. The emulator adds them as a "move" line.
+run = ./emu --cpu 65c02 --load 1000=microchess.bin --start 1000 --serial data=7f70,status=7f71,ready=08,empty=10 --boot C --type '{from}{to}\r' --go-keys P --ranks 12345678 --files hgfedcba --flip-keys E --flip-ranks 87654321 --flip-files abcdefgh --answer '?? {from} {to}' --piece-lists 50,60 --pawn-places 8,9,a,b,c,d,e,f --new-piece q=1 --new-piece r=2,3 --new-piece b=4,5 --new-piece n=6,7 --removed cc
+
+color = both
+setup = yes
+
+# The manual (https://benlo.com/microchess/Kim-1Microchess.html, "Entering your
+# move" and "Special moves"): a move moves one piece. Castling is two moves, the
+# king and then the rook, also to finish the computer's own castling, and en
+# passant is the pawn onto the captured one and then forward. "+" marks for the
+# emulator an entry that another one of the same turn follows.
+text.one-piece = +{from}{to}
+
+# The manual gives about 100 seconds for a move at the normal level on the
+# KIM-1. The emulator runs as fast as the host does; its cycle lines give the
+# machine's time.
+
+# It has no promotion of its own. For the user's new piece the manual
+# ("Queening pawns") says to leave the program with the machine's monitor, put
+# CC, a captured piece, where the pawn's place is kept, and put the square where
+# the queen's place is kept (0061 for one side, 0051 for the other). The
+# emulator does this after the typed move. The place in the list says the kind
+# (table "Memory locations for the pieces"): 1 the queen, 2 and 3 the rooks, 4
+# and 5 the bishops, 6 and 7 the knights, 8 to F the pawns. Only a piece that is
+# not on the board is free, so a second queen cannot be kept, as the manual
+# says. The program's own pawn on the last row stays a pawn.
+
+text.go = go
+text.type = {from}{to}{promo}
+text.move = move {move}
+
+# "MATE LDA #$FF ; RESIGN OR STALEMATE": it then shows FF FF FF. The sign has two
+# meanings, so it is neither a ruling nor a resignation, only an empty move.
+sign.none = FF FF FF

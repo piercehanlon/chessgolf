@@ -1,0 +1,53 @@
+format = 1
+name = micro-max-16
+title = micro-Max 1.6
+family = c
+connection = text
+source = https://home.hccnet.nl/h.g.muller/umax1_6.c
+sha256 = 0a84907295c9f460c9bf2e21002b0819158136ec16fd549c029766e57308fec9
+
+count = umax1_6.c
+keep = umax
+
+# The source is written in the old form of C, where types can be left out, such
+# as that of main(), so the version of the language is named. It includes no
+# header.
+# Seen: it builds with these settings and GCC, with warnings.
+build = gcc -O2 -std=gnu89 -o umax umax1_6.c
+# It prints with printf() and never flushes (main), so output must not be
+# buffered.
+run = stdbuf -o0 ./umax
+
+color = both
+# It moves for the side whose turn it is when it reads an empty line, so the
+# moves of both sides can be typed (main, "if(*c-10)").
+setup = yes
+# The search stops after a fixed number of nodes (D, "N<1e6"). No time is read.
+clock = no
+
+# The board is printed before each line is read: eight lines, rank 8 first, each
+# square after a blank (main: printf(" %c",...)). The signs are those of the
+# array n[]: "+" is a black pawn and "*" a white pawn, capitals are White.
+text.board = rows
+text.row = *? ? ? ? ? ? ? ?
+text.empty = .
+text.pieces = +nkbrq*NKBRQ
+text.king = K k
+text.letters.q = Q q
+text.letters.r = R r
+text.letters.b = B b
+text.letters.n = N n
+
+# A typed move is two squares, such as e2e4 (main reads the first four signs).
+# For the new piece the author's comment at the top says "accepts
+# under-promotions: type 1,2,3 (=R,B,N) after input move". Without a digit the
+# pawn becomes a queen (D, "b[y]|=7" and "P-c>5").
+text.type = {from}{to}{promo}
+text.promo.q =
+text.promo.r = 1
+text.promo.b = 2
+text.promo.n = 3
+# An empty line makes the computer move (main, "if(*c-10)").
+text.go =
+
+# No ruling words: it prints only the board.

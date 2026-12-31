@@ -1,0 +1,32 @@
+format = 1
+name = toledo-atomchess-reloaded
+title = Toledo Atomchess Reloaded
+family = x86-16
+source = git:https://github.com/nanochess/Toledo-Atomchess
+sha256 = 80b6668e4670940e520a22c8a00b4082a9c36732a0001e12afac3ca1688bd916
+
+# Oscar Toledo G.'s program with full moves.
+count = toledo_atomchess_reloaded.asm
+keep = atomr.com
+keep = host/pc16.py
+tool = unicorn
+tool = nasm
+# com_file = 1 builds the .com file, as the source says at its top. The boot
+# version reads its second half from disk, which the emulator does not have.
+setting = -Dcom_file=1
+build = /tools/nasm/usr/bin/nasm -f bin -Dcom_file=1 toledo_atomchess_reloaded.asm -o atomr.com
+
+# It reads a move as four keys, such as d2d4, and prints the board after that
+# move and again after its own. It reads the timer at port 40h to choose among
+# equal moves; seed= fixes the sequence that it gets.
+run = env PYTHONPATH=/tools/unicorn/usr/lib/python3/dist-packages LD_LIBRARY_PATH=/tools/unicorn/usr/lib/x86_64-linux-gnu python3 -B host/pc16.py file=atomr.com mode=com seed=1
+
+# The player is White and the computer answers each typed move by itself, so it
+# plays Black and we cannot enter both sides.
+color = black
+setup = no
+
+# "Full chess movements (except promotion only to queen)".
+promo.name = no
+
+text.type = {from}{to}

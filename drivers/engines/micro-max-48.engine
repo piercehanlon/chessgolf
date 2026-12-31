@@ -1,0 +1,48 @@
+format = 1
+name = micro-max-48
+title = micro-Max 4.8
+family = c
+connection = text
+source = https://home.hccnet.nl/h.g.muller/umax4_8.c
+sha256 = 447cd24da6275221a1e9564d9282cb69f019b6c521dde1f063b9eb7de3fd34eb
+
+count = umax4_8.c
+keep = umax
+
+# The source is written in the old form of C, where types can be left out, such
+# as that of main(), so the version of the language is named. It includes no
+# header.
+# Seen: it builds with these settings and GCC, with warnings.
+build = gcc -O2 -std=gnu89 -o umax umax4_8.c
+# It prints with printf() and never flushes (main), so output must not be
+# buffered.
+run = stdbuf -o0 ./umax
+
+color = both
+# It moves for the side whose turn it is when it reads an empty line, so the
+# moves of both sides can be typed (main, "play loop").
+setup = yes
+# The search stops after a fixed number of nodes (D, "N<1e6"). No time is read.
+clock = no
+
+# The board is printed before each line is read: eight lines, rank 8 first, eight
+# signs with no blank between them (main: printf("%c",...)). "+" is a black pawn
+# and "*" a white pawn, capitals are White.
+text.board = rows
+text.row = ????????
+text.empty = .
+text.pieces = +nkbrq*NKBRQ
+text.king = K k
+text.letters.q = Q q
+text.letters.r = R r
+text.letters.b = B b
+text.letters.n = N n
+
+# A typed move is two squares, such as e2e4 (main reads the first four signs).
+# It reads no sign for the new piece: a pawn that reaches the last row becomes a
+# queen (D, "V=y+r+1&S?647-p").
+text.type = {from}{to}
+# An empty line makes the computer move (main, "if(*c-10)").
+text.go =
+
+# No ruling words: it prints only the board.

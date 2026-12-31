@@ -1,0 +1,33 @@
+format = 1
+name = 4k-c
+title = 4k.c
+family = c
+connection = uci
+source = git:https://github.com/GediminasMasaitis/4k-dot-c
+sha256 = f2d5720da3b3ace936028d08ce534d9e96d2eeae88b95fb7fe048eb23620b82a
+
+count = 4k.c
+keep = 4kc
+
+# The author's "make" without options builds the full engine, with the C library:
+# -DFULL -DNDEBUG -static -O3 -pthread -march=native. x86-64-v3 does not depend
+# on the computer that builds. The small program of 4096 bytes is another build,
+# with the author's own compiler, loader and compressor, and is not tested here.
+# -DFULL adds parts of the engine, such as repetition history and "fen", so it
+# counts.
+setting = -DFULL
+# The author's option. It only switches off the asserts.
+free-setting = -DNDEBUG
+build = gcc -std=gnu2x -Wno-deprecated-declarations -Wno-format -march=x86-64-v3 -static -O3 -pthread -DFULL -DNDEBUG -o 4kc 4k.c
+run = ./4kc
+
+color = both
+# "position" takes a FEN or the moves of both sides (run()).
+setup = yes
+clock = yes
+# "go movetime" always takes 20 seconds, whatever the number (run()). "wtime"
+# and "btime" are used, at about half of the number, so the time of a move is
+# given as the clock.
+uci.go = go wtime {movetime} btime {movetime}
+
+# No ruling words. It prints no result (run(), run_smp()).

@@ -1,0 +1,20 @@
+format = 1
+name = cpp
+title = C++
+
+# C++ engines that speak UCI. An engine file gives its own build line, which
+# must make the program "engine", and names its source files.
+connection = uci
+run = ./engine
+setup = yes
+clock = yes
+
+# Address space, not memory in use. A large network or table needs more, and
+# the engine file then says so.
+memory = 1024
+processes = 64
+
+# One thread and a small table, so that several engines can run at once. These
+# are engine settings, which do not count toward the size.
+uci.send = setoption name Threads value 1
+uci.send = setoption name Hash value 16

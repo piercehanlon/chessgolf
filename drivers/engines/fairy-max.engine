@@ -1,0 +1,35 @@
+format = 1
+name = fairy-max
+title = Fairy-Max
+family = c
+connection = xboard
+source = http://hgm.nubati.net/fairymax.tar.gz
+sha256 = 07fd3b22b988301d338aa2fef630d749c97e9a290a3eb2826f72f4d6f77fe919
+
+count = fairymax.c
+# The table of pieces and starting positions that the engine reads at the start
+# (LoadGame()). Without it the engine stops, so it counts whole.
+data = data/fmax.ini
+keep = fairymax
+keep = data/fmax.ini
+
+# The author's Makefile without -s and without -DINI_FILE, which names an
+# installed copy of the table. The program is written in an old form of C.
+build = gcc -O2 -std=gnu89 -o fairymax fairymax.c
+# The argument names the table file (main()). The hash table keeps its size of
+# 8 million entries, about 100 MB.
+run = ./fairymax data/fmax.ini
+
+color = both
+# "force" lets both sides be entered (main()). There is no "setboard".
+setup = yes
+# "level", "st" and "time" (main()).
+clock = yes
+# The result lines of PrintResult(). "resign" is printed when the engine gives up
+# the game.
+say.checkmate = 0-1 {Black mates}
+say.checkmate = 1-0 {White mates}
+say.stalemate = 1/2-1/2 {Stalemate}
+say.repetition = 1/2-1/2 {Draw by repetition}
+say.fifty = 1/2-1/2 {Draw by fifty move rule}
+say.resign = resign*

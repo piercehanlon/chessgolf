@@ -1,0 +1,1 @@
+firstchess | par-reply-black-pawn and all 160 games | impossible a8a8 | the same answer to the first move in every game, each started afresh | it has 20 legal moves

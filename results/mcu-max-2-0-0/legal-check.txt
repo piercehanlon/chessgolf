@@ -1,0 +1,11 @@
+mcu-max-2-0-0 ILLEGAL OR UNCLEAR: 12 | albatross: 44 legal moves, 8 without a move, 0 asked after the end; birdie: 120 legal moves, 0 without a move, 0 asked after the end; eagle: 63 legal moves, 52 without a move, 52 asked after the end; game: 582 legal moves, 0 without a move, 0 asked after the end; par: 80 legal moves, 0 without a move, 0 asked after the end
+    par-follows-promotion-black-knight f1g2 illegal
+    par-follows-promotion-black-knight f1g2 illegal
+    par-follows-promotion-white-knight-later c8d8 illegal
+    par-follows-promotion-white-knight-later c8d8 illegal
+    par-follows-promotion-white-knight f8d6 illegal
+    par-follows-promotion-white-knight f8d6 illegal
+    par-opponent-promotes-black-knight-capture a6b5 illegal
+    par-opponent-promotes-black-knight-capture a6b5 illegal
+    par-opponent-promotes-white-knight-capture a4c4 illegal
+    par-opponent-promotes-white-knight-capture a4c4 illegal

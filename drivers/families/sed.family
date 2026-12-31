@@ -1,0 +1,8 @@
+format = 1
+name = sed
+title = sed
+
+# sed scripts read typed lines and print. The engine file gives the run line.
+connection = text
+memory = 512
+processes = 16

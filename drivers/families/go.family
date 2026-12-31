@@ -1,0 +1,22 @@
+format = 1
+name = go
+title = Go
+
+# Go engines that speak UCI. The build line makes one program, "engine", of all
+# source files in the top folder, with the Go release named below. An engine
+# file names its source files, among them go.mod, and keeps "engine".
+connection = uci
+tool = go-1.27.5
+
+# No network and no other Go release: GOTOOLCHAIN=local and GOPROXY=off. The
+# caches are in /tmp and are gone after the build. No C compiler is used.
+build = env GOTOOLCHAIN=local GOPROXY=off GOTELEMETRY=off CGO_ENABLED=0 GOCACHE=/tmp/go-cache GOPATH=/tmp/go GOMAXPROCS=2 /tools/go-1.27.5/go/bin/go build -p 2 -o engine .
+
+# One processor for each engine, so that several engines can run at once.
+run = env GOMAXPROCS=1 ./engine
+setup = yes
+clock = yes
+
+# Address space, not memory in use.
+memory = 2048
+processes = 64

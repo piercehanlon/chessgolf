@@ -1,0 +1,1 @@
+fairy-max no illegal move. 0 | albatross: 47 legal moves, 0 without a move, 0 asked after the end; birdie: 120 legal moves, 0 without a move, 0 asked after the end; eagle: 52 legal moves, 26 without a move, 26 asked after the end; game: 602 legal moves, 0 without a move, 0 asked after the end; par: 86 legal moves, 0 without a move, 0 asked after the end

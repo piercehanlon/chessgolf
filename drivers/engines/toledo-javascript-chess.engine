@@ -1,0 +1,32 @@
+format = 1
+name = toledo-javascript-chess
+title = Toledo Javascript Chess
+family = web
+source = https://nanochess.org/toledo_javascript_chess_1.html
+sha256 = 0e19bda5b855bf7c37dcf18cc7dc6969ff9ce126e68456449c01d5627351ebf8
+# The saved page is one file without its real name.
+source-name = index.html
+
+# The first of the saved versions, `(c)2009` in its first line. The saved pages of
+# 2010 are later versions and differ.
+# The user clicks first and the script answers: Black only.
+color = black
+script = index.html 1
+keep = index.html
+setup = no
+clock = no
+web.page.black = index.html
+# The cells have the ids o21 to o98 of a board of 10 by 12 squares, a8 = 21.
+web.square = [id="o{mailbox}"]
+# `"\xa0pknbrq  PKNBRQ".charAt(I[p]&z)`: small letters for Black, large for White.
+web.king = k K
+web.letter.q = q Q
+web.letter.r = r R
+web.letter.b = b B
+web.letter.n = n N
+# The new piece is chosen in a list before the move: `<select id=t>`, with the
+# options queen, rook, bishop, knight in this order.
+web.promote.q = #t option:nth-child(1)
+web.promote.r = #t option:nth-child(2)
+web.promote.b = #t option:nth-child(3)
+web.promote.n = #t option:nth-child(4)

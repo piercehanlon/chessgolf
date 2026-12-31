@@ -1,0 +1,43 @@
+format = 1
+name = toledosopponentbyme
+title = ToledosOpponentbyMe
+family = web
+source = git:https://github.com/cuneytinan/FideLite
+sha256 = 84df948685158c96386d7550e866ebd035d25dbc72a637bbe516c684aa185d78
+
+# The page has one script, which plays the chess and draws the board.
+script = builds/special/ToledosOpponentbyMe.html 1
+keep = builds/special/ToledosOpponentbyMe.html
+# The engine moves as soon as its page is loaded (`o()` at the end of the script),
+# so this page never shows the position before the first move. The driver needs
+# that picture to read the first move. L1_1250elo.html of the same download draws
+# the same start position with the same signs and waits for a click. It is only
+# loaded and looked at: it is never clicked and never chooses a move.
+other-script = builds/special/L1_1250elo.html 1
+keep = builds/special/L1_1250elo.html
+
+# White only: `o()` moves at load for the side t=8, and the user's clicks are
+# accepted only for the other side after that.
+color = white
+setup = no
+# It searches deeper until 50 ms have passed: `new Date-u<50`.
+clock = no
+
+web.page.black = builds/special/L1_1250elo.html
+web.page.white = builds/special/ToledosOpponentbyMe.html
+# The page of the engine gives each cell the id of its square (16 times the rank
+# plus the file): `<th width=66 onclick=S(+id) id=${w^7}>`. The waiting page has
+# no ids and names the square in `onclick=K(..)`.
+web.square = [id="{0x88}"], [onclick="K({0x88})"]
+# `' ♟♚♛♞♜♝'[p&7]`, with white text for White.
+web.king = ♚
+web.letter.q = ♛
+web.letter.r = ♜
+web.letter.b = ♝
+web.letter.n = ♞
+# `p[N]='3♕5♖6♗4♘'.replace(..,`<button onclick=A($1)>$2`)`
+web.promote.q = #p button:text-is("♕")
+web.promote.r = #p button:text-is("♖")
+web.promote.b = #p button:text-is("♗")
+web.promote.n = #p button:text-is("♘")
+# The page has no text for the end of the game, so no `say.` lines.

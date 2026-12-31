@@ -1,0 +1,3559 @@
+{
+ "yocto-max": {
+  "placed": "Bogey",
+  "claimed": "",
+  "size": 116,
+  "language": "C",
+  "reason": "It answers every message with \"resign\" and never makes a move. An engine that can only resign does not play chess, so it is disqualified.",
+  "checked": "",
+  "about": "",
+  "proof": [
+   "par-start-white never-moved"
+  ],
+  "tests": {
+   "Par": [
+    0,
+    70
+   ],
+   "Birdie": [
+    0,
+    120
+   ],
+   "Eagle": [
+    0,
+    68
+   ],
+   "Albatross": [
+    0,
+    30
+   ]
+  },
+  "games": 60,
+  "clean_games": 60,
+  "invalid": {
+   "never-moved": 1
+  },
+  "wrong_rulings": 0,
+  "slowest_ms": 7544
+ },
+ "super-micro-chess-for-dos-simple-rules": {
+  "placed": "Bogey",
+  "claimed": "Par",
+  "size": 455,
+  "language": "x86",
+  "reason": "It plays only Black and has no castling and no en passant, as its author says. The trouble starts when White castles: it replies as if White had not moved. From then on its board is wrong, and in one game it captured a piece on e1 that was not there.",
+  "checked": "Four of its 60 games had an illegal move. We replayed the one described here and got the same result.",
+  "about": "",
+  "proof": [
+   "game-028 illegal",
+   "game-054 impossible",
+   "game-058 impossible"
+  ],
+  "tests": {
+   "Par": [
+    1,
+    1
+   ],
+   "Birdie": [
+    0,
+    0
+   ],
+   "Eagle": [
+    0,
+    0
+   ],
+   "Albatross": [
+    0,
+    0
+   ]
+  },
+  "games": 60,
+  "clean_games": 56,
+  "invalid": {
+   "illegal": 1,
+   "impossible": 3
+  },
+  "wrong_rulings": 0,
+  "slowest_ms": 39597
+ },
+ "kanon-minus": {
+  "placed": "Birdie",
+  "claimed": "Birdie",
+  "size": 494,
+  "language": "C",
+  "reason": "We made this engine ourselves. It passed every Par and Birdie test and made no illegal move in 40 games. It does not say how a game ended, so it is not an Eagle.",
+  "checked": "",
+  "about": "It plays a legal move at random. It is given the position each time and remembers nothing from one move to the next. Its pawns only become queens. Without a legal move it prints nothing.",
+  "proof": [],
+  "tests": {
+   "Par": [
+    86,
+    86
+   ],
+   "Birdie": [
+    120,
+    120
+   ],
+   "Eagle": [
+    21,
+    68
+   ],
+   "Albatross": [
+    12,
+    30
+   ]
+  },
+  "games": 40,
+  "clean_games": 40,
+  "invalid": {},
+  "wrong_rulings": 0,
+  "slowest_ms": 2792
+ },
+ "super-micro-chess-for-dos": {
+  "placed": "Bogey",
+  "claimed": "Birdie",
+  "size": 583,
+  "language": "x86",
+  "reason": "It sometimes makes no move although it still has a legal one. We saw this in one of 8 extra games against Stockfish. It could have played `a1f1`, but every legal move would have allowed checkmate on the next move.",
+  "checked": "It passed all official tests and games, and we found the fault only in the extra games. When we replayed that game, it gave no move at the same point. Super Micro Chess, by the same author, has the same fault. The download contains only the finished program, so we count all of its bytes.",
+  "about": "The author says it follows the full FIDE rules, including castling, en passant and promotion to any piece. The source is not published, so we could not check that by reading it.",
+  "proof": [],
+  "tests": {
+   "Par": [
+    2,
+    2
+   ],
+   "Birdie": [
+    0,
+    0
+   ],
+   "Eagle": [
+    0,
+    0
+   ],
+   "Albatross": [
+    0,
+    0
+   ]
+  },
+  "games": 100,
+  "clean_games": 100,
+  "invalid": {},
+  "wrong_rulings": 0,
+  "slowest_ms": 34706
+ },
+ "super-micro-chess": {
+  "placed": "Bogey",
+  "claimed": "",
+  "size": 760,
+  "language": "C",
+  "reason": "It often makes no move when every legal move would allow checkmate on the next move. A player still has to move in such a position, but it did not in 13 of our 24 tests of this kind.",
+  "checked": "We repeated all 13 tests from a fresh start, and it gave no move in any of them. The shortest is after 1. b3 d5 2. f3 e5 3. h3 Qh4+, where `g2g3` is legal. In another test it refused a legal en passant capture. We did not count that, because it never makes a double step and so could not reach that position in its own games. None of its 60 full games had an illegal move.",
+  "about": "The author says it follows the full FIDE rules, but its source has no en passant capture. The author also says that the series began as a smaller, improved micro-Max. There is also a C version of 678 bytes with simpler rules, which is not on our list yet.",
+  "proof": [
+   "birdie-mate-next-white-7 stopped"
+  ],
+  "tests": {
+   "Par": [
+    70,
+    70
+   ],
+   "Birdie": [
+    102,
+    120
+   ],
+   "Eagle": [
+    20,
+    68
+   ],
+   "Albatross": [
+    12,
+    30
+   ]
+  },
+  "games": 60,
+  "clean_games": 60,
+  "invalid": {
+   "stopped": 14
+  },
+  "wrong_rulings": 0,
+  "slowest_ms": 55908
+ },
+ "kanon-e": {
+  "placed": "Eagle",
+  "claimed": "Eagle",
+  "size": 807,
+  "language": "C",
+  "reason": "We made this engine ourselves. It passed every Par, Birdie and Eagle test and made no illegal move in 40 games. It does not recognize dead positions, so it is not an Albatross.",
+  "checked": "",
+  "about": "It keeps the board itself and announces checkmate, stalemate, a third repetition and the 50-move rule. Its pawns only become queens.",
+  "proof": [],
+  "tests": {
+   "Par": [
+    86,
+    86
+   ],
+   "Birdie": [
+    120,
+    120
+   ],
+   "Eagle": [
+    68,
+    68
+   ],
+   "Albatross": [
+    12,
+    30
+   ]
+  },
+  "games": 40,
+  "clean_games": 40,
+  "invalid": {},
+  "wrong_rulings": 0,
+  "slowest_ms": 2124
+ },
+ "1k-zx-chess": {
+  "placed": "Bogey",
+  "claimed": "",
+  "size": 941,
+  "language": "Z80",
+  "reason": "It plays only White. It refuses castling and en passant when its opponent plays them. Both are legal moves, so the game cannot go on.",
+  "checked": "We replayed three games in which Black castled, and it refused the move every time. Refusing a legal move twice counts as stopping. All of its own moves were legal.",
+  "about": "",
+  "proof": [],
+  "tests": {
+   "Par": [
+    1,
+    1
+   ],
+   "Birdie": [
+    0,
+    0
+   ],
+   "Eagle": [
+    0,
+    0
+   ],
+   "Albatross": [
+    0,
+    0
+   ]
+  },
+  "games": 60,
+  "clean_games": 60,
+  "invalid": {},
+  "wrong_rulings": 0,
+  "slowest_ms": 123
+ },
+ "super-micro-chess-zx81": {
+  "placed": "Bogey",
+  "claimed": "",
+  "size": 949,
+  "language": "",
+  "reason": "In 23 of our tests it made no move although it had a legal one. In most of them, every legal move would have allowed checkmate on the next move. In the other five it picks an illegal move, notices that and then gives up.",
+  "checked": "We repeated all 23 tests from a fresh start with the same result. We traced the five cases in its machine code. Nine games also ended at our limit of 40 billion processor cycles. That only means that it is slow, so it does not count against it.",
+  "about": "The author says it follows the full FIDE rules, including castling, en passant and promotion to any piece. The source is not published, so we could not check that by reading it.",
+  "proof": [
+   "birdie-castle-few-black-short-8 stopped"
+  ],
+  "tests": {
+   "Par": [
+    84,
+    86
+   ],
+   "Birdie": [
+    81,
+    120
+   ],
+   "Eagle": [
+    17,
+    68
+   ],
+   "Albatross": [
+    12,
+    30
+   ]
+  },
+  "games": 60,
+  "clean_games": 51,
+  "invalid": {
+   "stopped": 32
+  },
+  "wrong_rulings": 0,
+  "slowest_ms": 59948
+ },
+ "tiny-dragon": {
+  "placed": "Bogey",
+  "claimed": "",
+  "size": 956,
+  "language": "x86 machine code",
+  "reason": "It plays only Black. It takes the first black piece that has an empty square below it and moves it one square down, whatever piece it is. Sooner or later that is a knight going from b8 to b7, which is illegal.",
+  "checked": "This happened in all 160 games. We replayed two of them with the same result.",
+  "about": "",
+  "proof": [
+   "game-001 impossible"
+  ],
+  "tests": {
+   "Par": [
+    1,
+    1
+   ],
+   "Birdie": [
+    0,
+    0
+   ],
+   "Eagle": [
+    0,
+    0
+   ],
+   "Albatross": [
+    0,
+    0
+   ]
+  },
+  "games": 160,
+  "clean_games": 0,
+  "invalid": {
+   "impossible": 160
+  },
+  "wrong_rulings": 0,
+  "slowest_ms": 109
+ },
+ "toledo-picochess": {
+  "placed": "Bogey",
+  "claimed": "",
+  "size": 1009,
+  "language": "C",
+  "reason": "It has no castling and no en passant, as its author says, and it refuses both when the opponent plays them. It also takes every promoted piece for a queen, so it makes illegal moves after its opponent promotes to a knight.",
+  "checked": "We repeated every case and got the same result.",
+  "about": "",
+  "proof": [
+   "par-follows-promotion-black-knight illegal",
+   "par-opponent-en-passant-white-a stopped",
+   "birdie-mate-next-black-3 stopped"
+  ],
+  "tests": {
+   "Par": [
+    48,
+    86
+   ],
+   "Birdie": [
+    109,
+    120
+   ],
+   "Eagle": [
+    19,
+    66
+   ],
+   "Albatross": [
+    12,
+    30
+   ]
+  },
+  "games": 160,
+  "clean_games": 155,
+  "invalid": {
+   "stopped": 47,
+   "illegal": 6
+  },
+  "wrong_rulings": 0,
+  "slowest_ms": 2976
+ },
+ "kanon-plus-512": {
+  "placed": "Birdie",
+  "claimed": "Birdie",
+  "size": 1019,
+  "language": "C",
+  "reason": "We made this engine ourselves. It passed every Par and Birdie test and made no illegal move in 40 games. It does not say how a game ended, so it is not an Eagle.",
+  "checked": "",
+  "about": "It is the strongest version of Kanon in our own matches. It looks four to seven half-moves ahead and then follows every capture. It is given the position each time and remembers nothing from one move to the next. Its pawns only become queens. Without a legal move it prints an empty line.",
+  "proof": [],
+  "tests": {
+   "Par": [
+    86,
+    86
+   ],
+   "Birdie": [
+    120,
+    120
+   ],
+   "Eagle": [
+    21,
+    68
+   ],
+   "Albatross": [
+    12,
+    30
+   ]
+  },
+  "games": 40,
+  "clean_games": 40,
+  "invalid": {},
+  "wrong_rulings": 0,
+  "slowest_ms": 2853
+ },
+ "tiny-chess": {
+  "placed": "Bogey",
+  "claimed": "",
+  "size": 1025,
+  "language": "JavaScript",
+  "reason": "It plays only Black. It refuses castling and en passant when its opponent plays them, although both are legal. That ended 30 of its 160 games.",
+  "checked": "We replayed two games in which White captured en passant, and it refused the move again. It picks its moves partly at random, so four other games went differently when we replayed them. We did not replay the rest. Refusing a legal move twice counts as stopping. All of its own moves were legal.",
+  "about": "This is a web page with a board to click on. The author left out castling and en passant to make it fit, and its pawns only become queens. The author gives its size as 1,023 bytes.",
+  "proof": [
+   "game-046 stopped"
+  ],
+  "tests": {
+   "Par": [
+    1,
+    1
+   ],
+   "Birdie": [
+    0,
+    0
+   ],
+   "Eagle": [
+    0,
+    0
+   ],
+   "Albatross": [
+    0,
+    0
+   ]
+  },
+  "games": 160,
+  "clean_games": 160,
+  "invalid": {},
+  "wrong_rulings": 0,
+  "slowest_ms": 672
+ },
+ "the-kilobyte-s-gambit": {
+  "placed": "Bogey",
+  "claimed": "Par",
+  "size": 1029,
+  "language": "JavaScript",
+  "reason": "It plays only Black, and it takes every piece that its opponent promotes to for a queen. In one game the new piece was a knight, and its king moved to a square that this knight attacked. That is illegal.",
+  "checked": "The illegal move came in one of our extra games. The 160 official games had none, but in one of them it gave no move although `h6h5` was legal. The page uses the jQuery library to draw the board, and our saved copy does not include it. A few lines of ours take its place. They contain no chess, and the engine's script is unchanged.",
+  "about": "The engine is a script inside a larger web page, which only draws the board. We count the script.",
+  "proof": [],
+  "tests": {
+   "Par": [
+    1,
+    1
+   ],
+   "Birdie": [
+    0,
+    0
+   ],
+   "Eagle": [
+    0,
+    0
+   ],
+   "Albatross": [
+    0,
+    0
+   ]
+  },
+  "games": 160,
+  "clean_games": 160,
+  "invalid": {},
+  "wrong_rulings": 0,
+  "slowest_ms": 14576
+ },
+ "1k-chess": {
+  "placed": "Bogey",
+  "claimed": "Par",
+  "size": 1170,
+  "language": "JavaScript",
+  "reason": "It plays only Black, and it takes every piece that its opponent promotes to for a queen. In one game the new piece was a knight, and its king moved into check from it. In another it was a bishop, and the engine stopped.",
+  "checked": "It picks its moves at random, so we could not replay these games. Its source shows the cause.",
+  "about": "This is a changed version of a tiny chess program by Oscar Toledo G. Its page gives the size as 1,024 bytes. We also count the lines before it in the same script, because it needs them. The page is no longer online, so we link to an archived copy.",
+  "proof": [
+   "game-044 illegal"
+  ],
+  "tests": {
+   "Par": [
+    1,
+    1
+   ],
+   "Birdie": [
+    0,
+    0
+   ],
+   "Eagle": [
+    0,
+    0
+   ],
+   "Albatross": [
+    0,
+    0
+   ]
+  },
+  "games": 160,
+  "clean_games": 159,
+  "invalid": {
+   "illegal": 1
+  },
+  "wrong_rulings": 0,
+  "slowest_ms": 409
+ },
+ "toledo-tiny-chess-larger-version": {
+  "placed": "Bogey",
+  "claimed": "Par",
+  "size": 1253,
+  "language": "JavaScript",
+  "reason": "It plays only Black, and it takes every piece that its opponent promotes to for a queen. In one game the new piece was a knight, and its king captured a rook that this knight protected. That is illegal.",
+  "checked": "The illegal move came in one of our extra games. The 160 official games had none. In other extra games it refused legal moves of the new piece, or stopped.",
+  "about": "",
+  "proof": [],
+  "tests": {
+   "Par": [
+    1,
+    1
+   ],
+   "Birdie": [
+    0,
+    0
+   ],
+   "Eagle": [
+    0,
+    0
+   ],
+   "Albatross": [
+    0,
+    0
+   ]
+  },
+  "games": 160,
+  "clean_games": 160,
+  "invalid": {},
+  "wrong_rulings": 0,
+  "slowest_ms": 397
+ },
+ "toledo-nanochess": {
+  "placed": "Birdie",
+  "claimed": "Birdie",
+  "size": 1326,
+  "language": "C",
+  "reason": "It passed every Par and Birdie test and made no illegal move in 40 games. It does not say how a game ended, so it is not an Eagle.",
+  "checked": "",
+  "about": "Its source promises \"full legal chess moves\". A number after the move chooses the promoted piece.",
+  "proof": [],
+  "tests": {
+   "Par": [
+    86,
+    86
+   ],
+   "Birdie": [
+    120,
+    120
+   ],
+   "Eagle": [
+    21,
+    68
+   ],
+   "Albatross": [
+    12,
+    30
+   ]
+  },
+  "games": 40,
+  "clean_games": 40,
+  "invalid": {},
+  "wrong_rulings": 0,
+  "slowest_ms": 5297
+ },
+ "iota": {
+  "placed": "Par",
+  "claimed": "Par",
+  "size": 1380,
+  "language": "C",
+  "reason": "It accepts every legal move of its opponent and made no illegal move of its own. It never castles, so it cannot be a Birdie.",
+  "checked": "After checkmate and stalemate it prints an old move with a stray letter, such as `e1c1b`. That is not a readable move, so it does not count as one. In one test the text was `c7c8b`, which looks like a promotion, but no pawn stood on c7.",
+  "about": "It only promotes to a bishop. Its opponent can choose any piece.",
+  "proof": [],
+  "tests": {
+   "Par": [
+    86,
+    86
+   ],
+   "Birdie": [
+    120,
+    120
+   ],
+   "Eagle": [
+    21,
+    68
+   ],
+   "Albatross": [
+    12,
+    30
+   ]
+  },
+  "games": 60,
+  "clean_games": 60,
+  "invalid": {},
+  "wrong_rulings": 0,
+  "slowest_ms": 41
+ },
+ "micro-max-1-2": {
+  "placed": "Bogey",
+  "claimed": "",
+  "size": 1429,
+  "language": "C",
+  "reason": "It has no castling and no en passant, and it refuses both when the opponent plays them. It also takes every promoted piece for a queen. When its opponent promoted to a knight, it moved into check in six tests.",
+  "checked": "We repeated every case and got the same result.",
+  "about": "The author gives its size as 1,180 characters without indentation and line breaks.",
+  "proof": [
+   "par-follows-promotion-black-knight illegal",
+   "par-opponent-en-passant-white-a stopped",
+   "birdie-mate-next-black-5 stopped"
+  ],
+  "tests": {
+   "Par": [
+    48,
+    86
+   ],
+   "Birdie": [
+    110,
+    120
+   ],
+   "Eagle": [
+    19,
+    66
+   ],
+   "Albatross": [
+    12,
+    30
+   ]
+  },
+  "games": 60,
+  "clean_games": 58,
+  "invalid": {
+   "stopped": 43,
+   "illegal": 6
+  },
+  "wrong_rulings": 0,
+  "slowest_ms": 55203
+ },
+ "l1-1250elo": {
+  "placed": "Par",
+  "claimed": "Par",
+  "size": 1779,
+  "language": "JavaScript",
+  "reason": "It plays only Black, so it cannot be a Birdie. It made no illegal move in 100 games.",
+  "checked": "",
+  "about": "",
+  "proof": [],
+  "tests": {
+   "Par": [
+    1,
+    1
+   ],
+   "Birdie": [
+    0,
+    0
+   ],
+   "Eagle": [
+    0,
+    0
+   ],
+   "Albatross": [
+    0,
+    0
+   ]
+  },
+  "games": 100,
+  "clean_games": 100,
+  "invalid": {},
+  "wrong_rulings": 0,
+  "slowest_ms": 4908
+ },
+ "toledosopponentbyme": {
+  "placed": "Not placed yet",
+  "claimed": "",
+  "size": 1783,
+  "language": "JavaScript",
+  "reason": "It plays only White. It passed every test and game, but its source shows a fault that keeps it out of Par. After 50 moves by each side without a capture or a pawn move, it stops without a word, although the game goes on until a player claims the draw.",
+  "checked": "We have not seen this happen in a game, so it is not a Bogey. In its source, it only moves while the counter `n` is below 100. Par asks an engine to keep moving until the game is over.",
+  "about": "",
+  "proof": [],
+  "tests": {
+   "Par": [
+    1,
+    1
+   ],
+   "Birdie": [
+    0,
+    0
+   ],
+   "Eagle": [
+    0,
+    0
+   ],
+   "Albatross": [
+    0,
+    0
+   ]
+  },
+  "games": 160,
+  "clean_games": 160,
+  "invalid": {},
+  "wrong_rulings": 0,
+  "slowest_ms": 2332
+ },
+ "toledo-javascript-chess-shortened": {
+  "placed": "Not placed yet",
+  "claimed": "",
+  "size": 1854,
+  "language": "JavaScript",
+  "reason": "It plays only Black. It passed every test and game, but its source shows a fault that keeps it out of Par. After 50 moves by each side without a capture or a pawn move, it stops without a word, although the game goes on until a player claims the draw.",
+  "checked": "We have not seen this happen in a game, so it is not a Bogey. In its source, it makes no move once the counter `F` is above 99. Par asks an engine to keep moving until the game is over.",
+  "about": "This is a shorter rewrite of Toledo Javascript Chess by another author.",
+  "proof": [],
+  "tests": {
+   "Par": [
+    1,
+    1
+   ],
+   "Birdie": [
+    0,
+    0
+   ],
+   "Eagle": [
+    0,
+    0
+   ],
+   "Albatross": [
+    0,
+    0
+   ]
+  },
+  "games": 160,
+  "clean_games": 160,
+  "invalid": {},
+  "wrong_rulings": 0,
+  "slowest_ms": 668
+ },
+ "tinychess-wegner": {
+  "placed": "Bogey",
+  "claimed": "",
+  "size": 2025,
+  "language": "C",
+  "reason": "It has no castling and refuses it when its opponent castles, which is legal. The board that it prints also changes in ways that match no chess move.",
+  "checked": "The odd changes come from the expression `k[w+1]=k[w++]`. The C language does not define what it does, so the result depends on the compiler. In a copy we changed it to what the author probably meant, and the engine then answered e2e4 with d7d5. We only test the published version, and the changed copy cannot castle either.",
+  "about": "",
+  "proof": [
+   "game-001 impossible",
+   "game-003 impossible",
+   "game-004 impossible"
+  ],
+  "tests": {
+   "Par": [
+    0,
+    62
+   ],
+   "Birdie": [
+    0,
+    103
+   ],
+   "Eagle": [
+    0,
+    58
+   ],
+   "Albatross": [
+    0,
+    30
+   ]
+  },
+  "games": 60,
+  "clean_games": 0,
+  "invalid": {
+   "impossible": 133,
+   "stopped": 52,
+   "after the end": 3
+  },
+  "wrong_rulings": 0,
+  "slowest_ms": 7013
+ },
+ "toledo-javascript-chess": {
+  "placed": "Par",
+  "claimed": "Par",
+  "size": 2115,
+  "language": "JavaScript",
+  "reason": "It plays only Black, so it cannot be a Birdie. It made no illegal move in 92 games.",
+  "checked": "",
+  "about": "The author's main page also has a version with pictures that can play White. We have not measured that one. You can choose the promoted piece. We found no message at the end of a game.",
+  "proof": [],
+  "tests": {
+   "Par": [
+    1,
+    1
+   ],
+   "Birdie": [
+    0,
+    0
+   ],
+   "Eagle": [
+    0,
+    0
+   ],
+   "Albatross": [
+    0,
+    0
+   ]
+  },
+  "games": 92,
+  "clean_games": 92,
+  "invalid": {},
+  "wrong_rulings": 0,
+  "slowest_ms": 703
+ },
+ "micro-max-4-0": {
+  "placed": "Bogey",
+  "claimed": "Birdie",
+  "size": 2224,
+  "language": "C",
+  "reason": "It takes every piece that its opponent promotes to for a queen. When the new piece is a knight, it does not see the check that the knight gives. In four tests it then moved into check, and in a fifth it refused a legal move of the knight.",
+  "checked": "We repeated all five tests with the same result.",
+  "about": "",
+  "proof": [
+   "par-follows-promotion-black-knight illegal",
+   "par-follows-promotion-white-knight-later stopped"
+  ],
+  "tests": {
+   "Par": [
+    81,
+    86
+   ],
+   "Birdie": [
+    120,
+    120
+   ],
+   "Eagle": [
+    21,
+    68
+   ],
+   "Albatross": [
+    12,
+    30
+   ]
+  },
+  "games": 40,
+  "clean_games": 40,
+  "invalid": {
+   "illegal": 4,
+   "stopped": 1
+  },
+  "wrong_rulings": 0,
+  "slowest_ms": 7169
+ },
+ "micro-max-4-4": {
+  "placed": "Bogey",
+  "claimed": "Birdie",
+  "size": 2381,
+  "language": "C",
+  "reason": "It takes every piece that its opponent promotes to for a queen. When the new piece is a knight, it does not see the check that the knight gives. In four tests it then moved into check, and in a fifth it refused a legal move of the knight.",
+  "checked": "We repeated all five tests with the same result.",
+  "about": "",
+  "proof": [
+   "par-follows-promotion-black-knight illegal",
+   "par-follows-promotion-white-knight-later stopped"
+  ],
+  "tests": {
+   "Par": [
+    81,
+    86
+   ],
+   "Birdie": [
+    120,
+    120
+   ],
+   "Eagle": [
+    21,
+    68
+   ],
+   "Albatross": [
+    12,
+    30
+   ]
+  },
+  "games": 40,
+  "clean_games": 40,
+  "invalid": {
+   "illegal": 4,
+   "stopped": 1
+  },
+  "wrong_rulings": 0,
+  "slowest_ms": 11093
+ },
+ "micro-max-3-2": {
+  "placed": "Bogey",
+  "claimed": "",
+  "size": 2519,
+  "language": "C",
+  "reason": "It takes every piece that its opponent promotes to for a queen. When the new piece is a knight, it does not see the check that the knight gives. In three tests it then moved into check, and in a fourth it refused a legal move of the knight.",
+  "checked": "We repeated all four tests with the same result. Two answers took longer than 60 seconds, but other programs were also running on the computer.",
+  "about": "Its source shows that it also castles out of check when a pawn gives the check, which is illegal. Version 4.0 no longer does this.",
+  "proof": [
+   "par-follows-promotion-black-knight illegal",
+   "par-follows-promotion-white-knight-later stopped"
+  ],
+  "tests": {
+   "Par": [
+    81,
+    86
+   ],
+   "Birdie": [
+    119,
+    120
+   ],
+   "Eagle": [
+    21,
+    68
+   ],
+   "Albatross": [
+    12,
+    30
+   ]
+  },
+  "games": 40,
+  "clean_games": 40,
+  "invalid": {
+   "illegal": 3,
+   "stopped": 1
+  },
+  "wrong_rulings": 0,
+  "slowest_ms": 59391
+ },
+ "micro-max-48": {
+  "placed": "Bogey",
+  "claimed": "Birdie",
+  "size": 2555,
+  "language": "C",
+  "reason": "It takes every piece that its opponent promotes to for a queen. When the new piece is a knight, it does not see the check that the knight gives. In four tests it then left its king in check, and in a fifth it refused a legal move of the knight.",
+  "checked": "We repeated all five tests with the same result. It passed every Birdie test, and none of its 40 full games had an illegal move.",
+  "about": "It looks for repetitions only to choose its moves. The author gives its size as 1,953 characters without spaces.",
+  "proof": [
+   "par-follows-promotion-black-knight illegal",
+   "par-follows-promotion-white-knight-later stopped"
+  ],
+  "tests": {
+   "Par": [
+    81,
+    86
+   ],
+   "Birdie": [
+    120,
+    120
+   ],
+   "Eagle": [
+    21,
+    68
+   ],
+   "Albatross": [
+    12,
+    30
+   ]
+  },
+  "games": 40,
+  "clean_games": 40,
+  "invalid": {
+   "illegal": 4,
+   "stopped": 1
+  },
+  "wrong_rulings": 0,
+  "slowest_ms": 6089
+ },
+ "attochess": {
+  "placed": "Bogey",
+  "claimed": "",
+  "size": 2642,
+  "language": "x86",
+  "reason": "It plays only Black. It has no castling, en passant or promotion, as its author says. When its opponent promotes a pawn, it still sees a pawn there and misses the check from the new piece. In two games it then made an illegal move.",
+  "checked": "The two moves were `h5f5` and `h5h1`. We replayed both games with the same result.",
+  "about": "",
+  "proof": [
+   "game-046 impossible"
+  ],
+  "tests": {
+   "Par": [
+    1,
+    1
+   ],
+   "Birdie": [
+    0,
+    0
+   ],
+   "Eagle": [
+    0,
+    0
+   ],
+   "Albatross": [
+    0,
+    0
+   ]
+  },
+  "games": 60,
+  "clean_games": 55,
+  "invalid": {
+   "impossible": 5
+  },
+  "wrong_rulings": 0,
+  "slowest_ms": 6492
+ },
+ "toledo-java-chess": {
+  "placed": "Par",
+  "claimed": "Par",
+  "size": 2802,
+  "language": "Java",
+  "reason": "It plays only Black, so it cannot be a Birdie. It made no illegal move in 480 games.",
+  "checked": "It takes every piece that its opponent promotes to for a queen. Three related engines made illegal moves for that reason, so we played this one three times as many games as usual. Only a few of them had a promotion to another piece. As long as it makes no illegal move, it stays Par.",
+  "about": "It can promote its own pawns to any piece.",
+  "proof": [],
+  "tests": {
+   "Par": [
+    1,
+    1
+   ],
+   "Birdie": [
+    0,
+    0
+   ],
+   "Eagle": [
+    0,
+    0
+   ],
+   "Albatross": [
+    0,
+    0
+   ]
+  },
+  "games": 160,
+  "clean_games": 160,
+  "invalid": {},
+  "wrong_rulings": 0,
+  "slowest_ms": 571
+ },
+ "leanchess": {
+  "placed": "Bogey",
+  "claimed": "",
+  "size": 3104,
+  "language": "x86 machine code",
+  "reason": "It plays only Black. It leaves its king in check or moves into check. It also has no castling, so after White castles it tries to capture pieces that are no longer there.",
+  "checked": "We replayed five games and saw the same illegal moves. In many other games it showed no move at all. It is written for the TASM assembler. We added 256 bytes that let NASM read it, and gave our emulator a DOS call that it lacked. Neither counts toward the size, and the source is unchanged.",
+  "about": "The author lists what is missing, including all promotion, and says it is not a full chess program. It accepts any move you type.",
+  "proof": [
+   "game-060 illegal",
+   "game-146 illegal",
+   "game-142 impossible"
+  ],
+  "tests": {
+   "Par": [
+    1,
+    1
+   ],
+   "Birdie": [
+    0,
+    0
+   ],
+   "Eagle": [
+    0,
+    0
+   ],
+   "Albatross": [
+    0,
+    0
+   ]
+  },
+  "games": 160,
+  "clean_games": 150,
+  "invalid": {
+   "illegal": 6,
+   "impossible": 4
+  },
+  "wrong_rulings": 0,
+  "slowest_ms": 3399
+ },
+ "sameshi": {
+  "placed": "Bogey",
+  "claimed": "Par",
+  "size": 3119,
+  "language": "C",
+  "reason": "It plays only Black. It moves pawns two squares from the sixth row, such as b6b4. A pawn may only do that from its starting square.",
+  "checked": "Illegal moves ended 65 of its 160 games, one of them because it left its king in check. We replayed three games with the same results. The cause is its rule for the double step, which also accepts the sixth row (`from > 70` in sameshi.h).",
+  "about": "The author lists castling, en passant, promotion, repetition and the 50-move rule as missing. The advertised 1.95 KB is the engine file alone. We also count the small program that runs it.",
+  "proof": [
+   "game-001 illegal",
+   "game-044 illegal"
+  ],
+  "tests": {
+   "Par": [
+    1,
+    1
+   ],
+   "Birdie": [
+    0,
+    0
+   ],
+   "Eagle": [
+    0,
+    0
+   ],
+   "Albatross": [
+    0,
+    0
+   ]
+  },
+  "games": 160,
+  "clean_games": 95,
+  "invalid": {
+   "illegal": 65
+  },
+  "wrong_rulings": 0,
+  "slowest_ms": 2596
+ },
+ "toledo-chess-ioccc-2005": {
+  "placed": "Bogey",
+  "claimed": "",
+  "size": 3122,
+  "language": "C",
+  "reason": "It plays only Black. After a double step, a pawn can change its color on its board. It then moves a white pawn or captures one of its own. In one game it also castled out of check, which is illegal.",
+  "checked": "The wrong color led to an illegal move in 5 of 160 games, and the castling came in one more. All six moves came up again when we replayed the games, also in a build without compiler optimization. The likely cause is in its test for castling, which tries en passant for the wrong side and puts the pawn back in the wrong color.",
+  "about": "It announces checkmate and stalemate, but not a repetition or the 50-move rule.",
+  "proof": [
+   "game-156 illegal",
+   "game-043 impossible",
+   "game-154 impossible"
+  ],
+  "tests": {
+   "Par": [
+    1,
+    1
+   ],
+   "Birdie": [
+    0,
+    0
+   ],
+   "Eagle": [
+    0,
+    0
+   ],
+   "Albatross": [
+    0,
+    0
+   ]
+  },
+  "games": 160,
+  "clean_games": 154,
+  "invalid": {
+   "impossible": 5,
+   "illegal": 1
+  },
+  "wrong_rulings": 1,
+  "slowest_ms": 1122
+ },
+ "vern-ioccc-1992": {
+  "placed": "Bogey",
+  "claimed": "",
+  "size": 3376,
+  "language": "C",
+  "reason": "It plays only Black. When White castles queenside, it stops and never answers.",
+  "checked": "We replayed the game and waited 200 seconds, but no answer came. Its source shows the cause: it only knows kingside castling (`J-W-2` in vern.c). All of its own moves were legal.",
+  "about": "",
+  "proof": [],
+  "tests": {
+   "Par": [
+    1,
+    1
+   ],
+   "Birdie": [
+    0,
+    0
+   ],
+   "Eagle": [
+    0,
+    0
+   ],
+   "Albatross": [
+    0,
+    0
+   ]
+  },
+  "games": 60,
+  "clean_games": 60,
+  "invalid": {},
+  "wrong_rulings": 0,
+  "slowest_ms": 105
+ },
+ "micro-max-16": {
+  "placed": "Birdie",
+  "claimed": "Birdie",
+  "size": 3547,
+  "language": "C",
+  "reason": "It passed every Par and Birdie test and made no illegal move in 40 games. It does not say how a game ended, so it is not an Eagle.",
+  "checked": "",
+  "about": "Its source promises the full FIDE rules and a check that moves are legal. It accepts promotion to any piece. The author gives its size as 1,433 characters without spaces. A larger version for the WinBoard program prints the result of a game, but its source suggests that it can notice a repetition too late.",
+  "proof": [],
+  "tests": {
+   "Par": [
+    86,
+    86
+   ],
+   "Birdie": [
+    120,
+    120
+   ],
+   "Eagle": [
+    21,
+    68
+   ],
+   "Albatross": [
+    12,
+    30
+   ]
+  },
+  "games": 40,
+  "clean_games": 40,
+  "invalid": {},
+  "wrong_rulings": 0,
+  "slowest_ms": 5066
+ },
+ "chess-4kb": {
+  "placed": "Bogey",
+  "claimed": "",
+  "size": 3908,
+  "language": "Python",
+  "reason": "It crashes when it tries to promote a pawn to a queen. That ended 11 of its 40 games. In three tests it also made a move that left its own king in check, and in one it moved a piece that was not there.",
+  "checked": "Its list of letters for the promoted piece is one too short, so the queen has none, and Python stops with an IndexError. The fault is in the published source. We repeated ten cases from a fresh start, and each one failed again.",
+  "about": "",
+  "proof": [
+   "par-follows-castling-black-long illegal",
+   "game-024 stopped"
+  ],
+  "tests": {
+   "Par": [
+    81,
+    86
+   ],
+   "Birdie": [
+    119,
+    120
+   ],
+   "Eagle": [
+    20,
+    68
+   ],
+   "Albatross": [
+    12,
+    30
+   ]
+  },
+  "games": 40,
+  "clean_games": 29,
+  "invalid": {
+   "illegal": 3,
+   "stopped": 14,
+   "impossible": 1
+  },
+  "wrong_rulings": 0,
+  "slowest_ms": 55285
+ },
+ "bootchess": {
+  "placed": "Bogey",
+  "claimed": "",
+  "size": 3971,
+  "language": "x86 machine code",
+  "reason": "It plays only White. It never checks whether its own king is attacked, so it makes moves that leave the king in check. That ended 22 of its 60 games.",
+  "checked": "We replayed three of these games. Two had the same illegal move again, and in the third it played differently.",
+  "about": "We could not reach the author's own page, so we link to its release page. The Chess Programming Wiki says it has no castling and no en passant, and that its pawns only become queens.",
+  "proof": [
+   "game-043 illegal"
+  ],
+  "tests": {
+   "Par": [
+    1,
+    1
+   ],
+   "Birdie": [
+    0,
+    0
+   ],
+   "Eagle": [
+    0,
+    0
+   ],
+   "Albatross": [
+    0,
+    0
+   ]
+  },
+  "games": 60,
+  "clean_games": 38,
+  "invalid": {
+   "illegal": 22
+  },
+  "wrong_rulings": 0,
+  "slowest_ms": 609
+ },
+ "chess-engine-4096": {
+  "placed": "Bogey",
+  "claimed": "Birdie",
+  "size": 4023,
+  "language": "Python",
+  "reason": "When the game is over, it still sends a move, `a1a1`. A move after checkmate or stalemate is illegal, and the author does not explain that `a1a1` stands for \"no move\". Every move it made during a game was legal.",
+  "checked": "",
+  "about": "It is started again for each move and is given the position each time.",
+  "proof": [
+   "eagle-checkmate-fools-white after the end"
+  ],
+  "tests": {
+   "Par": [
+    86,
+    86
+   ],
+   "Birdie": [
+    120,
+    120
+   ],
+   "Eagle": [
+    21,
+    68
+   ],
+   "Albatross": [
+    12,
+    30
+   ]
+  },
+  "games": 40,
+  "clean_games": 40,
+  "invalid": {
+   "after the end": 26
+  },
+  "wrong_rulings": 0,
+  "slowest_ms": 6455
+ },
+ "p4wn-5k": {
+  "placed": "Bogey",
+  "claimed": "",
+  "size": 4172,
+  "language": "JavaScript",
+  "reason": "It plays only Black. In one game it was checkmated and still moved its king, to a square that the attacking rook also covered. A move after checkmate is illegal.",
+  "checked": "The move was `h7h8`. When we gave it the same position again, it made the same move three times. It does not check whether its own move is legal and recognizes checkmate only by a low score.",
+  "about": "Its source shows that it also castles out of check when a pawn gives the check, which is illegal.",
+  "proof": [
+   "game-043 after the end"
+  ],
+  "tests": {
+   "Par": [
+    1,
+    1
+   ],
+   "Birdie": [
+    0,
+    0
+   ],
+   "Eagle": [
+    0,
+    0
+   ],
+   "Albatross": [
+    0,
+    0
+   ]
+  },
+  "games": 160,
+  "clean_games": 159,
+  "invalid": {
+   "after the end": 1
+  },
+  "wrong_rulings": 0,
+  "slowest_ms": 514
+ },
+ "toledo-atomchess": {
+  "placed": "Bogey",
+  "claimed": "Par",
+  "size": 4815,
+  "language": "x86",
+  "reason": "It plays only Black and does not know en passant, as its source says. After White captured one of its pawns that way, it tried to move the captured pawn.",
+  "checked": "We replayed the game, and it made the same move.",
+  "about": "Its source suggests that it may also stop in some rare positions in which it still has a legal move. We have not found a game that leads to one.",
+  "proof": [
+   "game-028 impossible"
+  ],
+  "tests": {
+   "Par": [
+    1,
+    1
+   ],
+   "Birdie": [
+    0,
+    0
+   ],
+   "Eagle": [
+    0,
+    0
+   ],
+   "Albatross": [
+    0,
+    0
+   ]
+  },
+  "games": 60,
+  "clean_games": 59,
+  "invalid": {
+   "impossible": 1
+  },
+  "wrong_rulings": 0,
+  "slowest_ms": 2226
+ },
+ "chesskelet-js": {
+  "placed": "Bogey",
+  "claimed": "",
+  "size": 5325,
+  "language": "JavaScript",
+  "reason": "It plays only Black. It never checks whether a move leaves its own king in check. That ended 9 of its 60 games.",
+  "checked": "We gave it five of these positions again, and it made the same illegal moves. The missing check belongs in `search()` in chesskelet.html. It also leaves the rook in the corner on its board when White castles.",
+  "about": "",
+  "proof": [
+   "game-031 illegal"
+  ],
+  "tests": {
+   "Par": [
+    1,
+    1
+   ],
+   "Birdie": [
+    0,
+    0
+   ],
+   "Eagle": [
+    0,
+    0
+   ],
+   "Albatross": [
+    0,
+    0
+   ]
+  },
+  "games": 60,
+  "clean_games": 51,
+  "invalid": {
+   "illegal": 9
+  },
+  "wrong_rulings": 0,
+  "slowest_ms": 150
+ },
+ "toledo-atomchess-reloaded": {
+  "placed": "Bogey",
+  "claimed": "",
+  "size": 7200,
+  "language": "x86",
+  "reason": "It plays only Black. It can castle while its king is in check, which is illegal. We saw this in two extra games that we set up to test it.",
+  "checked": "It passed every test and all 160 official games. Its source made us suspicious: to see whether its king is in check, it looks at the score of an earlier move. So we played 494 extra games in which we cleared the way for castling and then gave check. It castled out of check in two of them (`e8c8` and `e8g8`), and again when we replayed them.",
+  "about": "",
+  "proof": [],
+  "tests": {
+   "Par": [
+    1,
+    1
+   ],
+   "Birdie": [
+    0,
+    0
+   ],
+   "Eagle": [
+    0,
+    0
+   ],
+   "Albatross": [
+    0,
+    0
+   ]
+  },
+  "games": 160,
+  "clean_games": 160,
+  "invalid": {},
+  "wrong_rulings": 0,
+  "slowest_ms": 2364
+ },
+ "rusty-dragon": {
+  "placed": "Birdie",
+  "claimed": "Birdie",
+  "size": 7376,
+  "language": "Rust",
+  "reason": "It passed every Par and Birdie test and made no illegal move in 40 games. It does not say how a game ended, so it is not an Eagle.",
+  "checked": "",
+  "about": "The author lists checkmate, stalemate, a third repetition and the 50-move rule. The engine uses them to choose its moves, but does not report them. It sends `bestmove 0000` for both checkmate and stalemate.",
+  "proof": [],
+  "tests": {
+   "Par": [
+    86,
+    86
+   ],
+   "Birdie": [
+    120,
+    120
+   ],
+   "Eagle": [
+    21,
+    68
+   ],
+   "Albatross": [
+    12,
+    30
+   ]
+  },
+  "games": 40,
+  "clean_games": 40,
+  "invalid": {},
+  "wrong_rulings": 0,
+  "slowest_ms": 1901
+ },
+ "fullchess-512-1-half-move-ahead": {
+  "placed": "Par",
+  "claimed": "Par",
+  "size": 9140,
+  "language": "x86",
+  "reason": "It plays only Black, so it cannot be a Birdie. It made no illegal move in 160 games.",
+  "checked": "We never saw it castle or capture en passant.",
+  "about": "",
+  "proof": [],
+  "tests": {
+   "Par": [
+    1,
+    1
+   ],
+   "Birdie": [
+    0,
+    0
+   ],
+   "Eagle": [
+    0,
+    0
+   ],
+   "Albatross": [
+    0,
+    0
+   ]
+  },
+  "games": 160,
+  "clean_games": 160,
+  "invalid": {},
+  "wrong_rulings": 0,
+  "slowest_ms": 268
+ },
+ "fullchess-512": {
+  "placed": "Par",
+  "claimed": "Par",
+  "size": 9142,
+  "language": "x86",
+  "reason": "It plays only Black, so it cannot be a Birdie. It made no illegal move in 160 games.",
+  "checked": "We never saw it capture en passant or castle queenside.",
+  "about": "This is the DOS program that looks three half-moves ahead. The author gives its size as 487 bytes for the finished program. We count its assembly source and settings. At checkmate and stalemate it stops without announcing the result. A smaller version for two players does show the result and has the 50-move rule.",
+  "proof": [],
+  "tests": {
+   "Par": [
+    1,
+    1
+   ],
+   "Birdie": [
+    0,
+    0
+   ],
+   "Eagle": [
+    0,
+    0
+   ],
+   "Albatross": [
+    0,
+    0
+   ]
+  },
+  "games": 160,
+  "clean_games": 160,
+  "invalid": {},
+  "wrong_rulings": 0,
+  "slowest_ms": 177
+ },
+ "microchess": {
+  "placed": "Bogey",
+  "claimed": "Par",
+  "size": 9279,
+  "language": "6502",
+  "reason": "It has no room for a second queen, or for a third knight or bishop. When its opponent promotes to such a piece, it does not see it. In 15 tests its next move then left its king in check. In two more tests, without such a promotion, it did the same.",
+  "checked": "We repeated some of these tests and saw the same illegal moves. We entered the moves as its manual describes, and for a promotion we changed the piece in the computer's memory by hand, as it says.",
+  "about": "It cannot castle queenside or capture en passant. Its source suggests that it may lose track of a rook after castling, but we have not proved that.",
+  "proof": [
+   "par-follows-promotion-white-queen illegal",
+   "birdie-mate-next-white-2 illegal"
+  ],
+  "tests": {
+   "Par": [
+    72,
+    86
+   ],
+   "Birdie": [
+    114,
+    120
+   ],
+   "Eagle": [
+    19,
+    68
+   ],
+   "Albatross": [
+    12,
+    30
+   ]
+  },
+  "games": 60,
+  "clean_games": 60,
+  "invalid": {
+   "illegal": 17
+  },
+  "wrong_rulings": 0,
+  "slowest_ms": 5123
+ },
+ "sunfish-first-version": {
+  "placed": "Not placed yet",
+  "claimed": "Par",
+  "size": 11760,
+  "language": "Python",
+  "reason": "It plays only Black and made no illegal move in 220 games, but in five of them it ran out of memory and stopped. An engine that needs more memory than we allow is not disqualified. It gets no tier until it can finish its games.",
+  "checked": "We replayed two of the five games with four times the memory and 400 seconds for a move, and it stopped again. It looks at the clock only after a complete level of its search, and keeps every position until then.",
+  "about": "Its pawns only become queens.",
+  "proof": [],
+  "tests": {
+   "Par": [
+    1,
+    1
+   ],
+   "Birdie": [
+    0,
+    0
+   ],
+   "Eagle": [
+    0,
+    0
+   ],
+   "Albatross": [
+    0,
+    0
+   ]
+  },
+  "games": 160,
+  "clean_games": 160,
+  "invalid": {},
+  "wrong_rulings": 127,
+  "slowest_ms": 33081
+ },
+ "carnatus": {
+  "placed": "Bogey",
+  "claimed": "Par",
+  "size": 12070,
+  "language": "Go",
+  "reason": "It makes illegal moves with both colors. It also sends a move after checkmate or stalemate, when the game is already over.",
+  "checked": "We repeated some of these cases and saw the same moves.",
+  "about": "It never castles. It plays Black by turning the board around, as its author describes. It also writes Black's moves for the turned board, so our driver turns the squares back and changes nothing else. Its starting position has White's king and queen on each other's squares, so we give it the position before each move.",
+  "proof": [
+   "par-follows-castling-white-long-later illegal",
+   "birdie-mate-next-black-2 illegal",
+   "eagle-checkmate-fools-white after the end"
+  ],
+  "tests": {
+   "Par": [
+    80,
+    86
+   ],
+   "Birdie": [
+    109,
+    120
+   ],
+   "Eagle": [
+    18,
+    68
+   ],
+   "Albatross": [
+    11,
+    30
+   ]
+  },
+  "games": 60,
+  "clean_games": 59,
+  "invalid": {
+   "illegal": 25,
+   "after the end": 26
+  },
+  "wrong_rulings": 0,
+  "slowest_ms": 14864
+ },
+ "toledo-atomchess-6502": {
+  "placed": "Bogey",
+  "claimed": "Par",
+  "size": 12365,
+  "language": "6502",
+  "reason": "It plays only Black. When White castles, it moves only the king on its board and leaves the rook in the corner. Later it refuses legal moves of that rook.",
+  "checked": "We replayed three games, and it refused the same rook move each time. Refusing a legal move twice counts as stopping. All of its own moves were legal.",
+  "about": "Its source suggests that it may also stop in some rare positions in which it still has a legal move. We have not found a game that leads to one.",
+  "proof": [],
+  "tests": {
+   "Par": [
+    1,
+    1
+   ],
+   "Birdie": [
+    0,
+    0
+   ],
+   "Eagle": [
+    0,
+    0
+   ],
+   "Albatross": [
+    0,
+    0
+   ]
+  },
+  "games": 60,
+  "clean_games": 60,
+  "invalid": {},
+  "wrong_rulings": 0,
+  "slowest_ms": 192
+ },
+ "sunfish-lua": {
+  "placed": "Bogey",
+  "claimed": "",
+  "size": 13855,
+  "language": "Lua",
+  "reason": "It plays only Black. As soon as it sees that it will win, it prints \"You lost\" and quits without a move, although the game is not over yet.",
+  "checked": "All 60 games ended this way. A wrong result without a move counts as stopping. We replayed two games from the first move, and it quit at the same point. The cause is in sunfish.lua, lines 576 to 578.",
+  "about": "",
+  "proof": [],
+  "tests": {
+   "Par": [
+    1,
+    1
+   ],
+   "Birdie": [
+    0,
+    0
+   ],
+   "Eagle": [
+    0,
+    0
+   ],
+   "Albatross": [
+    0,
+    0
+   ]
+  },
+  "games": 60,
+  "clean_games": 60,
+  "invalid": {},
+  "wrong_rulings": 60,
+  "slowest_ms": 26199
+ },
+ "micropython-sunfish": {
+  "placed": "Bogey",
+  "claimed": "Par",
+  "size": 14667,
+  "language": "Python",
+  "reason": "It plays only Black. When it is about to be checkmated, it sometimes leaves its king in check or moves into check. We saw 7 such moves in 11 extra games against Stockfish.",
+  "checked": "It made no illegal move in the official tests and games, and we found the fault only in the extra games. We replayed seven of them, and four had the same illegal move again.",
+  "about": "Its pawns only become queens.",
+  "proof": [],
+  "tests": {
+   "Par": [
+    1,
+    1
+   ],
+   "Birdie": [
+    0,
+    0
+   ],
+   "Eagle": [
+    0,
+    0
+   ],
+   "Albatross": [
+    0,
+    0
+   ]
+  },
+  "games": 52,
+  "clean_games": 52,
+  "invalid": {},
+  "wrong_rulings": 4,
+  "slowest_ms": 32380
+ },
+ "aybars-chessai": {
+  "placed": "Par",
+  "claimed": "Eagle",
+  "size": 15992,
+  "language": "JavaScript",
+  "reason": "It made no illegal move in 160 games, and it makes every special move. We play it through its web page and cannot give it a position, so two kinds of position that Birdie asks for never came up.",
+  "checked": "The two kinds are a position with only one legal move, and one in which the game goes on although a draw could be claimed or few pieces are left.",
+  "about": "It shows a short code at checkmate, at stalemate, at a third repetition and after 50 moves. It also recognizes some dead positions, when too few pieces are left or the pawns are locked. The author does not say that it finds them all. One page plays White and another plays Black, so we count the scripts of both.",
+  "proof": [],
+  "tests": {
+   "Par": [
+    2,
+    2
+   ],
+   "Birdie": [
+    0,
+    0
+   ],
+   "Eagle": [
+    0,
+    0
+   ],
+   "Albatross": [
+    0,
+    0
+   ]
+  },
+  "games": 160,
+  "clean_games": 160,
+  "invalid": {},
+  "wrong_rulings": 0,
+  "slowest_ms": 8478
+ },
+ "sunfish-js": {
+  "placed": "Bogey",
+  "claimed": "Birdie",
+  "size": 19819,
+  "language": "JavaScript",
+  "reason": "When the game is over, it does not stop. After checkmate or stalemate it captures the king or plays another move, which is illegal. Every move it made during a game was legal.",
+  "checked": "",
+  "about": "This is a translation of Sunfish.",
+  "proof": [
+   "eagle-checkmate-fools-white after the end"
+  ],
+  "tests": {
+   "Par": [
+    86,
+    86
+   ],
+   "Birdie": [
+    120,
+    120
+   ],
+   "Eagle": [
+    21,
+    68
+   ],
+   "Albatross": [
+    12,
+    30
+   ]
+  },
+  "games": 40,
+  "clean_games": 40,
+  "invalid": {
+   "after the end": 26
+  },
+  "wrong_rulings": 0,
+  "slowest_ms": 20440
+ },
+ "firstchess": {
+  "placed": "Bogey",
+  "claimed": "",
+  "size": 21439,
+  "language": "C",
+  "reason": "It plays only Black. It answers every first move with `a8a8`, which is not a move in chess.",
+  "checked": "The cause is in its search. An error there turns two starting values into 240 and 16, so it never remembers a move. Other compiler settings did not help.",
+  "about": "Its source says that castling and en passant are missing. The copy we found is a version for Atari computers.",
+  "proof": [
+   "game-001 impossible"
+  ],
+  "tests": {
+   "Par": [
+    0,
+    1
+   ],
+   "Birdie": [
+    0,
+    0
+   ],
+   "Eagle": [
+    0,
+    0
+   ],
+   "Albatross": [
+    0,
+    0
+   ]
+  },
+  "games": 160,
+  "clean_games": 0,
+  "invalid": {
+   "impossible": 161
+  },
+  "wrong_rulings": 0,
+  "slowest_ms": 2754
+ },
+ "sedchess": {
+  "placed": "Bogey",
+  "claimed": "",
+  "size": 22255,
+  "language": "sed",
+  "reason": "It plays only Black. It moves pinned pieces, steps into check and jumps over pawns. It also goes on using a pawn that was captured en passant.",
+  "checked": "We replayed six games with the same results. In many other games it prints a board with one square left blank, so a piece has disappeared. We go by the board that a person would see on the screen.",
+  "about": "It is written in sed, a tool for editing text. The author says it recognizes checkmate but not stalemate.",
+  "proof": [
+   "game-010 illegal",
+   "game-132 impossible",
+   "game-142 impossible"
+  ],
+  "tests": {
+   "Par": [
+    1,
+    1
+   ],
+   "Birdie": [
+    0,
+    0
+   ],
+   "Eagle": [
+    0,
+    0
+   ],
+   "Albatross": [
+    0,
+    0
+   ]
+  },
+  "games": 160,
+  "clean_games": 53,
+  "invalid": {
+   "impossible": 96,
+   "illegal": 11
+  },
+  "wrong_rulings": 0,
+  "slowest_ms": 13778
+ },
+ "pschess-compact": {
+  "placed": "Bogey",
+  "claimed": "",
+  "size": 22473,
+  "language": "PostScript",
+  "reason": "It plays only Black. After White castles queenside, its board still has a second white king on e1. Later one of its pawns tried to capture that king, although nothing stood there.",
+  "checked": "We could not repeat this with the compact version, because it closed without an answer. The readable version has the same fault and made the same illegal move again.",
+  "about": "It is written in PostScript, a language for printers. Its source shows two more faults. It does not remove a pawn that it has captured en passant, so it can capture it again. And when White castles, Black loses the right to castle.",
+  "proof": [
+   "game-052 illegal"
+  ],
+  "tests": {
+   "Par": [
+    1,
+    2
+   ],
+   "Birdie": [
+    0,
+    0
+   ],
+   "Eagle": [
+    0,
+    0
+   ],
+   "Albatross": [
+    0,
+    0
+   ]
+  },
+  "games": 60,
+  "clean_games": 59,
+  "invalid": {
+   "illegal": 1
+  },
+  "wrong_rulings": 0,
+  "slowest_ms": 4535
+ },
+ "meow4k": {
+  "placed": "Bogey",
+  "claimed": "Birdie",
+  "size": 24050,
+  "language": "x86-64",
+  "reason": "When the game is over, it still sends a move, `a1a1` or `a8a8`. A move after checkmate or stalemate is illegal, and the author does not explain that it stands for \"no move\". Every move it made during a game was legal.",
+  "checked": "",
+  "about": "It uses repetitions and the 50-move rule to choose its moves, but does not report them. Its source has room for about 960 moves by each side.",
+  "proof": [
+   "eagle-checkmate-fools-white after the end"
+  ],
+  "tests": {
+   "Par": [
+    86,
+    86
+   ],
+   "Birdie": [
+    120,
+    120
+   ],
+   "Eagle": [
+    21,
+    68
+   ],
+   "Albatross": [
+    12,
+    30
+   ]
+  },
+  "games": 40,
+  "clean_games": 40,
+  "invalid": {
+   "after the end": 26
+  },
+  "wrong_rulings": 0,
+  "slowest_ms": 132
+ },
+ "pytteliten": {
+  "placed": "Bogey",
+  "claimed": "Birdie",
+  "size": 30455,
+  "language": "C++",
+  "reason": "When the game is over, it still sends a move, `a1a1` or `a8a8`. A move after checkmate or stalemate is illegal, and the author does not explain that it stands for \"no move\". Every move it made during a game was legal.",
+  "checked": "",
+  "about": "",
+  "proof": [
+   "eagle-checkmate-fools-white after the end"
+  ],
+  "tests": {
+   "Par": [
+    86,
+    86
+   ],
+   "Birdie": [
+    120,
+    120
+   ],
+   "Eagle": [
+    21,
+    68
+   ],
+   "Albatross": [
+    12,
+    30
+   ]
+  },
+  "games": 40,
+  "clean_games": 40,
+  "invalid": {
+   "after the end": 26
+  },
+  "wrong_rulings": 0,
+  "slowest_ms": 29
+ },
+ "tscp": {
+  "placed": "Birdie",
+  "claimed": "Birdie",
+  "size": 34734,
+  "language": "C",
+  "reason": "It passed every Par and Birdie test and made no illegal move in 40 games. It announces checkmate, stalemate and the 50-move rule, but missed 12 of 13 draws by repetition, so it is not an Eagle.",
+  "checked": "",
+  "about": "It announces a repetition only when a position occurs for the fourth time. Its source has room for about 200 moves by each side.",
+  "proof": [],
+  "tests": {
+   "Par": [
+    86,
+    86
+   ],
+   "Birdie": [
+    120,
+    120
+   ],
+   "Eagle": [
+    56,
+    68
+   ],
+   "Albatross": [
+    13,
+    30
+   ]
+  },
+  "games": 40,
+  "clean_games": 40,
+  "invalid": {},
+  "wrong_rulings": 0,
+  "slowest_ms": 12623
+ },
+ "olithink-5": {
+  "placed": "Bogey",
+  "claimed": "Birdie",
+  "size": 35149,
+  "language": "C",
+  "reason": "When the game is over, it still sends a move, `a1a1`. A move after checkmate or stalemate is illegal, and the author does not explain that it stands for \"no move\". Every move it made during a game was legal.",
+  "checked": "",
+  "about": "It uses repetitions and the 50-move rule to choose its moves, but does not report them. Its source has room for about 510 moves by each side.",
+  "proof": [
+   "eagle-checkmate-fools-white after the end"
+  ],
+  "tests": {
+   "Par": [
+    86,
+    86
+   ],
+   "Birdie": [
+    120,
+    120
+   ],
+   "Eagle": [
+    21,
+    68
+   ],
+   "Albatross": [
+    12,
+    30
+   ]
+  },
+  "games": 40,
+  "clean_games": 40,
+  "invalid": {
+   "after the end": 26
+  },
+  "wrong_rulings": 0,
+  "slowest_ms": 1017
+ },
+ "secondchess": {
+  "placed": "Bogey",
+  "claimed": "Birdie",
+  "size": 37094,
+  "language": "C",
+  "reason": "When the game is over, it still sends a move, `a8a8`. A move after checkmate or stalemate is illegal, and the author does not explain that it stands for \"no move\". Every move it made during a game was legal.",
+  "checked": "",
+  "about": "We found no message for a draw. Its source has room for about 3,000 moves by each side.",
+  "proof": [
+   "eagle-checkmate-fools-white after the end"
+  ],
+  "tests": {
+   "Par": [
+    86,
+    86
+   ],
+   "Birdie": [
+    117,
+    120
+   ],
+   "Eagle": [
+    19,
+    68
+   ],
+   "Albatross": [
+    12,
+    30
+   ]
+  },
+  "games": 40,
+  "clean_games": 40,
+  "invalid": {
+   "after the end": 26
+  },
+  "wrong_rulings": 0,
+  "slowest_ms": 59788
+ },
+ "mcu-max-2-0-0": {
+  "placed": "Bogey",
+  "claimed": "Birdie",
+  "size": 37178,
+  "language": "C",
+  "reason": "It takes every piece that its opponent promotes to for a queen. When the new piece is a knight, it does not see the check that the knight gives. In five tests it then moved into check, and in a sixth it moved a piece that was no longer there.",
+  "checked": "We repeated all six tests. Five ended with an illegal move again, and one with a legal move.",
+  "about": "Its source has room for about 6,500 moves by each side.",
+  "proof": [
+   "par-follows-promotion-black-knight illegal",
+   "par-follows-promotion-white-knight-later impossible"
+  ],
+  "tests": {
+   "Par": [
+    80,
+    86
+   ],
+   "Birdie": [
+    120,
+    120
+   ],
+   "Eagle": [
+    21,
+    68
+   ],
+   "Albatross": [
+    12,
+    30
+   ]
+  },
+  "games": 40,
+  "clean_games": 40,
+  "invalid": {
+   "illegal": 5,
+   "impossible": 1
+  },
+  "wrong_rulings": 0,
+  "slowest_ms": 2768
+ },
+ "4ku": {
+  "placed": "Bogey",
+  "claimed": "Birdie",
+  "size": 39874,
+  "language": "C++",
+  "reason": "When the game is over, it still sends a move, such as `a1a1`. A move after checkmate or stalemate is illegal. Every move it made during a game was legal.",
+  "checked": "The move is followed by an invisible character. On a screen it looks like any other move, so we count it as one.",
+  "about": "It uses repetitions and the 50-move rule to choose its moves, but does not report them.",
+  "proof": [
+   "eagle-checkmate-fools-white after the end"
+  ],
+  "tests": {
+   "Par": [
+    86,
+    86
+   ],
+   "Birdie": [
+    120,
+    120
+   ],
+   "Eagle": [
+    21,
+    68
+   ],
+   "Albatross": [
+    12,
+    30
+   ]
+  },
+  "games": 40,
+  "clean_games": 40,
+  "invalid": {
+   "after the end": 26
+  },
+  "wrong_rulings": 0,
+  "slowest_ms": 333
+ },
+ "sunfish": {
+  "placed": "Birdie",
+  "claimed": "Birdie",
+  "size": 40149,
+  "language": "Python",
+  "reason": "It passed every Par and Birdie test and made no illegal move in 40 games. It reports checkmate and stalemate through its score, but no draw by repetition or the 50-move rule, so it is not an Eagle.",
+  "checked": "",
+  "about": "The author says it supports every rule except the 50-move rule. It uses repetitions only to choose its moves. The size includes its UCI interface, which is in a file of its own.",
+  "proof": [],
+  "tests": {
+   "Par": [
+    86,
+    86
+   ],
+   "Birdie": [
+    120,
+    120
+   ],
+   "Eagle": [
+    47,
+    68
+   ],
+   "Albatross": [
+    12,
+    30
+   ]
+  },
+  "games": 40,
+  "clean_games": 40,
+  "invalid": {},
+  "wrong_rulings": 0,
+  "slowest_ms": 1144
+ },
+ "c4ke": {
+  "placed": "Bogey",
+  "claimed": "Birdie",
+  "size": 40496,
+  "language": "C++",
+  "reason": "When the game is over, it sends its opponent's last move as its own. A move after checkmate or stalemate is illegal. Every move it made during a game was legal.",
+  "checked": "",
+  "about": "It uses repetitions and the 50-move rule to choose its moves, but does not report them.",
+  "proof": [
+   "eagle-checkmate-fools-white after the end"
+  ],
+  "tests": {
+   "Par": [
+    86,
+    86
+   ],
+   "Birdie": [
+    120,
+    120
+   ],
+   "Eagle": [
+    21,
+    68
+   ],
+   "Albatross": [
+    12,
+    30
+   ]
+  },
+  "games": 40,
+  "clean_games": 40,
+  "invalid": {
+   "after the end": 25
+  },
+  "wrong_rulings": 0,
+  "slowest_ms": 507
+ },
+ "nano-fish": {
+  "placed": "Birdie",
+  "claimed": "Birdie",
+  "size": 41958,
+  "language": "JavaScript",
+  "reason": "It passed every Par and Birdie test and made no illegal move in 40 games. It announces every kind of ending that Eagle asks for, but missed 4 of 13 draws by repetition, so it is not an Eagle.",
+  "checked": "",
+  "about": "It can miss a repetition if one of the positions came right after a double step. Its web page turns every pawn of the opponent into a queen.",
+  "proof": [],
+  "tests": {
+   "Par": [
+    86,
+    86
+   ],
+   "Birdie": [
+    120,
+    120
+   ],
+   "Eagle": [
+    64,
+    68
+   ],
+   "Albatross": [
+    21,
+    30
+   ]
+  },
+  "games": 40,
+  "clean_games": 40,
+  "invalid": {},
+  "wrong_rulings": 0,
+  "slowest_ms": 1079
+ },
+ "ice4": {
+  "placed": "Birdie",
+  "claimed": "Birdie",
+  "size": 43976,
+  "language": "C++",
+  "reason": "It passed every Par and Birdie test and made no illegal move in 40 games. It does not say how a game ended, so it is not an Eagle.",
+  "checked": "After checkmate and stalemate it prints a slash and an accent, twice. That names no square, so it does not count as a move.",
+  "about": "It uses repetitions and the 50-move rule to choose its moves, but does not report them.",
+  "proof": [],
+  "tests": {
+   "Par": [
+    86,
+    86
+   ],
+   "Birdie": [
+    120,
+    120
+   ],
+   "Eagle": [
+    21,
+    68
+   ],
+   "Albatross": [
+    12,
+    30
+   ]
+  },
+  "games": 40,
+  "clean_games": 40,
+  "invalid": {},
+  "wrong_rulings": 0,
+  "slowest_ms": 269
+ },
+ "fcp": {
+  "placed": "Birdie",
+  "claimed": "Birdie",
+  "size": 44204,
+  "language": "Forth",
+  "reason": "It passed every Par and Birdie test and made no illegal move in 40 games. It announces checkmate and stalemate, but missed 12 of 13 draws by repetition and 2 of 8 by the 50-move rule, so it is not an Eagle.",
+  "checked": "",
+  "about": "It seems to announce a repetition one time too late. Its source has room for about 200 moves by each side.",
+  "proof": [],
+  "tests": {
+   "Par": [
+    86,
+    86
+   ],
+   "Birdie": [
+    120,
+    120
+   ],
+   "Eagle": [
+    54,
+    68
+   ],
+   "Albatross": [
+    13,
+    30
+   ]
+  },
+  "games": 40,
+  "clean_games": 40,
+  "invalid": {},
+  "wrong_rulings": 0,
+  "slowest_ms": 7373
+ },
+ "pschess": {
+  "placed": "Bogey",
+  "claimed": "",
+  "size": 45775,
+  "language": "PostScript",
+  "reason": "It plays only Black. After White castles queenside, its board still has a second white king on e1. Later one of its pawns tried to capture that king, although nothing stood there.",
+  "checked": "We replayed the game, and it made the same move. The compact version has the same fault. In another game this version also announced a checkmate that was not one.",
+  "about": "It is written in PostScript, a language for printers. This is the readable version, in four files. Like the compact one, it does not remove a pawn that it has captured en passant. The two treat the right to castle differently, so we list both.",
+  "proof": [
+   "game-052 illegal"
+  ],
+  "tests": {
+   "Par": [
+    1,
+    1
+   ],
+   "Birdie": [
+    0,
+    0
+   ],
+   "Eagle": [
+    0,
+    0
+   ],
+   "Albatross": [
+    0,
+    0
+   ]
+  },
+  "games": 60,
+  "clean_games": 59,
+  "invalid": {
+   "illegal": 1
+  },
+  "wrong_rulings": 1,
+  "slowest_ms": 11148
+ },
+ "chal": {
+  "placed": "Birdie",
+  "claimed": "Birdie",
+  "size": 47562,
+  "language": "C",
+  "reason": "It passed every Par and Birdie test and made no illegal move in 40 games. It does not say how a game ended, so it is not an Eagle.",
+  "checked": "",
+  "about": "It uses repetitions and the 50-move rule to choose its moves, but does not report them. At checkmate and stalemate it only sends an empty move. Its source has room for about 510 moves by each side.",
+  "proof": [],
+  "tests": {
+   "Par": [
+    86,
+    86
+   ],
+   "Birdie": [
+    120,
+    120
+   ],
+   "Eagle": [
+    21,
+    68
+   ],
+   "Albatross": [
+    12,
+    30
+   ]
+  },
+  "games": 40,
+  "clean_games": 40,
+  "invalid": {},
+  "wrong_rulings": 0,
+  "slowest_ms": 1443
+ },
+ "stro4k": {
+  "placed": "Birdie",
+  "claimed": "Birdie",
+  "size": 53809,
+  "language": "x86-64",
+  "reason": "It passed every Par and Birdie test and made no illegal move in 40 games. It does not say how a game ended, so it is not an Eagle.",
+  "checked": "",
+  "about": "It fits in 4,096 bytes when compressed. It uses repetitions and the 50-move rule only to choose its moves. Its source has room for about 6,000 moves by each side.",
+  "proof": [],
+  "tests": {
+   "Par": [
+    86,
+    86
+   ],
+   "Birdie": [
+    120,
+    120
+   ],
+   "Eagle": [
+    21,
+    68
+   ],
+   "Albatross": [
+    12,
+    30
+   ]
+  },
+  "games": 40,
+  "clean_games": 40,
+  "invalid": {},
+  "wrong_rulings": 0,
+  "slowest_ms": 110
+ },
+ "p4wn": {
+  "placed": "Birdie",
+  "claimed": "Birdie",
+  "size": 54510,
+  "language": "JavaScript",
+  "reason": "It passed every Par and Birdie test and made no illegal move in 40 games. It announces checkmate and stalemate, but no draw by repetition or the 50-move rule, so it is not an Eagle.",
+  "checked": "",
+  "about": "At a third repetition or after 50 moves it only offers a draw. An offer does not count as a report.",
+  "proof": [],
+  "tests": {
+   "Par": [
+    86,
+    86
+   ],
+   "Birdie": [
+    120,
+    120
+   ],
+   "Eagle": [
+    47,
+    68
+   ],
+   "Albatross": [
+    13,
+    30
+   ]
+  },
+  "games": 40,
+  "clean_games": 40,
+  "invalid": {},
+  "wrong_rulings": 0,
+  "slowest_ms": 782
+ },
+ "fairy-max": {
+  "placed": "Birdie",
+  "claimed": "Birdie",
+  "size": 55883,
+  "language": "C",
+  "reason": "It passed every Par and Birdie test and made no illegal move in 40 games. It announces checkmate, stalemate and the 50-move rule, but missed 10 of 13 draws by repetition, so it is not an Eagle.",
+  "checked": "",
+  "about": "It does not count the starting position as a repetition. Its source has room for about 510 moves by each side.",
+  "proof": [],
+  "tests": {
+   "Par": [
+    86,
+    86
+   ],
+   "Birdie": [
+    120,
+    120
+   ],
+   "Eagle": [
+    58,
+    68
+   ],
+   "Albatross": [
+    13,
+    30
+   ]
+  },
+  "games": 40,
+  "clean_games": 40,
+  "invalid": {},
+  "wrong_rulings": 0,
+  "slowest_ms": 1078
+ },
+ "mscp": {
+  "placed": "Birdie",
+  "claimed": "Birdie",
+  "size": 58678,
+  "language": "C",
+  "reason": "It passed every Par and Birdie test and made no illegal move in 40 games. It announces checkmate and stalemate, but no draw by repetition or the 50-move rule, so it is not an Eagle.",
+  "checked": "",
+  "about": "It uses repetitions and the 50-move rule only to choose its moves. Its source has room for about 500 moves by each side. Our copy comes from a version for CP/M by Tronix286, which includes the original file. We count the original.",
+  "proof": [],
+  "tests": {
+   "Par": [
+    86,
+    86
+   ],
+   "Birdie": [
+    120,
+    120
+   ],
+   "Eagle": [
+    47,
+    68
+   ],
+   "Albatross": [
+    12,
+    30
+   ]
+  },
+  "games": 40,
+  "clean_games": 40,
+  "invalid": {},
+  "wrong_rulings": 0,
+  "slowest_ms": 264
+ },
+ "luft": {
+  "placed": "Birdie",
+  "claimed": "Birdie",
+  "size": 60852,
+  "language": "Rust",
+  "reason": "It passed every Par and Birdie test and made no illegal move in 40 games. It reports checkmate and stalemate through its score, but no draw by repetition or the 50-move rule, so it is not an Eagle.",
+  "checked": "At checkmate and stalemate it sends an empty move with a fixed score, which our rules accept as a report. In an earlier run our settings file did not list these scores, so that run showed 21 Eagle passes instead of 47.",
+  "about": "It uses repetitions and the 50-move rule to choose its moves, but does not report them.",
+  "proof": [],
+  "tests": {
+   "Par": [
+    86,
+    86
+   ],
+   "Birdie": [
+    120,
+    120
+   ],
+   "Eagle": [
+    47,
+    68
+   ],
+   "Albatross": [
+    12,
+    30
+   ]
+  },
+  "games": 40,
+  "clean_games": 40,
+  "invalid": {},
+  "wrong_rulings": 0,
+  "slowest_ms": 1011
+ },
+ "usunfish": {
+  "placed": "Birdie",
+  "claimed": "Birdie",
+  "size": 72883,
+  "language": "Python",
+  "reason": "It passed every Par and Birdie test and made no illegal move in 40 games. It does not say how a game ended, so it is not an Eagle.",
+  "checked": "",
+  "about": "Its source shows that it captures en passant only when it is given the position itself, not when it is given the moves of the game.",
+  "proof": [],
+  "tests": {
+   "Par": [
+    86,
+    86
+   ],
+   "Birdie": [
+    120,
+    120
+   ],
+   "Eagle": [
+    21,
+    68
+   ],
+   "Albatross": [
+    12,
+    30
+   ]
+  },
+  "games": 40,
+  "clean_games": 40,
+  "invalid": {},
+  "wrong_rulings": 0,
+  "slowest_ms": 1040
+ },
+ "4k-c": {
+  "placed": "Bogey",
+  "claimed": "Birdie",
+  "size": 73460,
+  "language": "C",
+  "reason": "When the game is over, it still sends a move, `a1a1` or `a8a8`. A move after checkmate or stalemate is illegal, and the author does not explain that it stands for \"no move\". Every move it made during a game was legal.",
+  "checked": "",
+  "about": "It uses repetitions and the 50-move rule to choose its moves, but does not report them.",
+  "proof": [
+   "eagle-checkmate-fools-white after the end"
+  ],
+  "tests": {
+   "Par": [
+    86,
+    86
+   ],
+   "Birdie": [
+    120,
+    120
+   ],
+   "Eagle": [
+    21,
+    68
+   ],
+   "Albatross": [
+    12,
+    30
+   ]
+  },
+  "games": 40,
+  "clean_games": 40,
+  "invalid": {
+   "after the end": 26
+  },
+  "wrong_rulings": 0,
+  "slowest_ms": 299
+ },
+ "minimalchess": {
+  "placed": "Birdie",
+  "claimed": "Birdie",
+  "size": 79126,
+  "language": "C#",
+  "reason": "It passed every Par and Birdie test and made no illegal move in 40 games. It does not say how a game ended, so it is not an Eagle.",
+  "checked": "",
+  "about": "It uses repetitions to choose its moves, but does not report them.",
+  "proof": [],
+  "tests": {
+   "Par": [
+    86,
+    86
+   ],
+   "Birdie": [
+    120,
+    120
+   ],
+   "Eagle": [
+    21,
+    68
+   ],
+   "Albatross": [
+    12,
+    30
+   ]
+  },
+  "games": 40,
+  "clean_games": 40,
+  "invalid": {},
+  "wrong_rulings": 0,
+  "slowest_ms": 988
+ },
+ "pulse": {
+  "placed": "Birdie",
+  "claimed": "Birdie",
+  "size": 82345,
+  "language": "C++",
+  "reason": "It passed every Par and Birdie test and made no illegal move in 40 games. It does not say how a game ended, so it is not an Eagle.",
+  "checked": "After checkmate and stalemate it prints \"nomove\", which is not a move. We count every file that the compiler reads.",
+  "about": "Its source has room for about 640 moves by each side. CCRL, an independent rating list, gives it 1517 Elo (40/15 list, 24 December 2026).",
+  "proof": [],
+  "tests": {
+   "Par": [
+    86,
+    86
+   ],
+   "Birdie": [
+    120,
+    120
+   ],
+   "Eagle": [
+    21,
+    68
+   ],
+   "Albatross": [
+    12,
+    30
+   ]
+  },
+  "games": 40,
+  "clean_games": 40,
+  "invalid": {},
+  "wrong_rulings": 0,
+  "slowest_ms": 1027
+ },
+ "tinychess-bobingstern": {
+  "placed": "Bogey",
+  "claimed": "",
+  "size": 88377,
+  "language": "C++",
+  "reason": "It crashes when castling would give checkmate, even if it may no longer castle. That happened in 18 of our tests, with both colors, and in one of its 40 games.",
+  "checked": "It crashed again each time we repeated these tests and the game, also in a build without compiler optimization, which is how the author builds it. It has a second fault too: its list of earlier moves has only 32 places, and longer games run past the end of it.",
+  "about": "We found no message for a draw. Its source shows that it can also castle after it has lost the right to, which is illegal.",
+  "proof": [
+   "birdie-castle-best-white-short-1 stopped"
+  ],
+  "tests": {
+   "Par": [
+    86,
+    86
+   ],
+   "Birdie": [
+    102,
+    120
+   ],
+   "Eagle": [
+    47,
+    68
+   ],
+   "Albatross": [
+    12,
+    30
+   ]
+  },
+  "games": 40,
+  "clean_games": 39,
+  "invalid": {
+   "stopped": 19
+  },
+  "wrong_rulings": 0,
+  "slowest_ms": 967
+ },
+ "smallchesslib": {
+  "placed": "Bogey",
+  "claimed": "Birdie",
+  "size": 88537,
+  "language": "C",
+  "reason": "It castles even after its king or rook has moved, which is illegal. It also sends the move `a1a1` after checkmate and stalemate, when the game is already over.",
+  "checked": "It castled illegally in three tests. When we repeated them, it did so in two. If we give it a position without the right to castle, it castles all the same.",
+  "about": "We use its XBoard mode, which plays a whole game but never reports a result. Its other mode calls a draw after 25 moves by each side, where the rule says 50.",
+  "proof": [
+   "eagle-checkmate-fools-white after the end",
+   "birdie-no-castle-after-king-moved illegal"
+  ],
+  "tests": {
+   "Par": [
+    86,
+    86
+   ],
+   "Birdie": [
+    117,
+    120
+   ],
+   "Eagle": [
+    21,
+    68
+   ],
+   "Albatross": [
+    12,
+    30
+   ]
+  },
+  "games": 40,
+  "clean_games": 40,
+  "invalid": {
+   "illegal": 3,
+   "after the end": 26
+  },
+  "wrong_rulings": 0,
+  "slowest_ms": 25746
+ },
+ "greko": {
+  "placed": "Bogey",
+  "claimed": "",
+  "size": 116149,
+  "language": "C++",
+  "reason": "It announces a draw by repetition too early and then makes no move. The pieces had stood the same way three times, but at first castling or en passant was still possible, so it was not the same position. This happened in five tests.",
+  "checked": "We repeated all five tests with the same result. A wrong result without a move counts as stopping. Every move that it did make was legal.",
+  "about": "Its source has room for about 400 moves by each side. CCRL, an independent rating list, gives another version of it 2788 Elo (40/15 list, 24 December 2026).",
+  "proof": [
+   "eagle-repetition-castling-rights stopped"
+  ],
+  "tests": {
+   "Par": [
+    86,
+    86
+   ],
+   "Birdie": [
+    120,
+    120
+   ],
+   "Eagle": [
+    55,
+    68
+   ],
+   "Albatross": [
+    18,
+    30
+   ]
+  },
+  "games": 40,
+  "clean_games": 40,
+  "invalid": {
+   "stopped": 5
+  },
+  "wrong_rulings": 10,
+  "slowest_ms": 1620
+ },
+ "vice": {
+  "placed": "Birdie",
+  "claimed": "Birdie",
+  "size": 130850,
+  "language": "C",
+  "reason": "It passed every Par and Birdie test and made no illegal move in 40 games. It does not say how a game ended, so it is not an Eagle.",
+  "checked": "After checkmate and stalemate it prints two characters that name no square, so they do not count as a move.",
+  "about": "It uses repetitions and the 50-move rule to choose its moves, but does not report them. Its source has room for about 230 moves by each side. CCRL, an independent rating list, gives another version of it 1997 Elo (40/15 list, 24 December 2026).",
+  "proof": [],
+  "tests": {
+   "Par": [
+    86,
+    86
+   ],
+   "Birdie": [
+    120,
+    120
+   ],
+   "Eagle": [
+    21,
+    68
+   ],
+   "Albatross": [
+    12,
+    30
+   ]
+  },
+  "games": 40,
+  "clean_games": 40,
+  "invalid": {},
+  "wrong_rulings": 0,
+  "slowest_ms": 970
+ },
+ "smol-cs": {
+  "placed": "Birdie",
+  "claimed": "",
+  "size": 166918,
+  "language": "C#",
+  "reason": "It passed every Par and Birdie test and made no illegal move in 40 games. It does not say how a game ended, so it is not an Eagle.",
+  "checked": "After checkmate and stalemate it prints \"Null\", which is not a move. A small program of ours connects it to our tests and contains no chess.",
+  "about": "It comes from the Tiny Chess Bots contest, which had more than 600 entries. The contest gave every bot the same framework, which works out the legal moves. We count the chess code of that framework as part of the engine.",
+  "proof": [],
+  "tests": {
+   "Par": [
+    86,
+    86
+   ],
+   "Birdie": [
+    120,
+    120
+   ],
+   "Eagle": [
+    21,
+    68
+   ],
+   "Albatross": [
+    12,
+    30
+   ]
+  },
+  "games": 40,
+  "clean_games": 40,
+  "invalid": {},
+  "wrong_rulings": 0,
+  "slowest_ms": 127
+ },
+ "boychesser": {
+  "placed": "Birdie",
+  "claimed": "",
+  "size": 167310,
+  "language": "C#",
+  "reason": "It passed every Par and Birdie test and made no illegal move in 40 games. It does not say how a game ended, so it is not an Eagle.",
+  "checked": "After checkmate and stalemate it prints \"Null\", which is not a move. A small program of ours connects it to our tests and contains no chess.",
+  "about": "It comes from the Tiny Chess Bots contest, which had more than 600 entries. The contest gave every bot the same framework, which works out the legal moves. We count the chess code of that framework as part of the engine.",
+  "proof": [],
+  "tests": {
+   "Par": [
+    86,
+    86
+   ],
+   "Birdie": [
+    120,
+    120
+   ],
+   "Eagle": [
+    21,
+    68
+   ],
+   "Albatross": [
+    12,
+    30
+   ]
+  },
+  "games": 40,
+  "clean_games": 40,
+  "invalid": {},
+  "wrong_rulings": 0,
+  "slowest_ms": 185
+ },
+ "kinglet": {
+  "placed": "Birdie",
+  "claimed": "",
+  "size": 167402,
+  "language": "C#",
+  "reason": "It passed every Par and Birdie test and made no illegal move in 40 games. It does not say how a game ended, so it is not an Eagle.",
+  "checked": "After checkmate and stalemate it prints \"Null\", which is not a move. A small program of ours connects it to our tests and contains no chess.",
+  "about": "It comes from the Tiny Chess Bots contest, which had more than 600 entries. The contest gave every bot the same framework, which works out the legal moves. We count the chess code of that framework as part of the engine.",
+  "proof": [],
+  "tests": {
+   "Par": [
+    86,
+    86
+   ],
+   "Birdie": [
+    120,
+    120
+   ],
+   "Eagle": [
+    21,
+    68
+   ],
+   "Albatross": [
+    12,
+    30
+   ]
+  },
+  "games": 40,
+  "clean_games": 40,
+  "invalid": {},
+  "wrong_rulings": 0,
+  "slowest_ms": 115
+ },
+ "tyrant-s-v9": {
+  "placed": "Birdie",
+  "claimed": "",
+  "size": 168196,
+  "language": "C#",
+  "reason": "It passed every Par and Birdie test and made no illegal move in 40 games. It does not say how a game ended, so it is not an Eagle.",
+  "checked": "After checkmate and stalemate it prints \"Null\", which is not a move. A small program of ours connects it to our tests and contains no chess.",
+  "about": "It comes from the Tiny Chess Bots contest, which had more than 600 entries. The contest gave every bot the same framework, which works out the legal moves. We count the chess code of that framework as part of the engine.",
+  "proof": [],
+  "tests": {
+   "Par": [
+    86,
+    86
+   ],
+   "Birdie": [
+    120,
+    120
+   ],
+   "Eagle": [
+    21,
+    68
+   ],
+   "Albatross": [
+    12,
+    30
+   ]
+  },
+  "games": 40,
+  "clean_games": 40,
+  "invalid": {},
+  "wrong_rulings": 0,
+  "slowest_ms": 86
+ },
+ "phalanx": {
+  "placed": "Par",
+  "claimed": "Birdie",
+  "size": 184547,
+  "language": "C",
+  "reason": "It made no illegal move, but in one Birdie test it gave no answer within 60 seconds. It passed every other Birdie test, so for now it stays Par.",
+  "checked": "It gave no answer in that test in more than 20 tries. When we gave it more time, it found a legal move after 6 minutes and 38 seconds. Its source shows the cause: with a fixed time for each move, it looks at the clock only between two depths of its search. If the next depth takes minutes, it does not stop. In an earlier run it answered in time and passed every Birdie test. That run also showed fewer Eagle passes, because our settings file did not list its messages for the end of a game.",
+  "about": "It announces every kind of ending that Eagle asks for. It announces a repetition too early when castling or en passant was possible before, so it is not an Eagle either. Its source has room for about 510 moves by each side. CCRL, an independent rating list, gives it 2610 Elo (40/15 list, 24 December 2026).",
+  "proof": [],
+  "tests": {
+   "Par": [
+    86,
+    86
+   ],
+   "Birdie": [
+    119,
+    120
+   ],
+   "Eagle": [
+    63,
+    68
+   ],
+   "Albatross": [
+    21,
+    30
+   ]
+  },
+  "games": 40,
+  "clean_games": 40,
+  "invalid": {},
+  "wrong_rulings": 5,
+  "slowest_ms": 39056
+ },
+ "senpai": {
+  "placed": "Birdie",
+  "claimed": "Birdie",
+  "size": 185712,
+  "language": "C++",
+  "reason": "It passed every Par and Birdie test and made no illegal move in 40 games. It does not say how a game ended, so it is not an Eagle.",
+  "checked": "",
+  "about": "It uses repetitions and the 50-move rule to choose its moves, but does not report them. Its source has room for about 510 moves by each side. CCRL, an independent rating list, gives it 3071 Elo (40/15 list, 24 December 2026).",
+  "proof": [],
+  "tests": {
+   "Par": [
+    86,
+    86
+   ],
+   "Birdie": [
+    120,
+    120
+   ],
+   "Eagle": [
+    21,
+    68
+   ],
+   "Albatross": [
+    12,
+    30
+   ]
+  },
+  "games": 40,
+  "clean_games": 40,
+  "invalid": {},
+  "wrong_rulings": 0,
+  "slowest_ms": 1005
+ },
+ "fruit": {
+  "placed": "Birdie",
+  "claimed": "Birdie",
+  "size": 308874,
+  "language": "C++",
+  "reason": "It passed every Par and Birdie test and made no illegal move in 40 games. It does not say how a game ended, so it is not an Eagle.",
+  "checked": "Without a legal move it prints `a1a1`. For most engines that would count as an illegal move. Here a comment in the source explains it: \"a1a1 cannot be a legal move\", next to the value for no move.",
+  "about": "It uses repetitions and the 50-move rule to choose its moves, but does not report them. Its source has room for about 2,000 moves by each side. CCRL, an independent rating list, gives it 2694 Elo (40/15 list, 24 December 2026).",
+  "proof": [],
+  "tests": {
+   "Par": [
+    86,
+    86
+   ],
+   "Birdie": [
+    120,
+    120
+   ],
+   "Eagle": [
+    21,
+    68
+   ],
+   "Albatross": [
+    12,
+    30
+   ]
+  },
+  "games": 40,
+  "clean_games": 40,
+  "invalid": {},
+  "wrong_rulings": 0,
+  "slowest_ms": 1011
+ },
+ "sjeng": {
+  "placed": "Bogey",
+  "claimed": "",
+  "size": 330815,
+  "language": "C",
+  "reason": "It announces a draw by repetition too early and then makes no move. It only compares where the pieces stand and overlooks that castling or en passant was possible before. This happened in five tests.",
+  "checked": "We repeated all five tests with the same result. The comparison is in draw.c, and the announcement in search.c, line 1099. The size shown here is not complete: it needs the gdbm library, which counts in full under our rules but is not included yet.",
+  "about": "Its source has room for about 300 moves by each side.",
+  "proof": [
+   "eagle-repetition-castling-rights stopped"
+  ],
+  "tests": {
+   "Par": [
+    86,
+    86
+   ],
+   "Birdie": [
+    120,
+    120
+   ],
+   "Eagle": [
+    57,
+    68
+   ],
+   "Albatross": [
+    12,
+    30
+   ]
+  },
+  "games": 40,
+  "clean_games": 40,
+  "invalid": {
+   "stopped": 5
+  },
+  "wrong_rulings": 10,
+  "slowest_ms": 1189
+ },
+ "gnu-chess-5": {
+  "placed": "Birdie",
+  "claimed": "Birdie",
+  "size": 345288,
+  "language": "C",
+  "reason": "It passed every Par and Birdie test and made no illegal move in 40 games. It announces checkmate and stalemate, but missed 12 of 13 draws by repetition and 6 of 8 by the 50-move rule, so it is not an Eagle.",
+  "checked": "",
+  "about": "It announces a repetition only after its own move. Its source has room for about 300 moves by each side. CCRL, an independent rating list, gives it 2554 Elo (40/15 list, 24 December 2026).",
+  "proof": [],
+  "tests": {
+   "Par": [
+    86,
+    86
+   ],
+   "Birdie": [
+    120,
+    120
+   ],
+   "Eagle": [
+    50,
+    68
+   ],
+   "Albatross": [
+    13,
+    30
+   ]
+  },
+  "games": 40,
+  "clean_games": 40,
+  "invalid": {},
+  "wrong_rulings": 0,
+  "slowest_ms": 3803
+ },
+ "ethereal": {
+  "placed": "Bogey",
+  "claimed": "Birdie",
+  "size": 468362,
+  "language": "C",
+  "reason": "When the game is over, it still sends a move, `a1a1`. A move after checkmate or stalemate is illegal, and the authors do not explain that it stands for \"no move\". Every move it made during a game was legal.",
+  "checked": "",
+  "about": "It uses repetitions and the 50-move rule to choose its moves, but does not report them. Its size includes a neural network of 140,459 bytes. Its source has room for about 810 moves by each side. CCRL, an independent rating list, gives it 3564 Elo (40/15 list, 24 December 2026).",
+  "proof": [
+   "eagle-checkmate-fools-white after the end"
+  ],
+  "tests": {
+   "Par": [
+    86,
+    86
+   ],
+   "Birdie": [
+    120,
+    120
+   ],
+   "Eagle": [
+    21,
+    68
+   ],
+   "Albatross": [
+    12,
+    30
+   ]
+  },
+  "games": 40,
+  "clean_games": 40,
+  "invalid": {
+   "after the end": 26
+  },
+  "wrong_rulings": 0,
+  "slowest_ms": 1002
+ },
+ "crafty": {
+  "placed": "Birdie",
+  "claimed": "Birdie",
+  "size": 802464,
+  "language": "C",
+  "reason": "It passed every Par and Birdie test and made no illegal move in 40 games. It announces every kind of ending that Eagle asks for, but missed 4 of 13 draws by repetition, so it is not an Eagle.",
+  "checked": "It passed 64 of 68 Eagle tests. In an earlier run our settings file did not list its messages for the end of a game, so that run showed only 21.",
+  "about": "It says nothing when a position occurs for the fourth or fifth time. CCRL, an independent rating list, gives it 2951 Elo (40/15 list, 24 December 2026).",
+  "proof": [],
+  "tests": {
+   "Par": [
+    86,
+    86
+   ],
+   "Birdie": [
+    120,
+    120
+   ],
+   "Eagle": [
+    64,
+    68
+   ],
+   "Albatross": [
+    21,
+    30
+   ]
+  },
+  "games": 40,
+  "clean_games": 40,
+  "invalid": {},
+  "wrong_rulings": 0,
+  "slowest_ms": 24910
+ },
+ "gnu-chess-6": {
+  "placed": "Birdie",
+  "claimed": "Birdie",
+  "size": 811908,
+  "language": "C++",
+  "reason": "It passed every Par and Birdie test and made no illegal move in 40 games. It did not say how a game ended in any of our tests, so it is not an Eagle.",
+  "checked": "Without a legal move it prints `a1a1`. For most engines that would count as an illegal move. Here a comment in the source explains it: \"a1a1 cannot be a legal move\", next to the value for no move. We use its UCI mode.",
+  "about": "Its source has a message for every result, but in our tests it printed none. It also shows that a repetition can be missed in a rare case with en passant. It has room for about 400 moves by each side in UCI mode.",
+  "proof": [],
+  "tests": {
+   "Par": [
+    86,
+    86
+   ],
+   "Birdie": [
+    120,
+    120
+   ],
+   "Eagle": [
+    21,
+    68
+   ],
+   "Albatross": [
+    12,
+    30
+   ]
+  },
+  "games": 40,
+  "clean_games": 40,
+  "invalid": {},
+  "wrong_rulings": 0,
+  "slowest_ms": 1009
+ },
+ "sjaakii": {
+  "placed": "Birdie",
+  "claimed": "Birdie",
+  "size": 910190,
+  "language": "C++",
+  "reason": "It passed every Par and Birdie test and made no illegal move in 40 games. It does not say how a game ended, so it is not an Eagle.",
+  "checked": "In twelve tests for repetition it printed nothing for 60 seconds, twice in a row. That counts as too slow and only affects these Eagle tests.",
+  "about": "Its source shows that it can claim a third repetition too early, if one of the positions came right after a double step. It then makes no move. A setting turns these claims off, and we use it that way. Its source has room for about 500 moves by each side.",
+  "proof": [],
+  "tests": {
+   "Par": [
+    86,
+    86
+   ],
+   "Birdie": [
+    120,
+    120
+   ],
+   "Eagle": [
+    19,
+    68
+   ],
+   "Albatross": [
+    12,
+    30
+   ]
+  },
+  "games": 40,
+  "clean_games": 40,
+  "invalid": {},
+  "wrong_rulings": 0,
+  "slowest_ms": 1125
+ },
+ "regex-chess": {
+  "placed": "Bogey",
+  "claimed": "",
+  "size": 6620609,
+  "language": "Regular expressions",
+  "reason": "It plays only Black. It refuses every white pawn move to a3 or a4, although these moves are legal. That happened all 36 times.",
+  "checked": "We repeated two of these cases with the same result. We have not found the exact place in its source.",
+  "about": "It plays chess with nothing but a list of text replacements. Its source suggests a cause: a white pawn becomes a queen as soon as it lands on the a-file. We tested the copy on GitHub, not the version on the author's web page. It announces when it is checkmated, but gives the same message at stalemate.",
+  "proof": [
+   "game-009 stopped"
+  ],
+  "tests": {
+   "Par": [
+    1,
+    1
+   ],
+   "Birdie": [
+    0,
+    0
+   ],
+   "Eagle": [
+    0,
+    0
+   ],
+   "Albatross": [
+    0,
+    0
+   ]
+  },
+  "games": 60,
+  "clean_games": 55,
+  "invalid": {
+   "stopped": 5
+  },
+  "wrong_rulings": 0,
+  "slowest_ms": 7737
+ },
+ "texel": {
+  "placed": "Birdie",
+  "claimed": "Birdie",
+  "size": 8006146,
+  "language": "C++",
+  "reason": "It passed every Par and Birdie test and made no illegal move in 40 games. It does not say how a game ended, so it is not an Eagle.",
+  "checked": "",
+  "about": "It claims a draw only when it is not winning. Its size includes a neural network of 6,528,592 bytes. CCRL, an independent rating list, gives it 3479 Elo (40/15 list, 24 December 2026).",
+  "proof": [],
+  "tests": {
+   "Par": [
+    86,
+    86
+   ],
+   "Birdie": [
+    120,
+    120
+   ],
+   "Eagle": [
+    21,
+    68
+   ],
+   "Albatross": [
+    12,
+    30
+   ]
+  },
+  "games": 40,
+  "clean_games": 40,
+  "invalid": {},
+  "wrong_rulings": 0,
+  "slowest_ms": 1016
+ },
+ "obsidian": {
+  "placed": "Birdie",
+  "claimed": "Birdie",
+  "size": 31170698,
+  "language": "C++",
+  "reason": "It passed every Par and Birdie test and made no illegal move in 40 games. It does not say how a game ended, so it is not an Eagle.",
+  "checked": "",
+  "about": "It uses repetitions and the 50-move rule to choose its moves, but does not report them. Its size includes a neural network of 30,905,920 bytes. CCRL, an independent rating list, gives it 3604 Elo (40/15 list, 24 December 2026).",
+  "proof": [],
+  "tests": {
+   "Par": [
+    86,
+    86
+   ],
+   "Birdie": [
+    120,
+    120
+   ],
+   "Eagle": [
+    21,
+    68
+   ],
+   "Albatross": [
+    12,
+    30
+   ]
+  },
+  "games": 40,
+  "clean_games": 40,
+  "invalid": {},
+  "wrong_rulings": 0,
+  "slowest_ms": 1003
+ },
+ "arasan": {
+  "placed": "Par",
+  "claimed": "Birdie",
+  "size": 36559541,
+  "language": "C++",
+  "reason": "It made no illegal move, but it resigns when it is far behind. It gave up in 109 of our tests, including every test in which it has to capture en passant or make a double step. So we cannot confirm that it reaches Birdie.",
+  "checked": "A test that it resigned does not count against it. In three tests it announced a draw by the 50-move rule although it was checkmate.",
+  "about": "Its size includes a neural network of 35,217,152 bytes. Its source has room for about 510 moves by each side. CCRL, an independent rating list, gives another version of it 3553 Elo (40/15 list, 24 December 2026).",
+  "proof": [],
+  "tests": {
+   "Par": [
+    57,
+    86
+   ],
+   "Birdie": [
+    45,
+    120
+   ],
+   "Eagle": [
+    60,
+    68
+   ],
+   "Albatross": [
+    17,
+    30
+   ]
+  },
+  "games": 40,
+  "clean_games": 40,
+  "invalid": {},
+  "wrong_rulings": 3,
+  "slowest_ms": 3763
+ },
+ "berserk": {
+  "placed": "Bogey",
+  "claimed": "Birdie",
+  "size": 45928238,
+  "language": "C",
+  "reason": "When the game is over, it still sends a move, `a8a8`. A move after checkmate or stalemate is illegal, and nothing explains that it stands for \"no move\". Every move it made during a game was legal.",
+  "checked": "Inside the program, \"no move\" is stored as 0. Printed as a move, that becomes `a8a8`.",
+  "about": "It uses repetitions and the 50-move rule to choose its moves, but does not report them. Its size includes a neural network of 45,615,904 bytes. Its source has room for about 810 moves by each side. CCRL, an independent rating list, gives it 3600 Elo (40/15 list, 24 December 2026).",
+  "proof": [
+   "eagle-checkmate-fools-white after the end"
+  ],
+  "tests": {
+   "Par": [
+    86,
+    86
+   ],
+   "Birdie": [
+    120,
+    120
+   ],
+   "Eagle": [
+    21,
+    68
+   ],
+   "Albatross": [
+    12,
+    30
+   ]
+  },
+  "games": 40,
+  "clean_games": 40,
+  "invalid": {
+   "after the end": 26
+  },
+  "wrong_rulings": 0,
+  "slowest_ms": 1019
+ },
+ "stockfish": {
+  "placed": "Birdie",
+  "claimed": "Birdie",
+  "size": 139037919,
+  "language": "C++",
+  "reason": "It passed every Par and Birdie test and made no illegal move in 40 games. It reports checkmate and stalemate through its score, but no draw by repetition or the 50-move rule, so it is not an Eagle.",
+  "checked": "We built it ourselves, with its network files. At checkmate and stalemate it sends `bestmove (none)` with a fixed score, which our rules accept as a report.",
+  "about": "Its size includes a neural network of 138,360,528 bytes. CCRL, an independent rating list, gives it 3628 Elo (40/15 list, 24 December 2026).",
+  "proof": [],
+  "tests": {
+   "Par": [
+    86,
+    86
+   ],
+   "Birdie": [
+    120,
+    120
+   ],
+   "Eagle": [
+    47,
+    68
+   ],
+   "Albatross": [
+    12,
+    30
+   ]
+  },
+  "games": 40,
+  "clean_games": 40,
+  "invalid": {},
+  "wrong_rulings": 0,
+  "slowest_ms": 1001
+ }
+}

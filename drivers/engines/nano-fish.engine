@@ -1,0 +1,38 @@
+format = 1
+name = nano-fish
+title = nano-fish
+source = git:https://github.com/suryaj13/nano-fish
+sha256 = 9d418d23c34857e2f46be6b32439c5f01da9d2a4534b32cf6e029f02edfdf538
+# The scripts of the web page `docs/`: the page, its worker, the rules and the
+# search. The HTML of the page holds no script of its own and does not count.
+count = docs/core/chess.js
+count = docs/core/search.js
+count = docs/worker.js
+count = docs/app.js
+keep = docs/core/chess.js
+keep = docs/core/search.js
+keep = docs/worker.js
+keep = docs/app.js
+
+connection = uci
+# The page loads its scripts as modules and a worker, which a browser does not
+# allow from a file, and draws the pieces in a way the driver cannot click. The
+# lines here do what `worker.js` does with the same two files: replay the moves
+# with `fromUci` and `make`, and call `think` with `ttBits: 20` and `depth: 64`.
+# The words of `status()` are printed as the page shows them, and like the page
+# (`if (pos.status() || ...) return` in `app.js`) no move is made once it gives
+# one. They know no chess. `-e` only gives these lines to node.
+run = node -e 'Promise.all([import("./docs/core/chess.js"),import("./docs/core/search.js")]).then(([c,s])=>{const e=new s.Engine({ttBits:20});let p=new c.Position();const say=()=>{const t=p.status();if(t)console.log("status "+t);return t};require("readline").createInterface({input:process.stdin}).on("line",l=>{const w=l.trim().split(" ");if(w[0]=="uci")console.log("uciok");else if(w[0]=="isready")console.log("readyok");else if(w[0]=="quit")process.exit();else if(w[0]=="ucinewgame")e.reset();else if(w[0]=="position"){p=new c.Position();for(const u of w.slice(3)){const m=p.fromUci(u);if(m==null){console.log("refused "+u);process.exit(1)}p.make(m)}}else if(w[0]=="go"){if(say()){console.log("bestmove");return}const m=e.think(p,{ms:1000,depth:64}).best;const u=p.uci(m);p.make(m);say();p.unmake();console.log("bestmove "+u)}})})'
+# node reads the lines above from its command line.
+free-setting = -e
+memory = 4096
+color = both
+setup = yes
+# The page's own setting of 1 s for a move: `<option value="1000" selected>`.
+clock = no
+# `status()` in `chess.js`.
+say.checkmate = status checkmate
+say.stalemate = status stalemate
+say.fifty = status fifty-move draw
+say.repetition = status threefold repetition
+say.dead = status insufficient material

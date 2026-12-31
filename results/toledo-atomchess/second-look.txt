@@ -1,0 +1,2 @@
+toledo-atomchess | game-028 | impossible d5c4 | asked again: 'd5c4' | not legal; 37 legal moves here
+    position startpos moves g2g3 h7h5 b2b3 h5h4 g1f3 h4g3 e2e4 g3f2 e1e2 g7g6 e4e5 d7d5 e5d6 d8d6 f1h3 d6a6 c2c4 c8h3 c1b2 h8h6 a2a4 h3g2 h1f1 g2f1 e2e3 f1g2 b2e5

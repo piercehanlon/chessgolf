@@ -1,0 +1,1 @@
+greko | eagle-repetition-castling-rights, -castling-rook, -castling-one-side, -en-passant-legal-white, -en-passant-legal-black | ruling '1/2-1/2 {Draw: 3rd repetition}' and no move | asked again in the run: the same | the position occurred only twice with the same legal moves, so it is no draw, and the engine still has legal moves

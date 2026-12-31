@@ -1,0 +1,22 @@
+format = 1
+name = chess-4kb
+title = chess-4kb
+family = python
+source = git:https://github.com/thisdopexyz/chess-4kb
+sha256 = 097d97a73056b2e0033f329ac40b878d20c86ed8ff5a310ff49724aecf4d0e0b
+
+# The one file that the README tells to run. It unpacks an LZMA stream and runs
+# it, so it is a compressed program, and its bytes are counted as they stand.
+# src/ holds other forms of the source and is not used.
+count = engine.py
+keep = engine.py
+run = python3 engine.py
+
+color = both
+setup = yes
+clock = yes
+
+# No ruling words and no scores. With no legal move it answers "bestmove 0000".
+# The packed source writes the letter of a promotion from " nbrq" by its own
+# piece numbers, 2 to 5 (mts), so a knight comes out as b, a bishop as r, a rook
+# as q, and a queen stops it with an error. This is the engine's own.

@@ -1,0 +1,41 @@
+format = 1
+name = l1-1250elo
+title = L1_1250elo
+family = web
+source = git:https://github.com/cuneytinan/FideLite
+sha256 = 84df948685158c96386d7550e866ebd035d25dbc72a637bbe516c684aa185d78
+
+# The page has one script, which plays the chess and draws the board.
+script = builds/special/L1_1250elo.html 1
+keep = builds/special/L1_1250elo.html
+
+# Black only. The page starts with t=8 and takes the first move from the user
+# (`K=u=>...` accepts pieces of the side t, White), then `setTimeout(o,9)` lets
+# the engine answer. No switch and no other page gives it White.
+color = black
+setup = no
+# It searches deeper until 250 ms have passed: `new Date-u<250`.
+clock = no
+
+web.page.black = builds/special/L1_1250elo.html
+# Each cell calls K with its square, 16 times the rank plus the file:
+# `<td onclick=K(${D=w^112})`
+web.square = [onclick="K({0x88})"]
+# `' ♟♚♛♞♜♝'[b[D]&7]`, with white text for White.
+web.king = ♚
+web.letter.q = ♛
+web.letter.r = ♜
+web.letter.b = ♝
+web.letter.n = ♞
+# `p.innerHTML='35566748'...<button onclick=E($1)>&#x265$2;`
+web.promote.q = #p button:text-is("♕")
+web.promote.r = #p button:text-is("♖")
+web.promote.b = #p button:text-is("♗")
+web.promote.n = #p button:text-is("♘")
+# `x.innerHTML=(u.innerHTML=...,z||(T()?'C!':''))`: the paragraph above the board
+# shows z when the game has ended, or "C!" for check.
+web.message = #x
+# `z=...g().some(u=>L(...u))?0:T()?t?'B#':'W#':'SM'`
+say.checkmate = B#
+say.checkmate = W#
+say.stalemate = SM

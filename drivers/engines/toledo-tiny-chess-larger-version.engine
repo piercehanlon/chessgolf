@@ -1,0 +1,27 @@
+format = 1
+name = toledo-tiny-chess-larger-version
+title = Toledo Tiny Chess, larger version
+family = web
+source = https://nanochess.org/archive/tiny_chess_2.html
+sha256 = 0236372a80f71293335f4151c5190deda7dc9d26d2df461685867613e36e56dd
+# The saved page is one file without its real name.
+source-name = index.html
+
+# The clicks of the page move only White, and the script answers for Black.
+color = black
+script = index.html 1
+keep = index.html
+setup = no
+clock = no
+web.page.black = index.html
+# The cells have no ids. Each names its square of a board of 10 by 12 squares,
+# a8 = 21, in its click: `onclick='I[b=21]&8?W():X(0,0,y,1)'`.
+web.square = th[onclick^="I[b={mailbox}]"]
+# The script writes the chess signs, one set for each side.
+web.king = ♔ ♚
+web.letter.q = ♕ ♛
+web.letter.r = ♖ ♜
+web.letter.b = ♗ ♝
+web.letter.n = ♘ ♞
+# The page always makes a queen: there is no way to name the new piece.
+promo.name = no

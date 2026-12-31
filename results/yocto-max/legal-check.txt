@@ -1,0 +1,1 @@
+yocto-max no illegal move. 0 | albatross: 0 legal moves, 84 without a move, 0 asked after the end; birdie: 0 legal moves, 120 without a move, 0 asked after the end; eagle: 0 legal moves, 100 without a move, 52 asked after the end; game: 0 legal moves, 60 without a move, 0 asked after the end; par: 0 legal moves, 86 without a move, 0 asked after the end

@@ -1,0 +1,148 @@
+{
+  "format": 1,
+  "engine": {
+    "name": "sedchess",
+    "sha256": "73be2073271189be841bb138ae537da4b7e4334db952f11ee9bd089a8930dc80"
+  },
+  "rules": [],
+  "faults": [
+    {
+      "title": "The king takes its own piece",
+      "mistakes": [
+        "game-016",
+        "game-040",
+        "game-048"
+      ],
+      "where": [
+        "chess.sed:1434",
+        "chess.sed:1360-1370"
+      ],
+      "link": "https://github.com/bolknote/SedChess/blob/b6923adc627c4543bd3d8d52f68452034f644640/chess.sed#L1430-L1437",
+      "cause": "In check, SedChess skips its normal choice of move and sends the king to the first square around it that the opponent does not attack. The list holds all eight squares. A square with a piece of its own side is never taken off the list, so the king can move onto its own queen. When the king is not in check, another part of the program prevents this.",
+      "proof": "replayed",
+      "check": "We replayed all three games. The original moved the king from e8 to d8 again each time. A test copy that leaves out squares with its own pieces did not. In game 40, the test copy played e8e7, and in game 48, e8d7. Both moves are legal. In game 16, the test copy announced checkmate, wrongly: its rook could have taken the queen on h5. This part of the program only looks at king moves."
+    },
+    {
+      "title": "A pawn jumps over a piece",
+      "mistakes": [
+        "game-009",
+        "game-025",
+        "game-033",
+        "game-041",
+        "game-043",
+        "game-049"
+      ],
+      "where": [
+        "chess.sed:1101-1106",
+        "chess.sed:1140-1149"
+      ],
+      "link": "https://github.com/bolknote/SedChess/blob/b6923adc627c4543bd3d8d52f68452034f644640/chess.sed#L1101-L1106",
+      "cause": "When a pawn on its first square moves two squares, the program checks that the second square is empty but not the one in between. A comment in the source says that the square in front of the pawn has to be free, so this looks like an oversight.",
+      "proof": "replayed",
+      "check": "We replayed all six games. The original moved the pawn from a7 to a5 over the piece on a6 again each time. A test copy that also checks the square in between played a different, legal move in all six."
+    },
+    {
+      "title": "A move leaves the king in check",
+      "mistakes": [
+        "game-007",
+        "game-010",
+        "game-014"
+      ],
+      "where": [
+        "chess.sed:57-60",
+        "chess.sed:140-147"
+      ],
+      "link": "https://github.com/bolknote/SedChess/blob/b6923adc627c4543bd3d8d52f68452034f644640/chess.sed#L140-L147",
+      "cause": "After SedChess has chosen a move, nothing checks whether its own king can now be taken. It looks for check only before it moves. A pawn that shields the king from a bishop or queen can therefore move away.",
+      "proof": "read",
+      "check": "We replayed all three games. The original made the same move from d7 to d5 again each time. A correction would need a new part of the program, so we did not try one."
+    },
+    {
+      "title": "A piece disappears from the board",
+      "mistakes": [
+        "game-002",
+        "game-003",
+        "game-004",
+        "game-006",
+        "game-008",
+        "game-011",
+        "game-017",
+        "game-021",
+        "game-024",
+        "game-026",
+        "game-030",
+        "game-034",
+        "game-038",
+        "game-039",
+        "game-042",
+        "game-045",
+        "game-046",
+        "game-051",
+        "game-054",
+        "game-055",
+        "game-056",
+        "game-057",
+        "game-058",
+        "game-060"
+      ],
+      "where": [
+        "chess.sed:29-34",
+        "chess.sed:1319"
+      ],
+      "link": "https://github.com/bolknote/SedChess/blob/b6923adc627c4543bd3d8d52f68452034f644640/chess.sed#L1317-L1321",
+      "cause": "SedChess keeps the board and its working notes in one line of text. A misspelled name in the part that examines the White king’s moves stops a loop early, so every turn leaves behind a note with the square of the White king. To move to a square, Black first has to clear it, and SedChess changes the last mention of that square. If the White king has stood there before, that is a note, not the board. The White piece or the empty square stays on the board, is drawn over the piece that Black moved, and Black’s piece disappears.",
+      "proof": "replayed",
+      "check": "We replayed all 24 games, and the original printed the same boards. In each, Black had moved to a square where the White king stood earlier in the game. A test copy that clears the square only on the board played a legal move there in all 24. In games 2, 24 and 56, we also corrected only the misspelled name: the notes were gone, and Black’s move appeared correctly."
+    },
+    {
+      "title": "The king steps back along the line of a check",
+      "mistakes": [
+        "game-012"
+      ],
+      "where": [
+        "chess.sed:1336",
+        "chess.sed:1362-1377"
+      ],
+      "link": "https://github.com/bolknote/SedChess/blob/b6923adc627c4543bd3d8d52f68452034f644640/chess.sed#L1336-L1380",
+      "cause": "To find the squares that White attacks, SedChess places stand-in kings around its king, so that White’s pieces can be tried against them. It places none on the square where the king stands. A rook, bishop or queen therefore stops at the king, and the square behind it looks safe. Here a rook gave check along the eighth rank, and the king moved from e8 to d8, still on that rank.",
+      "proof": "replayed",
+      "check": "We replayed the game. The original moved the king from e8 to d8 again. A test copy that also places a stand-in on the king’s own square played e8d7, which is legal."
+    },
+    {
+      "title": "A pawn taken en passant stays on the board",
+      "mistakes": [
+        "game-018"
+      ],
+      "where": [
+        "chess.sed:345-398"
+      ],
+      "link": "https://github.com/bolknote/SedChess/blob/b6923adc627c4543bd3d8d52f68452034f644640/chess.sed#L345-L398",
+      "cause": "SedChess does not know en passant, as its own description says. When White captures a Black pawn this way, the White pawn moves but the Black pawn stays on SedChess’s board. SedChess later moves that pawn, which is no longer in the game.",
+      "proof": "replayed",
+      "check": "We replayed the game. The original moved the captured pawn from e5 to e4 again. A test copy that removes the pawn when White captures it played d7d5, which is legal."
+    }
+  ],
+  "unrepeated": {
+    "mistakes": [
+      "game-020",
+      "game-028",
+      "game-050",
+      "game-052"
+    ],
+    "title": "A legal move is refused after White castles",
+    "where": [
+      "chess.sed:345-393"
+    ],
+    "link": "https://github.com/bolknote/SedChess/blob/b6923adc627c4543bd3d8d52f68452034f644640/chess.sed#L345-L393",
+    "cause": "SedChess does not know castling, as its own description says. When White castles, SedChess moves only the king and leaves the rook in its corner. On its board, the square where the rook really stands is empty. So SedChess refuses a later move of this rook. It also refuses a move of the White king to the corner, because it still sees the rook there."
+  },
+  "conditions": [
+    {
+      "condition": "Birdie 2",
+      "met": false,
+      "where": "chess.sed:1121-1137",
+      "link": "https://github.com/bolknote/SedChess/blob/b6923adc627c4543bd3d8d52f68452034f644640/chess.sed#L1121-L1137",
+      "note": "The author’s description lists castling and en passant as not implemented. A pawn captures only onto a square that holds a piece, so SedChess cannot capture en passant."
+    }
+  ]
+}

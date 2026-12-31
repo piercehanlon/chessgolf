@@ -1,0 +1,25 @@
+format = 1
+name = meow4k
+title = Meow4k
+family = x86-64
+source = git:https://github.com/HansTibberio/Meow4k
+sha256 = e5650d37bd31985a66ed37289e939d62ad829517b74f3c712aa605e6b911ca23
+
+count = meow4k.asm
+keep = meow4k
+keep = avx512run
+
+# The program needs AVX-512. Our helper, which is not counted and knows no chess,
+# starts the unchanged program and carries out the AVX-512 instructions that the
+# processor refuses. This makes the engine slower than on a processor with
+# AVX-512, so no strength measured this way is fair. On such a processor the
+# helper has nothing to do.
+host = x86-64
+build = /tools/nasm/usr/bin/nasm -f bin -o meow4k meow4k.asm && chmod +x meow4k
+build = gcc -O2 -o avx512run host/avx512run.c
+run = ./avx512run ./meow4k
+
+color = both
+
+# In a short trial the engine still answered when the game was over, with
+# "a1a1" after checkmate and "a8a8" after stalemate. The driver passes this on.

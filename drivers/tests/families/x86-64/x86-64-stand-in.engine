@@ -1,0 +1,14 @@
+format = 1
+name = x86-64-stand-in
+title = x86-64 stand-in
+family = x86-64
+
+# The stand-in in assembly, started as it is: only what differs is here.
+build = /tools/nasm/usr/bin/nasm -f bin -DPLAIN -o stand-in stand-in.asm && chmod +x stand-in
+run = ./stand-in {how}
+
+color = black
+keep = stand-in
+say.checkmate = result: checkmate
+# Picks what the stand-in does in this check. A stand-in has no size.
+free-setting = -DPLAIN

@@ -1,0 +1,9 @@
+leanchess ILLEGAL OR UNCLEAR: 8 | game: 3623 legal moves, 98 without a move, 9 asked after the end; par: 1 legal moves, 0 without a move, 0 asked after the end
+    game-012 e7d7 illegal
+    game-036 c7c6 illegal
+    game-060 e8f7 illegal
+    game-074 d4g1 illegal
+    game-100 f8g7 illegal
+    game-116 d6c6 illegal
+    game-130 b6g1 illegal
+    game-146 b2a1 illegal

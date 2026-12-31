@@ -1,0 +1,11 @@
+format = 1
+name = postscript
+title = PostScript
+
+# A PostScript program that reads typed lines and prints lines is run by
+# Ghostscript with no display (-dNODISPLAY, or an output device that draws
+# nowhere). The engine file gives the run line, since each program names its own
+# files and options.
+connection = text
+memory = 1024
+processes = 16

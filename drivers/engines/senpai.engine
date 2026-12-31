@@ -1,0 +1,62 @@
+format = 1
+name = senpai
+title = Senpai
+family = cpp
+source = git:https://github.com/B4dT0bi/senpai
+sha256 = 530c455a987b04a82c2826c235a66923e10ddd7b759ff96d24fbbc7f41c9d468
+
+# Every source and header file of src/; the Makefile compiles all of them.
+count = src/attack.cpp
+count = src/attack.hpp
+count = src/bit.cpp
+count = src/bit.hpp
+count = src/common.cpp
+count = src/common.hpp
+count = src/eval.cpp
+count = src/eval.hpp
+count = src/fen.cpp
+count = src/fen.hpp
+count = src/game.cpp
+count = src/game.hpp
+count = src/gen.cpp
+count = src/gen.hpp
+count = src/hash.cpp
+count = src/hash.hpp
+count = src/libmy.cpp
+count = src/libmy.hpp
+count = src/list.cpp
+count = src/list.hpp
+count = src/main.cpp
+count = src/math.cpp
+count = src/math.hpp
+count = src/move.cpp
+count = src/move.hpp
+count = src/pawn.cpp
+count = src/pawn.hpp
+count = src/pos.cpp
+count = src/pos.hpp
+count = src/score.cpp
+count = src/score.hpp
+count = src/search.cpp
+count = src/search.hpp
+count = src/sort.cpp
+count = src/sort.hpp
+count = src/thread.cpp
+count = src/thread.hpp
+count = src/tt.cpp
+count = src/tt.hpp
+count = src/util.cpp
+count = src/util.hpp
+count = src/var.cpp
+count = src/var.hpp
+keep = engine
+
+# The author's Makefile builds with clang or GCC, C++11 and -O2 for a processor
+# with popcnt and BMI2. x86-64-v3 has both.
+# The author's own switch in src/libmy.hpp. src/bit.cpp then finds the attacks of
+# sliding pieces with the BMI2 instruction instead of a multiplication. It gives
+# the same sets of squares, so it changes only speed.
+free-setting = -DBMI
+build = g++ -std=c++11 -O2 -march=x86-64-v3 -pthread -DBMI -o engine src/attack.cpp src/bit.cpp src/common.cpp src/eval.cpp src/fen.cpp src/game.cpp src/gen.cpp src/hash.cpp src/libmy.cpp src/list.cpp src/main.cpp src/math.cpp src/move.cpp src/pawn.cpp src/pos.cpp src/score.cpp src/search.cpp src/sort.cpp src/thread.cpp src/tt.cpp src/util.cpp src/var.cpp
+
+color = both

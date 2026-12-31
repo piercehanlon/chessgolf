@@ -1,0 +1,47 @@
+format = 1
+name = chesslin
+title = ChessLin
+source = git:https://github.com/Alex-PaulinePoudade/Chess
+sha256 = 379101592cdb989360f32a0861d2b431731e2e1cbfd2b74783000293c97b1b60
+
+# Olivier Poudade's 256-byte DOS program, built with fasm as the article of the
+# same folder says.
+count = ChessLin.asm
+keep = chesslin.com
+keep = host/pc16.py
+tool = unicorn
+tool = fasm
+build = /tools/fasm/usr/bin/fasm ChessLin.asm chesslin.com
+# fasm has no --version: its first line when called bare names it.
+compiler = /tools/fasm/usr/bin/fasm | head -n 1
+
+# The lines of the x86-16 family are repeated here without its text.board: with
+# that, the driver waits for a first board, which this program never prints.
+connection = text
+host = emulator
+clock = no
+memory = 2048
+processes = 16
+text.prompt = emulator: waiting for a key*
+
+# It prints no board, only the four characters of each move, with nothing between
+# them. It counts the ranks from the side of the player who moves first: the
+# article (ChessLin.Phrack.article.txt, "Introduction") draws rank 1 at the top
+# with the second player's pieces and says to start with h7h6. mirror=1 turns
+# the rank digits of the typed move and of the answer. answer=1 puts the answer
+# on a line of its own, "move e7e5"; what the program wrote stays as it is.
+run = env PYTHONPATH=/tools/unicorn/usr/lib/python3/dist-packages LD_LIBRARY_PATH=/tools/unicorn/usr/lib/x86_64-linux-gnu python3 -B host/pc16.py file=chesslin.com mode=com answer=1 mirror=1
+
+# The player moves first and is White, and the computer answers each typed move
+# by itself, so it plays Black and we cannot enter both sides. A move that it
+# does not take prints nothing (label i in ChessLin.asm), and the emulator then
+# says that nothing was written.
+color = black
+setup = no
+
+# Pawns are not promoted and move one square (the article, "Introduction").
+promo.name = no
+
+text.type = {from}{to}
+text.move = move {move}
+text.reject = emulator: nothing written

@@ -1,0 +1,51 @@
+format = 1
+name = greko
+title = GreKo 12.5
+family = cpp
+source = https://sourceforge.net/projects/greko/files/greko-12.5.zip/download
+sha256 = 95b9a710be7537ea48cda8783c1f4f908abe10bb5230e510e489105859a5351a
+
+# The files that src/Makefile.linux compiles, and their headers. win32.cpp is the
+# Windows form of unix.cpp and is not part of this build. The opening book,
+# bin/book.bin, and the settings file bin/GreKo.ini are neither counted nor
+# copied: without them the program searches every move with its own values
+# (book.cpp, Init(); config.h).
+count = src/bitboards.cpp
+count = src/book.cpp
+count = src/eval.cpp
+count = src/main.cpp
+count = src/moves.cpp
+count = src/notation.cpp
+count = src/position.cpp
+count = src/search.cpp
+count = src/utils.cpp
+count = src/unix.cpp
+count = src/bitboards.h
+count = src/book.h
+count = src/config.h
+count = src/defaults.h
+count = src/eval.h
+count = src/moves.h
+count = src/notation.h
+count = src/position.h
+count = src/search.h
+count = src/types.h
+count = src/utils.h
+keep = engine
+
+# Makefile.linux sets -DNDEBUG -Wall -O3, all for speed and warnings.
+free-setting = -DNDEBUG
+build = g++ -DNDEBUG -Wall -O3 -o engine src/bitboards.cpp src/book.cpp src/eval.cpp src/main.cpp src/moves.cpp src/notation.cpp src/position.cpp src/search.cpp src/utils.cpp src/unix.cpp
+
+color = both
+setup = yes
+# It reads "go movetime" and "go wtime" (main.cpp, OnGo()). It measures the
+# processor time it has used (unix.cpp, GetTime()).
+clock = yes
+
+# What it prints at the end of a game (position.cpp, IsGameOver()).
+say.checkmate = 0-1 {Black mates}
+say.checkmate = 1-0 {White mates}
+say.stalemate = 1/2-1/2 {Draw: stalemate}
+say.dead = 1/2-1/2 {Draw: material}
+say.repetition = 1/2-1/2 {Draw: 3rd repetition}

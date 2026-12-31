@@ -1,0 +1,26 @@
+format = 1
+name = sunfish-js
+title = sunfish.js
+source = git:https://github.com/foo123/sunfish.js
+sha256 = 5d8de93f8459a9932df740275f47b3df95eac16f2d81b17b9853647bf4c400a5
+count = sunfish.js
+keep = sunfish.js
+
+connection = uci
+# The file is a module without a program of its own: it offers
+# `sunfish.engine(cmd, output)`, which speaks UCI. The few lines here hand each
+# line of input to it and print what it answers. They know no chess. `-e` only
+# gives these lines to node.
+run = node -e 'const s=require("./sunfish.js");require("readline").createInterface({input:process.stdin}).on("line",l=>l.trim()=="quit"?process.exit():s.engine(l.trim(),o=>console.log(o)))'
+# node reads the lines above from its command line.
+free-setting = -e
+# node reserves far more address space than it uses.
+memory = 4096
+color = both
+setup = yes
+# `go` reads only `wtime`, `btime`, `winc`, `binc` and `depth`, and thinks
+# 0.8 * (time/40 + increment). Without a clock it answers with the first move it
+# finds, so a fixed time for one move is sent as a clock that gives 0.8 s.
+clock = yes
+uci.go = go wtime 40000 btime 40000
+# `position` reads the letter of the new piece: `prom = move.slice(4)`.

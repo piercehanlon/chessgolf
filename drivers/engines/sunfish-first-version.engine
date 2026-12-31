@@ -1,0 +1,39 @@
+format = 1
+name = sunfish-first-version
+title = Sunfish, first version
+family = python
+source = https://raw.githubusercontent.com/thomasahle/sunfish/83d675df2f51cd2c66cc765919da7425500a29b6/sunfish.py
+sha256 = 421720569e3e6446368036a70ff2a476b3522c970307f4a0698397b341e007cb
+source-name = sunfish.py
+
+count = sunfish.py
+keep = sunfish.py
+
+# It imports only the standard library. The file asks for PyPy in its first
+# line; Python 3 runs it unchanged (it has its own lines for Python 2 and 3).
+connection = text
+run = python3 sunfish.py
+
+# The person at the keyboard is White: main() reads a move first, and nothing
+# makes the engine move first. Only White's moves can be entered.
+color = black
+setup = no
+# It searches for a fixed time, a little over 1 second (main()).
+clock = no
+
+# "Your move: " and then two squares, such as e2e4. re.match reads only the
+# first four characters, and a pawn always becomes a queen (Position.move), so
+# the new piece cannot be named. A move that gen_moves() does not list brings
+# only the prompt again.
+text.type = {from}{to}
+promo.name = no
+text.prompt = Your move:*
+text.move = My move:*{move}
+text.reject = Please enter a move like*
+
+# "Checkmate!" is printed before the move when the search scores it as mate
+# (main()). "You won" and "You lost" are said to the person, who is White, once
+# a king has been captured.
+say.checkmate = Checkmate!
+say.white-wins = You won
+say.black-wins = You lost

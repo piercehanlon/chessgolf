@@ -1,0 +1,7 @@
+micro-max-3-2 ILLEGAL OR UNCLEAR: 6 | albatross: 44 legal moves, 0 without a move, 0 asked after the end; birdie: 119 legal moves, 2 without a move, 0 asked after the end; eagle: 63 legal moves, 104 without a move, 104 asked after the end; game: 489 legal moves, 3 without a move, 0 asked after the end; par: 81 legal moves, 4 without a move, 0 asked after the end
+    par-follows-promotion-black-knight f1g2 illegal
+    par-follows-promotion-black-knight f1g2 illegal
+    par-follows-promotion-white-knight f8d6 illegal
+    par-follows-promotion-white-knight f8d6 illegal
+    par-opponent-promotes-white-knight-capture a4c4 illegal
+    par-opponent-promotes-white-knight-capture a4c4 illegal

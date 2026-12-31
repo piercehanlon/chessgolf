@@ -1,0 +1,26 @@
+format = 1
+name = iota
+title = iota
+family = c
+connection = uci
+source = git:https://github.com/DanielWhite94/iota
+sha256 = c36ef88a9324685f15d1f65538835ae57b2b74286d73b93e30458d01f277a728
+
+count = iota.c
+keep = iota
+
+# The author's Makefile runs "gcc iota.c -o iota -Wall -O3". iota.c reads its
+# input with gets() (main), which newer language versions no longer declare, so
+# the version of the language is named. It includes no header, so the addresses
+# that gets() and strtok() return are cut to 32 bits. -static gives a program at
+# a fixed low address, where nothing is lost.
+# Seen: without -static it crashes on the first line.
+build = gcc -O3 -std=gnu89 -static -o iota iota.c
+run = ./iota
+
+color = both
+# It takes the moves of both sides from "position ... moves" (main). It reads no
+# "position fen": only the moves after the normal start are followed.
+setup = yes
+# "go" searches to a fixed depth and reads no time (main).
+clock = no

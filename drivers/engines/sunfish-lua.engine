@@ -1,0 +1,31 @@
+format = 1
+name = sunfish-lua
+title = sunfish.lua
+family = lua
+source = git:https://github.com/soumith/sunfish.lua
+sha256 = 46ffa8c1f1427bcceecf6424999f02fe5924d4e9ec9092b8470392822b78fffc
+
+count = sunfish.lua
+keep = sunfish.lua
+
+# The author's command is "lua sunfish.lua". stdbuf: see families/lua.family.
+run = stdbuf -oL /tools/lua51/usr/bin/lua5.1 sunfish.lua
+
+# The person at the keyboard is White: main reads a move first.
+color = black
+setup = no
+clock = no
+
+# "Your move: " and then two squares, such as e2e4. Only four characters are
+# read, and a pawn always becomes a queen, so the new piece cannot be named.
+text.type = {from}{to}
+promo.name = no
+text.prompt = Your move:*
+# print("My move:", ...) puts a tab between the words and the move.
+text.move = My move:*{move}
+text.reject = Invalid input.*
+
+# Said in place of a move when its search finds the game decided. "You" is the
+# person, who is White.
+say.white-wins = You won
+say.black-wins = You lost

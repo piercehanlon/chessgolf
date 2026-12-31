@@ -1,0 +1,34 @@
+format = 1
+name = chess-engine-4096
+title = chess-engine-4096
+family = python
+source = git:https://github.com/rahmatovkomiljon7-cmyk/chess-engine-4096
+sha256 = 122ad32750a635e68d4aa92ad94ca895cac2c1a23dbf667b66b0821272ce2f6e
+
+count = main.py
+keep = main.py
+
+# It does not speak UCI. main.py is a command: it takes a search depth and a
+# position as FEN, prints one line "<depth> <score> <move>" for each depth and
+# then "bestmove <move>", and ends (the last lines of main.py; README.md, "Run
+# it"). So it is given the position before each move.
+connection = text
+needs = fen
+# The shell loop only starts the author's command once for each position. 5 is
+# the depth that main.py uses when none is given.
+# -r makes the shell read the line as it is, and $fen is the position that the
+# driver sends. Both only connect: neither tells the engine anything more.
+free-setting = -r $fen
+run = sh -c 'while IFS= read -r fen; do python3 main.py 5 "$fen"; done'
+text.position = {fen}
+text.move = bestmove {move}
+
+color = both
+setup = yes
+# It takes no time: only the depth.
+clock = no
+
+# With no legal move, go() prints "bestmove a1a1": no move is ever stored, and
+# st(0) is "a1a1". The author does not explain this sign, so it is passed on as
+# it stands. The search returns -99999 for checkmate and 0 for stalemate, but 0
+# is also an ordinary score.

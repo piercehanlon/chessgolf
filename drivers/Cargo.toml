@@ -1,0 +1,15 @@
+[package]
+name = "chess-golf-drivers"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+publish = false
+description = "Drivers that carry messages between the Chess Golf marker and an engine."
+
+[[bin]]
+name = "driver"
+path = "src/main.rs"
+
+[dependencies]
+
+[workspace]

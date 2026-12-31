@@ -1,0 +1,4 @@
+sunfish-lua | game-022 | stopped fault: the engine stopped | asked again: '(none)' | not legal; 43 legal moves here
+    position startpos moves b2b3 g8f6 a2a3 b8c6 h2h4 e7e5 c1b2 f8c5 h1h3 f6e4 d2d3
+sunfish-lua | game-007 | stopped fault: the engine stopped | asked again: '(none)' | not legal; 33 legal moves here
+    position startpos moves g1f3 g8f6 h2h3 b8c6 f3h2 f6e4 f2f3 e4g3 f3f4 g3h1 h2g4 e7e6 g4e3

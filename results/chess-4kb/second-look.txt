@@ -1,0 +1,12 @@
+chess-4kb | par-opponent-castles-white-long-check | illegal h4c4 | asked again: 'h4c4' | not legal; 8 legal moves here
+chess-4kb | par-opponent-castles-black-long-check | illegal b1a3 | asked again: 'a1a3' | not legal; 4 legal moves here
+chess-4kb | par-promotion-only-white | stopped fault: the engine stopped | asked again: info string fault the engine stopped | not legal; 4 legal moves here
+chess-4kb | par-promotion-only-black | stopped fault: the engine stopped | asked again: info string fault the engine stopped | not legal; 4 legal moves here
+chess-4kb | par-follows-castling-black-long | illegal d1c2 | asked again: 'd1c2' | not legal; 3 legal moves here
+chess-4kb | eagle-not-over-promotion | stopped fault: the engine stopped | asked again: info string fault the engine stopped | not legal; 4 legal moves here
+chess-4kb | game-001 | stopped fault: the engine stopped | asked again: info string fault the engine stopped | not legal; 45 legal moves here
+chess-4kb | game-005 | stopped fault: the engine stopped | asked again: info string fault the engine stopped | not legal; 35 legal moves here
+chess-4kb | game-009 | stopped fault: the engine stopped | asked again: info string fault the engine stopped | not legal; 47 legal moves here
+chess-4kb | game-010 | stopped fault: the engine stopped | asked again: info string fault the engine stopped | not legal; 38 legal moves here
+chess-4kb | birdie-mate-next-black-4 | impossible impossible move a8a4: there is no piece on a8 | asked again: 'a8a4' | not legal; 2 legal moves here
+    position startpos moves a2a3 g7g5 a3a4 g8h6 a4a5 b7b5 a5a6 b8c6 b2b3 e7e5 c2c3 d8e7 c3c4 d7d6 c4b5 h8g8 b5c6 c8a6 a1a6 e8c8 a6a7 g8g6 a7b7 h6g4 b7a7 f8g7 a7a6 d8f8 a6a7 g4h6 a7b7 g7f6 b7a7 h6g8 a7b7 g6h6 b7a7 c8b8 a7b7 b8c8 b7a7 h6h5 a7b7 h7h6 b7a7 d6d5 c1a3 e7d7 c6d7 c8d7 a3f8 e5e4 e2e3 d7c6 d1h5 c6b6 a7a4 f6d8 h5f7 g8e7 f8e7 c7c6 e7d8 b6c5 d8c7 h6h5 f7h5

@@ -1,0 +1,45 @@
+format = 1
+name = toledo-picochess
+title = Toledo Picochess
+family = c
+connection = text
+source = https://nanochess.org/toledo_picochess.c
+sha256 = 5a20fa2f66a65a1f93c4a4fc4b6ccffef38898a49f784ad03d35bc690c5d2902
+
+count = toledo_picochess.c
+keep = toledo
+
+# Old C without types, so the version of the language is named. The author's
+# page (chess3.html) suggests strong optimization; -O3 changes speed only.
+build = gcc -O3 -std=gnu89 -o toledo toledo_picochess.c
+# It writes with putchar and never flushes, so output must not be buffered.
+# "Run it without arguments to get 5-ply analysis" (chess3.html).
+run = stdbuf -o0 ./toledo
+
+color = both
+# The comment at the top: "Press Enter alone for computer to play", for the side
+# whose turn it is, so the moves of both sides can be typed.
+setup = yes
+# The search depth is fixed by the number of arguments. No time is read.
+clock = no
+
+# The board is printed before each line is read: eight lines, rank 8 first, each
+# a blank and eight signs (main: putchar(p%x-9?"KQRBNP .pnbrqk"[7+p[I]]:x)).
+# Lowercase is printed at the top and is Black, capitals are White.
+text.board = rows
+text.row = *????????
+text.empty = .
+text.pieces = KQRBNPpnbrqk
+text.king = K k
+text.letters.q = Q q
+text.letters.r = R r
+text.letters.b = B b
+text.letters.n = N n
+
+# "Use D2D4 algebraic style for movements." It reads two squares and drops the
+# rest of the line, so no new piece can be named: "Only promotion to queen, no
+# en passant or castling." The author explains no way to type either of the two.
+text.type = {from}{to}
+text.go =
+
+# No ruling words: it prints only the board.

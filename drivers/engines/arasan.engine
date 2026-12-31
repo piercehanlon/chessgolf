@@ -1,0 +1,161 @@
+format = 1
+name = arasan
+title = Arasan
+family = cpp
+# The engine also speaks XBoard, and only there does it report results:
+# send_move() in src/protocol.cpp leaves them out for UCI.
+connection = xboard
+source = git:https://github.com/jdart1/arasan-chess
+sha256 = 3daeb39705b0a2556f23827b7e96f96644ac465cb4f1b9bdfcd758ebe671de4d
+# The Fathom table reader, which the download names as its part src/syzygy but
+# does not hold. src/protocol.cpp does not compile without it. This is the copy
+# we saved from the same address; the download does not say which version of it
+# the author used.
+more-source = git:https://github.com/jdart1/Fathom ba4553045d796f0521a8554ef21bad44b20fd4a7657eb08ff85d17c9f27ff8ac src/syzygy
+
+# The network is loaded from this file at the first game and counts whole.
+count = network/arasanv11-20261205.nnue
+# The sources that src/Makefile builds into the engine, with every header they
+# include. The opening book book/book.bin is neither counted nor copied.
+count = src/arasanx.cpp
+count = src/attacks.cpp
+count = src/attacks.h
+count = src/bench.cpp
+count = src/bench.h
+count = src/bhash.cpp
+count = src/bhash.h
+count = src/bitbase.cpp
+count = src/bitboard.h
+count = src/bitprobe.cpp
+count = src/bitprobe.h
+count = src/bitutil.cpp
+count = src/bitutil.h
+count = src/board.cpp
+count = src/board.h
+count = src/boardio.cpp
+count = src/boardio.h
+count = src/bookdefs.h
+count = src/bookread.cpp
+count = src/bookread.h
+count = src/bookwrit.cpp
+count = src/bookwrit.h
+count = src/calctime.cpp
+count = src/calctime.h
+count = src/chess.cpp
+count = src/chess.h
+count = src/chessio.cpp
+count = src/chessio.h
+count = src/constant.h
+count = src/eco.cpp
+count = src/eco.h
+count = src/epdrec.cpp
+count = src/epdrec.h
+count = src/evaluate.cpp
+count = src/evaluate.h
+count = src/globals.cpp
+count = src/globals.h
+count = src/hash.cpp
+count = src/hash.h
+count = src/input.cpp
+count = src/input.h
+count = src/learn.cpp
+count = src/learn.h
+count = src/legal.cpp
+count = src/legal.h
+count = src/material.cpp
+count = src/material.h
+count = src/movearr.cpp
+count = src/movearr.h
+count = src/movegen.cpp
+count = src/movegen.h
+count = src/nnue/accum.h
+count = src/nnue/features/featuretrans.h
+count = src/nnue/features/featureutil.h
+count = src/nnue/features/ppfeature.cpp
+count = src/nnue/features/ppfeature.h
+count = src/nnue/features/psqfeature.h
+count = src/nnue/features/threatfeature.cpp
+count = src/nnue/features/threatfeature.h
+count = src/nnue/features/weightcodec.h
+count = src/nnue/layers/crelu.h
+count = src/nnue/layers/linear.h
+count = src/nnue/layers/pairwisemult.h
+count = src/nnue/layers/sparselinear.h
+count = src/nnue/layers/typed.h
+count = src/nnue/network.h
+count = src/nnue/nndefs.h
+count = src/nnue/nnparams.h
+count = src/nnue/nnue.h
+count = src/nnue/simddefs.h
+count = src/nnue/simd.h
+count = src/nnue/util.h
+count = src/notation.cpp
+count = src/notation.h
+count = src/options.cpp
+count = src/options.h
+count = src/protocol.cpp
+count = src/protocol.h
+count = src/scoring.cpp
+count = src/scoring.h
+count = src/searchc.cpp
+count = src/searchc.h
+count = src/search.cpp
+count = src/search.h
+count = src/see.cpp
+count = src/see.h
+count = src/stats.cpp
+count = src/stats.h
+count = src/stdendian.h
+count = src/syzygy.cpp
+count = src/syzygy.h
+count = src/syzygy/src/stdendian.h
+count = src/syzygy/src/tbchess.c
+count = src/syzygy/src/tbconfig.h
+count = src/syzygy/src/tbprobe.c
+count = src/syzygy/src/tbprobe.h
+count = src/tester.cpp
+count = src/tester.h
+count = src/threadc.cpp
+count = src/threadc.h
+count = src/threadp.cpp
+count = src/threadp.h
+count = src/trace.h
+count = src/tunable.h
+count = src/types.h
+keep = arasanx
+keep = network/arasanv11-20261205.nnue
+
+# The version name that src/Makefile defines and the sources need.
+setting = -DARASAN_VERSION=27.0
+# The author's option, on in src/Makefile. It adds the reading of endgame
+# tables. None are there.
+setting = -DSYZYGY_TBS
+# The name of the network file, looked for below the program's own folder.
+free-setting = -DNETWORK=network/arasanv11-20261205.nnue
+# The author's choices for processors with AVX2: faster code, the same result.
+free-setting = -DSIMD -DSSE2 -DSSSE3 -DSSE41 -DAVX2 -DUSE_POPCNT -DUSE_INTRINSICS -DUSE_ASM -D_64BIT -DSMP_STATS
+# Where the include files are.
+free-setting = -Isrc -Isrc/nnue -Isrc/syzygy/src
+# The author's option for the language rule on pointers; it turns an
+# optimization off.
+free-setting = -fno-strict-aliasing
+# Turns assertions off, as src/Makefile does.
+free-setting = -DNDEBUG
+
+build = g++ -std=c++17 -Ofast -march=x86-64-v3 -fno-strict-aliasing -pthread -DNDEBUG -DSIMD -DSSE2 -DSSSE3 -DSSE41 -DAVX2 -DUSE_POPCNT -DUSE_INTRINSICS -DUSE_ASM -D_64BIT -DSMP_STATS -DARASAN_VERSION=27.0 -DSYZYGY_TBS -DNETWORK=network/arasanv11-20261205.nnue -Isrc -Isrc/nnue -Isrc/syzygy/src -o arasanx src/arasanx.cpp src/tester.cpp src/bench.cpp src/protocol.cpp src/input.cpp src/globals.cpp src/board.cpp src/boardio.cpp src/material.cpp src/chess.cpp src/attacks.cpp src/bitutil.cpp src/chessio.cpp src/epdrec.cpp src/bhash.cpp src/scoring.cpp src/see.cpp src/movearr.cpp src/notation.cpp src/options.cpp src/bitprobe.cpp src/bookread.cpp src/bookwrit.cpp src/search.cpp src/searchc.cpp src/learn.cpp src/movegen.cpp src/hash.cpp src/calctime.cpp src/eco.cpp src/legal.cpp src/stats.cpp src/threadp.cpp src/threadc.cpp src/evaluate.cpp  src/nnue/features/threatfeature.cpp src/nnue/features/ppfeature.cpp src/syzygy.cpp src/syzygy/src/tbprobe.c -lrt
+compiler = g++ --version
+run = ./arasanx
+# One thread and a table of 32 MB are the engine's own defaults (src/options.cpp).
+
+color = both
+
+# The result lines of send_move() and isDraw() in src/protocol.cpp.
+say.checkmate = 1-0 {White mates}
+say.checkmate = 0-1 {Black mates}
+say.stalemate = 1/2-1/2 {Stalemate}
+say.fifty = 1/2-1/2 {50 move draw}
+say.dead = 1/2-1/2 {Insufficient material}
+say.repetition = 1/2-1/2 {Repetition}
+say.draw = 1/2-1/2 {}
+say.resign = 0-1 {White resigns}
+say.resign = 1-0 {Black resigns}

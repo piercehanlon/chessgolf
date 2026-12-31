@@ -1,0 +1,2 @@
+super-micro-chess-for-dos-simple-rules | game-028 | illegal f2e1q | replayed from the start: the same moves and the same answer f2e1q | the program ignored White's castling e1g1, so its board still has a king on e1; on the real board e1 is empty
+super-micro-chess-for-dos-simple-rules | game-034 | impossible g2e4 | not replayed | the same cause: White castled earlier, and the two boards differ since then

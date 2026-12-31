@@ -1,0 +1,41 @@
+format = 1
+name = minimalchess
+title = MinimalChess
+family = csharp
+source = git:https://github.com/lithander/MinimalChessEngine
+sha256 = 3de9fbb3667e1ba51e0d4291353977d6a15649e8bf96585f8ca290dbf06d5533
+
+count = MinimalChess/Attacks.cs
+count = MinimalChess/Board.cs
+count = MinimalChess/Evaluation.cs
+count = MinimalChess/History.cs
+count = MinimalChess/IterativeSearch.cs
+count = MinimalChess/KillSwitch.cs
+count = MinimalChess/KillerMoves.cs
+count = MinimalChess/Move.cs
+count = MinimalChess/MoveCollection.cs
+count = MinimalChess/Notation.cs
+count = MinimalChess/Piece.cs
+count = MinimalChess/Playmaker.cs
+count = MinimalChess/SearchWindow.cs
+count = MinimalChess/Transpositions.cs
+count = MinimalChess/Zobrist.cs
+count = MinimalChessEngine/Engine.cs
+count = MinimalChessEngine/Program.cs
+count = MinimalChessEngine/TimeControl.cs
+count = MinimalChessEngine/Uci.cs
+# The two project files say only which .NET release the code is for and that one
+# project uses the other. They hold no chess.
+extra = MinimalChessEngine/MinimalChessEngine.csproj
+extra = MinimalChess/MinimalChess.csproj
+keep = out/engine.dll
+keep = out/engine.runtimeconfig.json
+keep = out/MinimalChess.dll
+
+# A release build, without a network. No package is used, so nothing is fetched. The two GC settings keep the
+# compiler within the address space that build.py allows; with 1 GB for its heap it stopped making progress.
+build = env DOTNET_CLI_HOME=/tmp DOTNET_CLI_TELEMETRY_OPTOUT=1 DOTNET_NOLOGO=1 DOTNET_GENERATE_ASPNET_CERTIFICATE=false DOTNET_EnableWriteXorExecute=0 DOTNET_GCHeapHardLimit=0x10000000 DOTNET_GCRegionRange=0x20000000 DOTNET_PROCESSOR_COUNT=2 NUGET_PACKAGES=/tmp/nuget NUGET_SCRATCH=/tmp/nuget-scratch MSBUILDDISABLENODEREUSE=1 /tools/dotnet-9.0.321/dotnet build -c Release -m:1 -p:UseSharedCompilation=false --disable-build-servers -o out MinimalChessEngine/MinimalChessEngine.csproj
+# The family runs out/engine.dll, so the program is also saved under that name.
+build = cp out/MinimalChessEngine.dll out/engine.dll && cp out/MinimalChessEngine.runtimeconfig.json out/engine.runtimeconfig.json
+
+color = both

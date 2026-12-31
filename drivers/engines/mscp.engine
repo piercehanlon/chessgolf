@@ -1,0 +1,38 @@
+format = 1
+name = mscp
+title = MSCP
+family = c
+connection = xboard
+source = git:https://github.com/Tronix286/mscp
+sha256 = cd8732cad264e9b9e8f627862b2d4c1815117b891735dd8af5ce28cdaba4f997
+
+# The saved copy is a port to CP/M. Marcel van Kervinck's MSCP 1.4 as he
+# released it is Original/mscp_orig.c. The port's source is not used.
+count = Original/mscp_orig.c
+keep = mscp
+
+# The author's Makefile: gcc with -Wall -O2 -ansi -pedantic. -std=c89 is what
+# -ansi stands for.
+build = gcc -Wall -O2 -std=c89 -pedantic -o mscp Original/mscp_orig.c
+# It stops at once if there is no file book.txt (load_book()). The book is not
+# counted and not used, so it gets an empty one, and it searches every move.
+run = sh -c ': > book.txt; exec ./mscp'
+
+color = both
+# "force" lets both sides be entered (cmd_force()).
+setup = yes
+# It searches a fixed depth of 4 and reads no time (main(), root_search()).
+clock = no
+
+# It has no "level" or "feature" commands, so do not wait long for features.
+xboard.level = no
+xboard.wait = 500
+# It has no "ping". An unknown line gets "no such move or command: <line>"
+# (cmd_default()), which shows that the moves sent before it were taken in.
+xboard.sync = zzsync
+
+# Its own move is "<number>. ... e2e4", with "=Q" after a new queen (main()).
+# main() prints "game over: " and then a result.
+say.checkmate = game over: 1-0
+say.checkmate = game over: 0-1
+say.draw = game over: 1/2-1/2

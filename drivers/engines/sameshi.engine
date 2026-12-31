@@ -1,0 +1,38 @@
+format = 1
+name = sameshi
+title = Sameshi
+family = c
+connection = text
+source = git:https://github.com/datavorous/sameshi
+sha256 = 0b0449a3b56e7c9d5f83a79718d064792fb6a77403d0a426a80c5a3b563d9ef4
+
+# main.c includes sameshi.h (the Makefile builds main.c alone). The folder
+# readable/ holds a commented copy that no command uses.
+count = main.c
+count = sameshi.h
+keep = sameshi
+
+# The command of the Makefile. -Wall and -Wno- are about warnings, -s strips the
+# program, -lm is a standard library: none changes the moves.
+build = gcc -Wall -O3 -std=c99 -s -Wno-unused-result -Wno-parentheses main.c -o sameshi -lm
+# It prints "move: " without an end of line and never flushes (main), so output
+# must not be buffered.
+run = stdbuf -o0 ./sameshi
+
+# The typed move is taken and the engine then searches for side -1, which is
+# Black (main, "S(-1,5,...)"). It cannot start as White and cannot take both
+# sides' moves.
+color = black
+setup = no
+# The search depth is fixed. No time is read.
+clock = no
+
+# It reads two squares, such as e2e4, and moves whatever stands there without a
+# check (main). A fifth sign is read and not used.
+text.type = {from}{to}
+# Its move is printed as "ai: e7e5", after the prompt on the same line (main).
+text.move = *ai: {move}
+text.prompt = move:
+
+# No ruling words: it has none. With no legal move it prints the move that its
+# search kept from before (S sets bs and bd only for a legal move).

@@ -1,0 +1,13 @@
+format = 1
+name = go-stand-in
+title = Go stand-in
+family = go
+
+# A second program on the Go profile: only what differs is here.
+count = stand-in.go
+extra = go.mod
+keep = engine
+run = env GOMAXPROCS=1 ./engine {how}
+
+color = both
+say.checkmate = I declare *

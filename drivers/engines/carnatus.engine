@@ -1,0 +1,27 @@
+format = 1
+name = carnatus
+title = Carnatus
+family = go
+source = git:https://github.com/zserge/carnatus
+sha256 = 2d17ea8f5dfdc3ae73b35d4c20588e1eb32920af4041746f43891db7a9684af0
+
+count = main.go
+count = chess.go
+# go.mod names the module and the language version, and holds no chess.
+extra = go.mod
+keep = engine
+
+color = both
+
+# The engine's own start position has White's king and queen on each other's
+# squares, so it is given each position in place of the moves.
+needs = fen
+
+# The search stops after a fixed number of positions and reads no time.
+clock = no
+
+# For Black the engine turns the position by half a circle before it searches,
+# and names the move on that turned board: it turns it back only when it was told
+# the moves. So each of its answers for Black is read on the board turned back,
+# whether the move is allowed or not.
+uci.turned = black

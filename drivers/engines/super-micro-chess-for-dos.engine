@@ -1,0 +1,38 @@
+format = 1
+name = super-micro-chess-for-dos
+title = Super Micro Chess for DOS
+family = x86-16
+source = https://downloads.sourceforge.net/project/smmax/smex%20583%20fide.zip
+sha256 = f73ca6fdfc56cc10b7b5a145140c277150c778c303f4a6a644134df886b9dd4e
+
+# Stefano Maragò's DOS program. The download holds no source, only the program
+# and a readme, so the whole program file counts, every byte of it, as a tape of
+# a ZX81 does. Nothing is built.
+data = smex.com
+keep = smex.com
+keep = host/pc16.py
+tool = unicorn
+
+# A move is made with a cursor: arrows and Enter on the start square, then on the
+# end square (smex.txt). The program puts the cursor with int 10h AH=02h and
+# draws the board at the top left of the text screen, with White at the top and
+# the h file at the left. board=0,0 prints those 8 rows of 8 places. cursor=1
+# turns a typed move into the keys, and "go" into Enter twice on one square.
+run = env PYTHONPATH=/tools/unicorn/usr/lib/python3/dist-packages LD_LIBRARY_PATH=/tools/unicorn/usr/lib/x86_64-linux-gnu python3 -B host/pc16.py file=smex.com mode=com board=0,0 cursor=1 files=hgfedcba ranks=12345678
+
+# "To let the computer find the best move use the same source and destination
+# square" (smex.txt), so both sides' moves can be entered.
+color = both
+setup = no
+
+text.go = go
+text.flipped = yes
+text.type = {from}{to}{promo}
+# A digit before the last Enter picks the new piece: 2 knight, 4 rook, 5 bishop,
+# 6 queen (smex.txt). The choice stays for later pawns, so a queen is named too.
+text.promo.q = 6
+text.promo.r = 4
+text.promo.b = 5
+text.promo.n = 2
+# The pawns are shown as * (White) and + (Black).
+text.pieces = *NBRQK+nbrqk

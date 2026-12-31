@@ -1,0 +1,8 @@
+1k-zx-chess | game-040 | stopped fault: refused e8g8 | asked again: info string fault refused e8g8 | not legal; 29 legal moves here
+    position startpos moves d2d3 g8h6 d3d4 e7e6 a2a4 f8e7 a1a2 c7c6 a2a1 a7a6 a1a2 e8g8
+1k-zx-chess | game-044 | stopped fault: refused e8g8 | asked again: info string fault refused e8g8 | not legal; 30 legal moves here
+    position startpos moves d2d3 f7f5 d3d4 e7e5 d4e5 d7d5 e5e6 g8f6 e6e7 f8e7 a2a4 e8g8
+1k-zx-chess | game-008 | stopped fault: refused e8g8 | asked again: info string fault refused e8g8 | not legal; 32 legal moves here
+    position startpos moves d2d3 b7b6 d3d4 g8f6 a2a3 d7d5 a1a2 f6e4 a2a1 e4d6 a1a2 g7g5 a2a1 e7e6 a1a2 d6b5 a3a4 a7a5 a4b5 f8c5 d4c5 e8g8
+1k-zx-chess | game-012 | stopped fault: refused c4b3 | asked again: it played another game: c7b8 instead of c7b8q at move 19 | not legal; 45 legal moves here
+    position startpos moves d2d3 b7b5 d3d4 f7f6 d4d5 c7c5 a2a3 e7e5 a1a2 a7a6 a2a1 a6a5 a1a2 f8d6 a2a1 e5e4 h2h3 e8e7 a1a2 b8a6 a2a1 a6c7 a1a2 a8b8 a2a1 g7g6 a1a2 c5c4 a2a1 d6h2 h1h2 h7h5 d5d6 e7e6 d6c7 e6e7 c7b8q d8c7 h2h1 e7f8 a1a2 c7c6 a2a1 h8h6 c1h6 f8e8 h6f4 c6a8 f4e3 a8a6 a1a2 b5b4 a3b4 g6g5 b4a5 a6e6 a2a3 d7d5 b2b4 c4b3

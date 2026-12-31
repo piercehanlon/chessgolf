@@ -1,0 +1,29 @@
+format = 1
+name = toledo-javascript-chess-shortened
+title = Toledo Javascript Chess, shortened
+family = web
+source = git:https://github.com/cuneytinan/FideLite
+sha256 = 84df948685158c96386d7550e866ebd035d25dbc72a637bbe516c684aa185d78
+
+script = builds/special/Toledos-ES6-optimized.html 1
+keep = builds/special/Toledos-ES6-optimized.html
+
+# The user clicks first and the engine answers: Black only (`Y=s=>...`).
+color = black
+setup = no
+clock = no
+web.page.black = builds/special/Toledos-ES6-optimized.html
+# The cells have the ids o21 to o98 of a board of 10 by 12 squares, a8 = 21.
+web.square = [id="o{mailbox}"]
+# `" ♟♚♞♝♜♛"[I[p]&7]`: the same signs for both sides, in red or blue text.
+web.king = ♚
+web.letter.q = ♛
+web.letter.r = ♜
+web.letter.b = ♝
+web.letter.n = ♞
+# The new piece is chosen in a list before the move: `<select id=t>`, with the
+# options queen, rook, bishop, knight in this order.
+web.promote.q = #t option:nth-child(1)
+web.promote.r = #t option:nth-child(2)
+web.promote.b = #t option:nth-child(3)
+web.promote.n = #t option:nth-child(4)

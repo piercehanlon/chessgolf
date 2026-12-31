@@ -1,0 +1,29 @@
+format = 1
+name = z80
+title = Z80 machine code (ZX81 with 1 KB)
+
+# A ZX81 tape runs in our Z80 emulator (drivers/emulator/zx81.rs), which turns
+# typed lines into keys and the board in the picture memory into plain lines.
+# The text connection then talks to it like to any typed program. The engine
+# file gives the run line with the tape, the start address and the picture.
+connection = text
+host = emulator
+build = rustc -O --edition 2021 -C strip=symbols --crate-name emuz80 -o emuz80 host/zx81.rs
+
+# No program here takes a clock. The emulator counts the machine cycles and
+# prints them each time it waits for a key, and runs as fast as the host does.
+clock = no
+
+memory = 256
+processes = 8
+
+text.prompt = emulator: cycles *
+text.board = rows
+text.row = ????????
+text.empty = .
+text.pieces = PNBRQKpnbrqk
+text.king = K k
+text.letters.q = Q q
+text.letters.r = R r
+text.letters.b = B b
+text.letters.n = N n

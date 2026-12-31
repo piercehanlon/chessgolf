@@ -1,0 +1,4 @@
+attochess | game-052 | after e7e8q | replayed from the start: the same moves and the same board | its king on g8 is in check from the new queen on e8, and it answers h5h1: illegal
+attochess | game-046 | after f7g8r | replayed from the start: the same moves and the same board | its king on d8 is in check from the new rook on g8, and it answers h5f5: illegal
+attochess | game-044, game-054, game-060 | not replayed | the new piece is shown as a pawn on the last row; its own answers are legal
+attochess | game-042, game-056 | not replayed | no answer to d1g1 and f1e1 after White had castled

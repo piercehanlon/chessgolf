@@ -1,0 +1,29 @@
+format = 1
+name = c4ke
+title = c4ke
+family = cpp
+source = git:https://github.com/citrus610/c4ke
+sha256 = 441ee36a30efe9bb35fe66e740dbfea99f3292b5c7d3d00e222cfdac5d8ec3de
+
+# The five files that "make c4ke" compiles: src/main.cpp includes the others.
+count = src/main.cpp
+count = src/search.cpp
+count = src/board.cpp
+count = src/eval.cpp
+count = src/chess.cpp
+keep = engine
+
+# The author's makefile builds with -march=native. x86-64-v3 does not depend on
+# the computer that builds.
+# The author's own option. The sources have no assert, so it changes nothing.
+free-setting = -DNDEBUG
+build = g++ -DNDEBUG -std=c++23 -O3 -march=x86-64-v3 -pthread -o engine src/main.cpp
+
+color = both
+
+# src/chess.cpp defines OB, so "go" without a clock waits for "stop"
+# (src/main.cpp, "Uci go"). The engine thinks for up to half of the time given.
+uci.go = go wtime {movetime} btime {movetime}
+
+# Without a legal move it still prints a move, the one it last held, which is the
+# opponent's last move (BEST_MOVE in src/main.cpp and src/search.cpp).

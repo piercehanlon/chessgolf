@@ -1,0 +1,24 @@
+format = 1
+name = yocto-max
+title = Yocto-Max
+family = c
+connection = xboard
+source = git:https://github.com/Anonymous1212144/yMax
+sha256 = c46962915c3d21548c2370e6b09e3a35c85ac127aa91e73d1d29b32b6bb633fc
+
+count = yocto.c
+keep = yocto
+
+build = gcc -O2 -o yocto yocto.c
+# It flushes after each line (main, "fflush(stdout)").
+run = ./yocto
+
+# The README says it follows the xboard protocol, version 2. The whole program
+# reads a line and prints "resign" for every line that does not start with "q"
+# (main). It never prints a move or a feature line.
+color = both
+setup = yes
+clock = no
+
+# "resign" is the xboard protocol's own word for resigning.
+say.resign = resign

@@ -1,0 +1,19 @@
+# name | board before | board after | the move, or change
+# Capitals are White. Both readers of boards, board.rs and web/shape.mjs, run these.
+en passant, White to the left | e1K e8k e5P d5p | e1K e8k d6P | e5d6
+en passant, White to the right | e1K e8k e5P f5p | e1K e8k f6P | e5f6
+en passant, Black to the left | e1K e8k d4p c4P | e1K e8k c3p | d4c3
+en passant, Black to the right | e1K e8k d4p e4P | e1K e8k e3p | d4e3
+castling, White short | e1K h1R a1R e8k | g1K f1R a1R e8k | e1g1
+castling, White long | e1K h1R a1R e8k | c1K d1R h1R e8k | e1c1
+castling, Black short | e8k h8r a8r e1K | g8k f8r a8r e1K | e8g8
+castling, Black long | e8k h8r a8r e1K | c8k d8r h8r e1K | e8c8
+a bishop on the en passant square takes the pawn | e1K e8k e5B d5p | e1K e8k d6B | change
+the king takes a pawn beside it | e1K e8k e5K d5p | e8k e1K d6K | change
+a knight move and a piece vanishes | e1K e8k b1N c1B | e1K e8k c3N | change
+the pawn lands on a taken square | e1K e8k e5P d5p d6p | e1K e8k d6P | change
+two ranks ahead | e1K e8k e5P d5p | e1K e8k d7P | change
+the other pawn is of the same side | e1K e8k e5P d5P | e1K e8k d6P | change
+the rook of the other corner lands between | e1K h1R a1R e8k | g1K f1R h1R e8k | change
+the second piece is not from a corner | e1K g1R e8k | c1K d1R e8k | change
+the second piece is a king | e1K h1K e8k | g1K f1K e8k | change

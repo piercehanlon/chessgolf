@@ -1,0 +1,28 @@
+format = 1
+name = chesskelet-js
+title = ChesSkelet JS
+family = web
+source = git:https://github.com/maksimKorzh/chesskelet-js
+sha256 = a07ce07e6eb3fd2c79fbfd6e3c2e2386eaab9a922945f729cae4c5d85c657153
+script = chesskelet.html 1
+keep = chesskelet.html
+# The user plays White and the script answers with Black (`search`).
+color = black
+setup = no
+clock = no
+web.page.black = chesskelet.html
+# The squares have no clicks and no ids: they are the 64 spans of `#board`,
+# rank 8 first, written by `renderBoard`.
+web.square = #board span:nth-of-type({nth})
+# A move is typed as four keys, such as e2e4 (`userInput`).
+web.keys = {from}{to}
+web.king = ♔ ♚
+web.letter.q = ♕ ♛
+web.letter.r = ♖ ♜
+web.letter.b = ♗ ♝
+web.letter.n = ♘ ♞
+# The page always makes a queen: there is no way to name the new piece.
+promo.name = no
+# The `alert` texts for a taken king.
+say.checkmate = White is checkmated!
+say.checkmate = Black is checkmated!

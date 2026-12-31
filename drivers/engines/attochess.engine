@@ -1,0 +1,37 @@
+format = 1
+name = attochess
+title = AttoChess
+family = x86-16
+source = git:https://github.com/Nicholas-afk/AttoChess
+sha256 = 236c785cee086c9413598a365dca2002237586a5d926bdc3a315f64290516637
+
+# Nicholas Tanner's DOS program, built with nasm as its README says.
+count = AttoChess.asm
+keep = attochess.com
+keep = host/pc16.py
+# The build gives the program of the download again, byte for byte.
+reproduces = attochess.com ATTOCHES.COM
+tool = unicorn
+tool = nasm
+build = /tools/nasm/usr/bin/nasm -f bin AttoChess.asm -o attochess.com
+
+# It reads a move as four keys with int 21h AH=01h and draws the board with int
+# 29h, with an empty line between the ranks and a zero byte on an empty square
+# (labels init_loop and disp_loop in AttoChess.asm). zero=. writes that byte as
+# a point, and compact=1 leaves the empty lines out.
+run = env PYTHONPATH=/tools/unicorn/usr/lib/python3/dist-packages LD_LIBRARY_PATH=/tools/unicorn/usr/lib/x86_64-linux-gnu python3 -B host/pc16.py file=attochess.com mode=com zero=. compact=1
+
+# The player is White (README.md, "Run it"). The computer answers each typed
+# move by itself and prints one board after both moves, so it plays Black and we
+# cannot enter both sides.
+color = black
+setup = no
+
+# "No castling, en passant, promotion" (README.md, "Rules and limitations"). The
+# keys of a new piece would be read as the start of the next move.
+promo.name = no
+
+text.type = {from}{to}
+# A bishop is shown as o (disp_piece: the type plus 4Bh).
+text.pieces = PNOQKRpnoqkr
+text.letters.b = O o

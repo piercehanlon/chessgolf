@@ -1,0 +1,8 @@
+{
+ "ok": [["^[a-h][1-8][a-h][1-8]$", "move e7e5\n"]],
+ "illegal": [["^[a-h][1-8][a-h][1-8]$", "move a1a8\n"]],
+ "wrong-ruling": [["^[a-h][1-8][a-h][1-8]$", "*Checkmate*\nmove e7e5\n"]],
+ "silence": [["^.*$", ""]],
+ "crash": [["^.*$", "\\9"]],
+ "flood": [["^.*$", "flood\n"]]
+}

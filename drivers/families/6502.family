@@ -1,0 +1,27 @@
+format = 1
+name = 6502
+title = 6502 machine code
+
+# A 6502 program runs in our emulator (drivers/emulator/), which turns its serial
+# port, or its joystick and the board in its memory, into plain lines. The text
+# connection then talks to it like to any typed program, so no other connection
+# is needed. The engine file gives the run line with the machine, the addresses
+# and the keys, and the lines that build the program.
+connection = text
+
+# The emulator is built from our sources, copied into the build folder as host/.
+host = emulator
+build = sh host/make.sh
+
+# No 6502 program here takes a clock. The emulator counts the machine cycles and
+# prints them each time it waits for a line, and runs as fast as the host does.
+clock = no
+
+# The emulator needs about 10 MB.
+memory = 256
+processes = 8
+
+# The line that the emulator prints each time it waits for input. The driver
+# waits for it after the start and after a typed move.
+text.prompt = emulator: cycles *
+compiler = rustc --version

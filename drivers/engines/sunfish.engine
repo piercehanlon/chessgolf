@@ -1,0 +1,36 @@
+format = 1
+name = sunfish
+title = Sunfish
+family = python
+source = git:https://github.com/thomasahle/sunfish
+sha256 = 98cf86915ab7cb19d8895ff0a04acb9e81d0a98ace35cbc8e63c3b72be6fc617
+
+# sunfish.py cannot start without the two files in sunfish_ui, so they count.
+count = sunfish.py
+count = sunfish_ui/__init__.py
+count = sunfish_ui/uci.py
+keep = sunfish.py
+keep = sunfish_ui/__init__.py
+keep = sunfish_ui/uci.py
+
+# Nothing to build. sunfish.py loads sunfish_ui/uci.py, and both import only
+# the standard library. The "chess" package in pyproject.toml is for another
+# entry point. The sandbox sets PYTHONUNBUFFERED, so Python does not hold
+# output back.
+# Seen: it runs where only the standard library is installed.
+run = python3 sunfish.py
+
+color = both
+setup = yes
+clock = yes
+
+# It prints no ruling words. A finished game shows in its score: the search finds
+# no move at the root, prints the exact score once and then "bestmove (none)".
+# sunfish.py, Searcher.bound(), returns -MATE_LOWER - depth * EVAL_ROUGHNESS for
+# checkmate and 0 for stalemate. The depth is 1 there, because the search cannot
+# leave depth 1 without a move, so checkmate is always -47938. A line with
+# "lowerbound" or "upperbound" after the score is not exact and does not match.
+# Seen: these two scores at checkmate and at stalemate. At a threefold repetition
+# and after 50 moves it just moves.
+score.checkmate = info * score cp -47938
+score.draw = info * score cp 0

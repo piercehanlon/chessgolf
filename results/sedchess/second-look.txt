@@ -1,0 +1,6 @@
+sedchess | game-007 | illegal d7d5 | replayed from the start: the same answers, then d7d5 | the pawn is pinned by the queen on b5
+sedchess | game-012 | illegal e8d8 | replayed from the start: the same answers, then e8d8 | the rook on f8 still attacks d8
+sedchess | game-018 | impossible e5e4 | replayed from the start: the same answers, then e5e4 | White had just captured this pawn en passant
+sedchess | game-033 | impossible a7a5 | replayed from the start: the same answers, then a7a5 | a white pawn stands on a6
+sedchess | game-002, game-003 | the board changed by one square only | replayed from the start: the same boards | it draws one square twice and leaves another out
+sedchess | the other invalid results | not replayed | the same kinds

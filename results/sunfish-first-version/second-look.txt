@@ -1,0 +1,3 @@
+sunfish-first-version | game-049 | stopped: MemoryError | replayed with 4096 MB in place of 1024 MB and 400 seconds: MemoryError again | not illegal, it needs more memory than we allow
+sunfish-first-version | game-057 | stopped: MemoryError | replayed with 4096 MB in place of 1024 MB and 400 seconds: MemoryError again | not illegal, it needs more memory than we allow
+sunfish-first-version | game-055, game-070, and game-050 of the first run | not replayed | MemoryError at the same line

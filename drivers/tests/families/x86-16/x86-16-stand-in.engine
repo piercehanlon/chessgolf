@@ -1,0 +1,16 @@
+format = 1
+name = x86-16-stand-in
+title = 16-bit x86 stand-in
+family = x86-16
+tool = unicorn
+tool = nasm
+# The behaviour is chosen by a number, which the shell picks by name.
+build = case {how} in ok) n=1;; illegal) n=2;; wrong-ruling) n=3;; silence) n=4;; crash) n=5;; flood) n=6;; esac; /tools/nasm/usr/bin/nasm -f bin -DHOW=$n stand-in.asm -o stand-in.com
+run = env PYTHONPATH=/tools/unicorn/usr/lib/python3/dist-packages LD_LIBRARY_PATH=/tools/unicorn/usr/lib/x86_64-linux-gnu python3 -B host/pc16.py file=stand-in.com mode=com
+color = black
+setup = no
+promo.name = no
+text.type = {from}{to}
+say.resign = resigned
+# Picks what the stand-in does in this check. A stand-in has no size.
+free-setting = -DHOW=$n

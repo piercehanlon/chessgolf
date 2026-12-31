@@ -1,0 +1,13 @@
+format = 1
+name = lua
+title = Lua
+
+# A Lua program that reads typed lines and prints lines is run by Lua 5.1.5,
+# the folder lua51 under $CHESSGOLF_TOOLS. The engine file gives the run line.
+# Lua sends its output to a pipe in blocks, so a line could wait while the
+# program waits for input: "stdbuf -oL" in front of the interpreter sends each
+# line at once and changes nothing that is printed.
+tool = lua51
+connection = text
+memory = 1024
+processes = 16

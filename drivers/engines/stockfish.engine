@@ -1,0 +1,104 @@
+format = 1
+name = stockfish
+title = Stockfish
+family = cpp
+source = git:https://github.com/official-stockfish/Stockfish
+sha256 = f63636b8958518b96c8dced0386509b235771d49049c595dbdde0fd759387b44
+
+# The network nn-36f9fbc7c134.nnue (138360528 bytes, saved apart from the source)
+# is read by the engine and counts in full. build.py puts it at the top of the
+# source tree; the compiler runs there and puts it into the program. Nothing is
+# downloaded.
+more-source = https://github.com/official-stockfish/networks/raw/master/nn-36f9fbc7c134.nnue 36f9fbc7c134e5ab557ab187d80c688d64079380a2994bc875cd9733206df261
+count = nn-36f9fbc7c134.nnue
+count = src/attacks.cpp
+count = src/attacks.h
+count = src/benchmark.cpp
+count = src/benchmark.h
+count = src/bitboard.cpp
+count = src/bitboard.h
+count = src/engine.cpp
+count = src/engine.h
+count = src/evaluate.cpp
+count = src/evaluate.h
+count = src/geometry.h
+count = src/history.h
+count = src/incbin/incbin.h
+count = src/main.cpp
+count = src/memory.cpp
+count = src/memory.h
+count = src/misc.cpp
+count = src/misc.h
+count = src/movegen.cpp
+count = src/movegen.h
+count = src/movepick.cpp
+count = src/movepick.h
+count = src/nnue/features/full_threats.cpp
+count = src/nnue/features/full_threats.h
+count = src/nnue/features/k32h3.cpp
+count = src/nnue/features/k32h3.h
+count = src/nnue/features/pp_3wide.cpp
+count = src/nnue/features/pp_3wide.h
+count = src/nnue/layers/affine_transform.h
+count = src/nnue/layers/affine_transform_sparse_input.h
+count = src/nnue/layers/clipped_relu.h
+count = src/nnue/layers/sqr_clipped_relu.h
+count = src/nnue/network.cpp
+count = src/nnue/network.h
+count = src/nnue/nnue_accumulator.cpp
+count = src/nnue/nnue_accumulator.h
+count = src/nnue/nnue_architecture.h
+count = src/nnue/nnue_common.h
+count = src/nnue/nnue_feature_transformer.h
+count = src/nnue/nnue_misc.cpp
+count = src/nnue/nnue_misc.h
+count = src/nnue/nnz_helper.h
+count = src/nnue/simd.h
+count = src/numa.h
+count = src/perft.h
+count = src/position.cpp
+count = src/position.h
+count = src/score.cpp
+count = src/score.h
+count = src/search.cpp
+count = src/search.h
+count = src/shm.h
+count = src/shm_unix.h
+count = src/syzygy/tbprobe.cpp
+count = src/syzygy/tbprobe.h
+count = src/thread.cpp
+count = src/thread.h
+count = src/thread_native.h
+count = src/timeman.cpp
+count = src/timeman.h
+count = src/tt.cpp
+count = src/tt.h
+count = src/tune.cpp
+count = src/tune.h
+count = src/types.h
+count = src/uci.cpp
+count = src/uci.h
+count = src/ucioption.cpp
+count = src/ucioption.h
+count = src/zobrist.h
+keep = engine
+
+# Our own command in place of the Makefile, which downloads a network. The
+# processor target x86-64-v3 (AVX2, BMI2, POPCNT) is safe on any x86-64
+# processor of that level and does not depend on the computer that builds, as
+# "native" would.
+# The words from -DNDEBUG on are those that the Makefile would add for this
+# target. Read in the source: NDEBUG switches asserts off and leaves "DEBUG" out
+# of the compiler report. IS_64BIT picks 64-bit arithmetic, the largest Hash
+# that can be asked for and the number of vector registers used at once.
+# USE_POPCNT only names the instruction in the report. USE_SSE2, USE_SSSE3,
+# USE_SSE41 and USE_AVX2 pick vector code for the same sums. None of them changes
+# which moves are chosen or what the engine knows.
+free-setting = -DNDEBUG -DIS_64BIT -DUSE_POPCNT -DUSE_SSE2 -DUSE_SSSE3 -DUSE_SSE41 -DUSE_AVX2
+build = g++ -O3 -std=c++17 -march=x86-64-v3 -pthread -DNDEBUG -DIS_64BIT -DUSE_POPCNT -DUSE_SSE2 -DUSE_SSSE3 -DUSE_SSE41 -DUSE_AVX2 -o engine src/attacks.cpp src/benchmark.cpp src/bitboard.cpp src/evaluate.cpp src/main.cpp src/misc.cpp src/movegen.cpp src/movepick.cpp src/position.cpp src/search.cpp src/thread.cpp src/timeman.cpp src/tt.cpp src/uci.cpp src/ucioption.cpp src/tune.cpp src/syzygy/tbprobe.cpp src/nnue/nnue_accumulator.cpp src/nnue/nnue_misc.cpp src/nnue/network.cpp src/nnue/features/k32h3.cpp src/nnue/features/full_threats.cpp src/nnue/features/pp_3wide.cpp src/engine.cpp src/score.cpp src/memory.cpp
+
+color = both
+# It reports checkmate and stalemate by score and "bestmove (none)" only, and no
+# repetition or fifty-move draw.
+score.checkmate = info depth 0 score mate 0
+score.draw = info depth 0 score cp 0

@@ -1,0 +1,1 @@
+kanon-e no illegal move. 0 | albatross: 48 legal moves, 0 without a move, 0 asked after the end; birdie: 120 legal moves, 0 without a move, 0 asked after the end; eagle: 42 legal moves, 26 without a move, 26 asked after the end; game: 5081 legal moves, 3 without a move, 3 asked after the end; par: 86 legal moves, 0 without a move, 0 asked after the end

@@ -1,0 +1,1 @@
+toledosopponentbyme no illegal move. 0 | game: 2739 legal moves, 0 without a move, 0 asked after the end; par: 1 legal moves, 0 without a move, 0 asked after the end
