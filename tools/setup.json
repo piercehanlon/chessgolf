@@ -1,0 +1,769 @@
+{
+ "yocto-max": {
+  "build": [
+   "gcc -O2 -o yocto yocto.c"
+  ],
+  "compiler": "GCC 15.2.0",
+  "max_games": 60,
+  "seed": 1
+ },
+ "super-micro-chess-for-dos-simple-rules": {
+  "build": [],
+  "compiler": "",
+  "max_games": 60,
+  "seed": 1
+ },
+ "kanon-minus": {
+  "build": [
+   "gcc -std=gnu89 -O2 -w -o kanon kanon.c"
+  ],
+  "compiler": "GCC 15.2.0",
+  "max_games": 60,
+  "seed": 1
+ },
+ "super-micro-chess-for-dos": {
+  "build": [],
+  "compiler": "",
+  "max_games": 100,
+  "seed": 1
+ },
+ "super-micro-chess": {
+  "build": [
+   "gcc -O2 -std=gnu89 -o smchess sm-fide_760.c"
+  ],
+  "compiler": "GCC 15.2.0",
+  "max_games": 60,
+  "seed": 1
+ },
+ "kanon-e": {
+  "build": [
+   "gcc -std=gnu89 -O2 -w -o kanon kanon.c"
+  ],
+  "compiler": "GCC 15.2.0",
+  "max_games": 60,
+  "seed": 1
+ },
+ "1k-zx-chess": {
+  "build": [
+   "rustc -O --edition 2021 -C strip=symbols --crate-name emuz80 -o emuz80 host/zx81.rs"
+  ],
+  "compiler": "Rust 1.93.0",
+  "max_games": 60,
+  "seed": 1
+ },
+ "super-micro-chess-zx81": {
+  "build": [
+   "rustc -O --edition 2021 -C strip=symbols --crate-name emuz80 -o emuz80 host/zx81.rs"
+  ],
+  "compiler": "Rust 1.93.0",
+  "max_games": 60,
+  "seed": 1
+ },
+ "tiny-dragon": {
+  "build": [
+   "/tools/nasm/usr/bin/nasm -f bin tiny.asm -o tiny.img"
+  ],
+  "compiler": "NASM 3.01",
+  "max_games": 160,
+  "seed": 1
+ },
+ "toledo-picochess": {
+  "build": [
+   "gcc -O3 -std=gnu89 -o toledo toledo_picochess.c"
+  ],
+  "compiler": "GCC 15.2.0",
+  "max_games": 160,
+  "seed": 1
+ },
+ "kanon-plus-512": {
+  "build": [
+   "gcc -std=gnu89 -O2 -w -o kanon kanon.c"
+  ],
+  "compiler": "GCC 15.2.0",
+  "max_games": 60,
+  "seed": 1
+ },
+ "tiny-chess": {
+  "build": [],
+  "compiler": "",
+  "max_games": 160,
+  "seed": 1
+ },
+ "the-kilobyte-s-gambit": {
+  "build": [],
+  "compiler": "",
+  "max_games": 160,
+  "seed": 1
+ },
+ "1k-chess": {
+  "build": [],
+  "compiler": "",
+  "max_games": 160,
+  "seed": 1
+ },
+ "toledo-tiny-chess-larger-version": {
+  "build": [],
+  "compiler": "",
+  "max_games": 160,
+  "seed": 1
+ },
+ "toledo-nanochess": {
+  "build": [
+   "gcc -O2 -std=gnu89 -o toledo toledo_nanochess.c"
+  ],
+  "compiler": "GCC 15.2.0",
+  "max_games": 60,
+  "seed": 1
+ },
+ "iota": {
+  "build": [
+   "gcc -O3 -std=gnu89 -static -o iota iota.c"
+  ],
+  "compiler": "GCC 15.2.0",
+  "max_games": 60,
+  "seed": 1
+ },
+ "micro-max-1-2": {
+  "build": [
+   "gcc -O2 -std=gnu89 -o umax umax1_2.c"
+  ],
+  "compiler": "GCC 15.2.0",
+  "max_games": 60,
+  "seed": 1
+ },
+ "l1-1250elo": {
+  "build": [],
+  "compiler": "",
+  "max_games": 100,
+  "seed": 1
+ },
+ "toledosopponentbyme": {
+  "build": [],
+  "compiler": "",
+  "max_games": 160,
+  "seed": 1
+ },
+ "toledo-javascript-chess-shortened": {
+  "build": [],
+  "compiler": "",
+  "max_games": 160,
+  "seed": 1
+ },
+ "tinychess-wegner": {
+  "build": [
+   "gcc -O2 -std=gnu89 -o engine tinychess.c"
+  ],
+  "compiler": "GCC 15.2.0",
+  "max_games": 60,
+  "seed": 1
+ },
+ "toledo-javascript-chess": {
+  "build": [],
+  "compiler": "",
+  "max_games": 160,
+  "seed": 1
+ },
+ "micro-max-4-0": {
+  "build": [
+   "gcc -O2 -std=gnu89 -o umax umax4_0.c"
+  ],
+  "compiler": "GCC 15.2.0",
+  "max_games": 60,
+  "seed": 1
+ },
+ "micro-max-4-4": {
+  "build": [
+   "gcc -O2 -std=gnu89 -o umax umax4_4.c"
+  ],
+  "compiler": "GCC 15.2.0",
+  "max_games": 60,
+  "seed": 1
+ },
+ "micro-max-3-2": {
+  "build": [
+   "gcc -O2 -std=gnu89 -o umax umax3_2.c"
+  ],
+  "compiler": "GCC 15.2.0",
+  "max_games": 60,
+  "seed": 1
+ },
+ "micro-max-48": {
+  "build": [
+   "gcc -O2 -std=gnu89 -o umax umax4_8.c"
+  ],
+  "compiler": "GCC 15.2.0",
+  "max_games": 60,
+  "seed": 1
+ },
+ "attochess": {
+  "build": [
+   "/tools/nasm/usr/bin/nasm -f bin AttoChess.asm -o attochess.com"
+  ],
+  "compiler": "NASM 3.01",
+  "max_games": 60,
+  "seed": 1
+ },
+ "toledo-java-chess": {
+  "build": [
+   "sh host/make.sh"
+  ],
+  "compiler": "Java 17.0.21.1",
+  "max_games": 160,
+  "seed": 1
+ },
+ "leanchess": {
+  "build": [
+   "/tools/nasm/usr/bin/nasm -f bin -p host/tasm.inc LC.ASM -o lc.com"
+  ],
+  "compiler": "NASM 3.01",
+  "max_games": 160,
+  "seed": 1
+ },
+ "sameshi": {
+  "build": [
+   "gcc -Wall -O3 -std=c99 -s -Wno-unused-result -Wno-parentheses main.c -o sameshi -lm"
+  ],
+  "compiler": "GCC 15.2.0",
+  "max_games": 160,
+  "seed": 1
+ },
+ "toledo-chess-ioccc-2005": {
+  "build": [
+   "gcc -O2 -std=gnu89 -o toledo toledo.c"
+  ],
+  "compiler": "GCC 15.2.0",
+  "max_games": 160,
+  "seed": 1
+ },
+ "vern-ioccc-1992": {
+  "build": [
+   "sed <vern.c 's/{ /(/g;s/} /)/g;s/;\t/#define /' | sed 's/}\t/=/g;s/{\t/i/g;s/|\t/ii/g' >vern.tmp.c",
+   "cc -std=gnu90 -O3 vern.tmp.c -o vern"
+  ],
+  "compiler": "GCC 15.2.0",
+  "max_games": 60,
+  "seed": 1
+ },
+ "micro-max-16": {
+  "build": [
+   "gcc -O2 -std=gnu89 -o umax umax1_6.c"
+  ],
+  "compiler": "GCC 15.2.0",
+  "max_games": 60,
+  "seed": 1
+ },
+ "chess-4kb": {
+  "build": [],
+  "compiler": "",
+  "max_games": 60,
+  "seed": 1
+ },
+ "bootchess": {
+  "build": [
+   "/tools/fasm/usr/bin/fasm BootChess.asm bootchess.com"
+  ],
+  "compiler": "fasm 1.73.34",
+  "max_games": 60,
+  "seed": 1
+ },
+ "chess-engine-4096": {
+  "build": [],
+  "compiler": "",
+  "max_games": 60,
+  "seed": 1
+ },
+ "p4wn-5k": {
+  "build": [],
+  "compiler": "",
+  "max_games": 160,
+  "seed": 1
+ },
+ "toledo-atomchess": {
+  "build": [
+   "/tools/nasm/usr/bin/nasm -f bin toledo_atomchess.asm -o atom.img"
+  ],
+  "compiler": "NASM 3.01",
+  "max_games": 60,
+  "seed": 1
+ },
+ "chesskelet-js": {
+  "build": [],
+  "compiler": "",
+  "max_games": 60,
+  "seed": 1
+ },
+ "toledo-atomchess-reloaded": {
+  "build": [
+   "/tools/nasm/usr/bin/nasm -f bin -Dcom_file=1 toledo_atomchess_reloaded.asm -o atomr.com"
+  ],
+  "compiler": "NASM 3.01",
+  "max_games": 160,
+  "seed": 1
+ },
+ "rusty-dragon": {
+  "build": [
+   "rustc -O --crate-name engine -o engine \"Rusty Dragon.rs\""
+  ],
+  "compiler": "Rust 1.93.0",
+  "max_games": 60,
+  "seed": 1
+ },
+ "fullchess-512-1-half-move-ahead": {
+  "build": [
+   "/tools/nasm/usr/bin/nasm -f bin -DPLY=1 -DSPIN -Dboot src/fullchess-cpu.asm -o fcpu.img"
+  ],
+  "compiler": "NASM 3.01",
+  "max_games": 160,
+  "seed": 1
+ },
+ "fullchess-512": {
+  "build": [
+   "/tools/nasm/usr/bin/nasm -f bin -DPLY=3 -DSTDVAL -DSPIN src/fullchess-cpu.asm -o fcpu3.com"
+  ],
+  "compiler": "NASM 3.01",
+  "max_games": 160,
+  "seed": 1
+ },
+ "microchess": {
+  "build": [
+   "sh host/make.sh",
+   "./asm6502 Microchess6502.txt -o microchess.bin"
+  ],
+  "compiler": "Rust 1.93.0",
+  "max_games": 60,
+  "seed": 1
+ },
+ "sunfish-first-version": {
+  "build": [],
+  "compiler": "",
+  "max_games": 160,
+  "seed": 2
+ },
+ "carnatus": {
+  "build": [
+   "env GOTOOLCHAIN=local GOPROXY=off GOTELEMETRY=off CGO_ENABLED=0 GOCACHE=/tmp/go-cache GOPATH=/tmp/go GOMAXPROCS=2 /tools/go-1.27.5/go/bin/go build -p 2 -o engine ."
+  ],
+  "compiler": "Go 1.27.5",
+  "max_games": 60,
+  "seed": 1
+ },
+ "toledo-atomchess-6502": {
+  "build": [
+   "sh host/make.sh",
+   "/tools/dasm/usr/bin/dasm toledo_atomchess_6502.asm -f3 -oatomchess.bin"
+  ],
+  "compiler": "Rust 1.93.0",
+  "max_games": 60,
+  "seed": 1
+ },
+ "sunfish-lua": {
+  "build": [],
+  "compiler": "",
+  "max_games": 60,
+  "seed": 1
+ },
+ "micropython-sunfish": {
+  "build": [],
+  "compiler": "",
+  "max_games": 60,
+  "seed": 1
+ },
+ "aybars-chessai": {
+  "build": [],
+  "compiler": "",
+  "max_games": 160,
+  "seed": 1
+ },
+ "sunfish-js": {
+  "build": [],
+  "compiler": "",
+  "max_games": 60,
+  "seed": 1
+ },
+ "firstchess": {
+  "build": [
+   "sh -c ': > conio.h && gcc -O2 -std=gnu89 -I. -o engine firstchess.c'"
+  ],
+  "compiler": "GCC 15.2.0",
+  "max_games": 160,
+  "seed": 1
+ },
+ "sedchess": {
+  "build": [],
+  "compiler": "",
+  "max_games": 160,
+  "seed": 1
+ },
+ "pschess-compact": {
+  "build": [],
+  "compiler": "",
+  "max_games": 60,
+  "seed": 1
+ },
+ "meow4k": {
+  "build": [
+   "/tools/nasm/usr/bin/nasm -f bin -o meow4k meow4k.asm && chmod +x meow4k",
+   "gcc -O2 -o avx512run host/avx512run.c"
+  ],
+  "compiler": "NASM 3.01",
+  "max_games": 60,
+  "seed": 1
+ },
+ "pytteliten": {
+  "build": [
+   "g++ -std=c++20 -O3 -march=x86-64-v3 -pthread -DNDEBUG -o engine main.cpp"
+  ],
+  "compiler": "GCC 15.2.0",
+  "max_games": 60,
+  "seed": 1
+ },
+ "tscp": {
+  "build": [
+   "gcc -O2 -std=gnu89 -o tscp board.c book.c data.c eval.c main.c search.c"
+  ],
+  "compiler": "GCC 15.2.0",
+  "max_games": 60,
+  "seed": 1
+ },
+ "olithink-5": {
+  "build": [
+   "clang -O3 -march=x86-64-v3 -o olithink src/olithink.c"
+  ],
+  "compiler": "Clang 21.1.8",
+  "max_games": 60,
+  "seed": 1
+ },
+ "secondchess": {
+  "build": [
+   "gcc -O3 -funroll-loops -Wno-implicit-function-declaration -o chess secondchess.c"
+  ],
+  "compiler": "GCC 15.2.0",
+  "max_games": 60,
+  "seed": 1
+ },
+ "mcu-max-2-0-0": {
+  "build": [
+   "gcc -O2 -std=gnu99 -Isrc -o mcu examples/mcu-max-uci/main.c src/mcu-max.c"
+  ],
+  "compiler": "GCC 15.2.0",
+  "max_games": 60,
+  "seed": 1
+ },
+ "4ku": {
+  "build": [
+   "g++ -std=c++17 -O3 -march=x86-64-v3 -pthread -DNDEBUG -o engine src/main.cpp"
+  ],
+  "compiler": "GCC 15.2.0",
+  "max_games": 60,
+  "seed": 1
+ },
+ "sunfish": {
+  "build": [],
+  "compiler": "",
+  "max_games": 60,
+  "seed": 1
+ },
+ "c4ke": {
+  "build": [
+   "g++ -DNDEBUG -std=c++23 -O3 -march=x86-64-v3 -pthread -o engine src/main.cpp"
+  ],
+  "compiler": "GCC 15.2.0",
+  "max_games": 60,
+  "seed": 1
+ },
+ "nano-fish": {
+  "build": [],
+  "compiler": "",
+  "max_games": 60,
+  "seed": 1
+ },
+ "ice4": {
+  "build": [
+   "g++ -O3 -pthread -o engine src/main.cpp"
+  ],
+  "compiler": "GCC 15.2.0",
+  "max_games": 60,
+  "seed": 1
+ },
+ "fcp": {
+  "build": [],
+  "compiler": "",
+  "max_games": 60,
+  "seed": 1
+ },
+ "pschess": {
+  "build": [],
+  "compiler": "",
+  "max_games": 60,
+  "seed": 1
+ },
+ "chal": {
+  "build": [
+   "gcc -O2 -std=gnu99 -o chal src/chal.c -lm"
+  ],
+  "compiler": "GCC 15.2.0",
+  "max_games": 60,
+  "seed": 1
+ },
+ "stro4k": {
+  "build": [
+   "/tools/nasm/usr/bin/nasm -f elf64 -I stro4k/src/ -o combined.o stro4k/src/combined.asm",
+   "ld -m elf_x86_64 --static -O3 --gc-sections --as-needed --omagic -o STRO4K combined.o"
+  ],
+  "compiler": "NASM 3.01",
+  "max_games": 60,
+  "seed": 1
+ },
+ "p4wn": {
+  "build": [],
+  "compiler": "",
+  "max_games": 60,
+  "seed": 1
+ },
+ "fairy-max": {
+  "build": [
+   "gcc -O2 -std=gnu89 -o fairymax fairymax.c"
+  ],
+  "compiler": "GCC 15.2.0",
+  "max_games": 60,
+  "seed": 1
+ },
+ "mscp": {
+  "build": [
+   "gcc -Wall -O2 -std=c89 -pedantic -o mscp Original/mscp_orig.c"
+  ],
+  "compiler": "GCC 15.2.0",
+  "max_games": 60,
+  "seed": 1
+ },
+ "luft": {
+  "build": [
+   "rustc --edition=2021 -Copt-level=3 -Clto -Ccodegen-units=1 --crate-type=rlib --crate-name luft src/lib.rs",
+   "rustc --edition=2021 -Copt-level=3 -Clto -Ccodegen-units=1 --extern luft=libluft.rlib --crate-name engine -o engine src/main.rs"
+  ],
+  "compiler": "Rust 1.93.0",
+  "max_games": 60,
+  "seed": 1
+ },
+ "usunfish": {
+  "build": [],
+  "compiler": "",
+  "max_games": 60,
+  "seed": 1
+ },
+ "4k-c": {
+  "build": [
+   "gcc -std=gnu2x -Wno-deprecated-declarations -Wno-format -march=x86-64-v3 -static -O3 -pthread -DFULL -DNDEBUG -o 4kc 4k.c"
+  ],
+  "compiler": "GCC 15.2.0",
+  "max_games": 60,
+  "seed": 1
+ },
+ "minimalchess": {
+  "build": [
+   "env DOTNET_CLI_HOME=/tmp DOTNET_CLI_TELEMETRY_OPTOUT=1 DOTNET_NOLOGO=1 DOTNET_GENERATE_ASPNET_CERTIFICATE=false DOTNET_EnableWriteXorExecute=0 DOTNET_GCHeapHardLimit=0x10000000 DOTNET_GCRegionRange=0x20000000 DOTNET_PROCESSOR_COUNT=2 NUGET_PACKAGES=/tmp/nuget NUGET_SCRATCH=/tmp/nuget-scratch MSBUILDDISABLENODEREUSE=1 /tools/dotnet-9.0.321/dotnet build -c Release -m:1 -p:UseSharedCompilation=false --disable-build-servers -o out MinimalChessEngine/MinimalChessEngine.csproj",
+   "cp out/MinimalChessEngine.dll out/engine.dll && cp out/MinimalChessEngine.runtimeconfig.json out/engine.runtimeconfig.json"
+  ],
+  "compiler": ".NET SDK 9.0.321",
+  "max_games": 60,
+  "seed": 1
+ },
+ "pulse": {
+  "build": [
+   "g++ -std=c++17 -O3 -DNDEBUG -pthread -include cstdint -o engine pulse-cpp/src/main.cpp pulse-cpp/src/bitboard.cpp pulse-cpp/src/evaluation.cpp pulse-cpp/src/notation.cpp pulse-cpp/src/movegenerator.cpp pulse-cpp/src/movelist.cpp pulse-cpp/src/perft.cpp pulse-cpp/src/position.cpp pulse-cpp/src/pulse.cpp pulse-cpp/src/search.cpp pulse-cpp/src/model/castling.cpp pulse-cpp/src/model/color.cpp pulse-cpp/src/model/file.cpp pulse-cpp/src/model/move.cpp pulse-cpp/src/model/piece.cpp pulse-cpp/src/model/piecetype.cpp pulse-cpp/src/model/rank.cpp pulse-cpp/src/model/square.cpp pulse-cpp/src/model/value.cpp"
+  ],
+  "compiler": "GCC 15.2.0",
+  "max_games": 60,
+  "seed": 1
+ },
+ "tinychess-bobingstern": {
+  "build": [
+   "g++ -std=c++11 -O2 -static -o engine src/board/board.cpp src/board/pieces/bishops.cpp src/board/pieces/kings.cpp src/board/pieces/knights.cpp src/board/pieces/moveGenerator.cpp src/board/pieces/pawns.cpp src/board/pieces/queens.cpp src/board/pieces/rooks.cpp src/board/stagedMovegen.cpp src/board/utils.cpp src/engine/engine.cpp src/engine/evaluation.cpp src/engine/perft.cpp src/engine/pieceSquareTables.cpp src/engine/search.cpp src/main.cpp"
+  ],
+  "compiler": "GCC 15.2.0",
+  "max_games": 60,
+  "seed": 1
+ },
+ "smallchesslib": {
+  "build": [
+   "gcc -O3 -std=gnu99 -Wno-incompatible-pointer-types -o smolchess smolchess.c"
+  ],
+  "compiler": "GCC 15.2.0",
+  "max_games": 60,
+  "seed": 1
+ },
+ "greko": {
+  "build": [
+   "g++ -DNDEBUG -Wall -O3 -o engine src/bitboards.cpp src/book.cpp src/eval.cpp src/main.cpp src/moves.cpp src/notation.cpp src/position.cpp src/search.cpp src/utils.cpp src/unix.cpp"
+  ],
+  "compiler": "GCC 15.2.0",
+  "max_games": 60,
+  "seed": 1
+ },
+ "vice": {
+  "build": [
+   "gcc -include stdlib.h -O2 -Wall -Wextra -pthread -o vice Vice11/src/attack.c Vice11/src/bitboards.c Vice11/src/board.c Vice11/src/data.c Vice11/src/evaluate.c Vice11/src/hashkeys.c Vice11/src/init.c Vice11/src/io.c Vice11/src/makemove.c Vice11/src/misc.c Vice11/src/movegen.c Vice11/src/perft.c Vice11/src/polybook.c Vice11/src/polykeys.c Vice11/src/pvtable.c Vice11/src/search.c Vice11/src/tinycthread.c Vice11/src/uci.c Vice11/src/validate.c Vice11/src/vice.c"
+  ],
+  "compiler": "GCC 15.2.0",
+  "max_games": 60,
+  "seed": 1
+ },
+ "smol-cs": {
+  "build": [
+   "env DOTNET_CLI_HOME=/tmp DOTNET_CLI_TELEMETRY_OPTOUT=1 DOTNET_NOLOGO=1 DOTNET_GENERATE_ASPNET_CERTIFICATE=false DOTNET_EnableWriteXorExecute=0 DOTNET_GCHeapHardLimit=0x10000000 DOTNET_GCRegionRange=0x20000000 DOTNET_PROCESSOR_COUNT=2 NUGET_PACKAGES=/tmp/nuget NUGET_SCRATCH=/tmp/nuget-scratch MSBUILDDISABLENODEREUSE=1 /tools/dotnet-9.0.321/dotnet build -c Release -m:1 -p:UseSharedCompilation=false --disable-build-servers -o out host/Host.csproj"
+  ],
+  "compiler": ".NET SDK 9.0.321",
+  "max_games": 60,
+  "seed": 1
+ },
+ "boychesser": {
+  "build": [
+   "env DOTNET_CLI_HOME=/tmp DOTNET_CLI_TELEMETRY_OPTOUT=1 DOTNET_NOLOGO=1 DOTNET_GENERATE_ASPNET_CERTIFICATE=false DOTNET_EnableWriteXorExecute=0 DOTNET_GCHeapHardLimit=0x10000000 DOTNET_GCRegionRange=0x20000000 DOTNET_PROCESSOR_COUNT=2 NUGET_PACKAGES=/tmp/nuget NUGET_SCRATCH=/tmp/nuget-scratch MSBUILDDISABLENODEREUSE=1 /tools/dotnet-9.0.321/dotnet build -c Release -m:1 -p:UseSharedCompilation=false --disable-build-servers -o out host/Host.csproj"
+  ],
+  "compiler": ".NET SDK 9.0.321",
+  "max_games": 60,
+  "seed": 1
+ },
+ "kinglet": {
+  "build": [
+   "env DOTNET_CLI_HOME=/tmp DOTNET_CLI_TELEMETRY_OPTOUT=1 DOTNET_NOLOGO=1 DOTNET_GENERATE_ASPNET_CERTIFICATE=false DOTNET_EnableWriteXorExecute=0 DOTNET_GCHeapHardLimit=0x10000000 DOTNET_GCRegionRange=0x20000000 DOTNET_PROCESSOR_COUNT=2 NUGET_PACKAGES=/tmp/nuget NUGET_SCRATCH=/tmp/nuget-scratch MSBUILDDISABLENODEREUSE=1 /tools/dotnet-9.0.321/dotnet build -c Release -m:1 -p:UseSharedCompilation=false --disable-build-servers -o out host/Host.csproj"
+  ],
+  "compiler": ".NET SDK 9.0.321",
+  "max_games": 60,
+  "seed": 1
+ },
+ "tyrant-s-v9": {
+  "build": [
+   "env DOTNET_CLI_HOME=/tmp DOTNET_CLI_TELEMETRY_OPTOUT=1 DOTNET_NOLOGO=1 DOTNET_GENERATE_ASPNET_CERTIFICATE=false DOTNET_EnableWriteXorExecute=0 DOTNET_GCHeapHardLimit=0x10000000 DOTNET_GCRegionRange=0x20000000 DOTNET_PROCESSOR_COUNT=2 NUGET_PACKAGES=/tmp/nuget NUGET_SCRATCH=/tmp/nuget-scratch MSBUILDDISABLENODEREUSE=1 /tools/dotnet-9.0.321/dotnet build -c Release -m:1 -p:UseSharedCompilation=false --disable-build-servers -o out host/Host.csproj"
+  ],
+  "compiler": ".NET SDK 9.0.321",
+  "max_games": 60,
+  "seed": 1
+ },
+ "phalanx": {
+  "build": [
+   "gcc -O3 -Wall -std=gnu89 -D_GNU_SOURCE -o phalanx-bin phalanx.c bcreate.c search.c io.c data.c evaluate.c genmoves.c moving.c hash.c static.c levels.c book.c killers.c endgame.c learn.c easy.c"
+  ],
+  "compiler": "GCC 15.2.0",
+  "max_games": 60,
+  "seed": 1
+ },
+ "senpai": {
+  "build": [
+   "g++ -std=c++11 -O2 -march=x86-64-v3 -pthread -DBMI -o engine src/attack.cpp src/bit.cpp src/common.cpp src/eval.cpp src/fen.cpp src/game.cpp src/gen.cpp src/hash.cpp src/libmy.cpp src/list.cpp src/main.cpp src/math.cpp src/move.cpp src/pawn.cpp src/pos.cpp src/score.cpp src/search.cpp src/sort.cpp src/thread.cpp src/tt.cpp src/util.cpp src/var.cpp"
+  ],
+  "compiler": "GCC 15.2.0",
+  "max_games": 60,
+  "seed": 1
+ },
+ "fruit": {
+  "build": [
+   "g++ -O3 -fomit-frame-pointer -o engine src/attack.cpp src/board.cpp src/book.cpp src/eval.cpp src/fen.cpp src/hash.cpp src/list.cpp src/main.cpp src/material.cpp src/move.cpp src/move_check.cpp src/move_do.cpp src/move_evasion.cpp src/move_gen.cpp src/move_legal.cpp src/option.cpp src/pawn.cpp src/piece.cpp src/posix.cpp src/protocol.cpp src/pst.cpp src/pv.cpp src/random.cpp src/recog.cpp src/search.cpp src/search_full.cpp src/see.cpp src/sort.cpp src/square.cpp src/trans.cpp src/util.cpp src/value.cpp src/vector.cpp -lm"
+  ],
+  "compiler": "GCC 15.2.0",
+  "max_games": 60,
+  "seed": 1
+ },
+ "sjeng": {
+  "build": [
+   "touch config.h",
+   "gcc -O2 -std=gnu89 -fcommon -DVERSION='\"11.2\"' -DHAVE_SELECT -DHAVE_LIBGDBM -I/tools/gdbm/include -o engine attacks.c book.c crazy.c draw.c ecache.c epd.c eval.c learn.c leval.c moves.c neval.c newbook.c partner.c probe.c proof.c rcfile.c search.c see.c segtb.c seval.c sjeng.c ttable.c utils.c -L/tools/gdbm/lib -lgdbm -lm"
+  ],
+  "compiler": "GCC 15.2.0",
+  "max_games": 60,
+  "seed": 1
+ },
+ "gnu-chess-5": {
+  "build": [
+   "touch src/config.h src/GCint.h",
+   "gcc -O2 -std=gnu89 -fcommon -Isrc -include stdint.h -DVERSION='\"5.08\"' -o gnuchess-bin src/atak.c src/book.c src/cmd.c src/epd.c src/eval.c src/genmove.c src/getopt.c src/getopt1.c src/hash.c src/hung.c src/init.c src/input.c src/iterate.c src/main.c src/move.c src/null.c src/output.c src/players.c src/pgn.c src/ponder.c src/quiesce.c src/random.c src/repeat.c src/search.c src/solve.c src/sort.c src/swap.c src/test.c src/ttable.c src/util.c src/lexpgn.c -pthread"
+  ],
+  "compiler": "GCC 15.2.0",
+  "max_games": 60,
+  "seed": 1
+ },
+ "ethereal": {
+  "build": [
+   "gcc -O3 -std=gnu11 -flto -march=x86-64-v3 -DNDEBUG -DUSE_NNUE=0 -DUSE_POPCNT -DUSE_PEXT -DUSE_AVX2 -DUSE_AVX -DUSE_SSSE3 -o engine src/attacks.c src/bitboards.c src/board.c src/cmdline.c src/evaluate.c src/history.c src/masks.c src/move.c src/movegen.c src/movepicker.c src/network.c src/pgn.c src/search.c src/syzygy.c src/thread.c src/timeman.c src/transposition.c src/tuner.c src/uci.c src/windows.c src/zobrist.c src/pyrrhic/tbprobe.c -lpthread -lm"
+  ],
+  "compiler": "GCC 15.2.0",
+  "max_games": 60,
+  "seed": 1
+ },
+ "crafty": {
+  "build": [
+   "gcc -O3 -march=x86-64-v3 -Wno-array-bounds -pipe -pthread -DUNIX -DSYZYGY -o crafty-bin crafty.c -lm"
+  ],
+  "compiler": "GCC 15.2.0",
+  "max_games": 60,
+  "seed": 1
+ },
+ "gnu-chess-6": {
+  "build": [
+   "printf '#define PACKAGE_NAME \"GNU Chess\"\\n#define PACKAGE_STRING \"GNU Chess 6.3.0\"\\n#define VERSION \"6.3.0\"\\n' > src/config.h",
+   "printf '#include <stdint.h>\\n' > src/GCint.h",
+   "g++ -O2 -pthread -Isrc -Ilib -DPKGDATADIR='\".\"' -o gnuchess src/adapter/adapter.cpp src/adapter/attack.cpp src/adapter/board.cpp src/adapter/book.cpp src/adapter/book_make.cpp src/adapter/book_merge.cpp src/adapter/colour.cpp src/adapter/engine.cpp src/adapter/epd.cpp src/adapter/fen.cpp src/adapter/game.cpp src/adapter/hash.cpp src/adapter/io.cpp src/adapter/line.cpp src/adapter/list.cpp src/adapter/main.cpp src/adapter/move.cpp src/adapter/move_do.cpp src/adapter/move_gen.cpp src/adapter/move_legal.cpp src/adapter/option.cpp src/adapter/parse.cpp src/adapter/pgn.cpp src/adapter/piece.cpp src/adapter/posix.cpp src/adapter/random.cpp src/adapter/san.cpp src/adapter/search.cpp src/adapter/square.cpp src/adapter/uci.cpp src/adapter/util.cpp src/components.cc src/engine/attack.cpp src/engine/board.cpp src/engine/book.cpp src/engine/eval.cpp src/engine/fen.cpp src/engine/hash.cpp src/engine/list.cpp src/engine/main.cpp src/engine/material.cpp src/engine/move.cpp src/engine/move_check.cpp src/engine/move_do.cpp src/engine/move_evasion.cpp src/engine/move_gen.cpp src/engine/move_legal.cpp src/engine/option.cpp src/engine/pawn.cpp src/engine/piece.cpp src/engine/posix.cpp src/engine/protocol.cpp src/engine/pst.cpp src/engine/pv.cpp src/engine/random.cpp src/engine/recog.cpp src/engine/search.cpp src/engine/search_full.cpp src/engine/see.cpp src/engine/sort.cpp src/engine/square.cpp src/engine/trans.cpp src/engine/util.cpp src/engine/value.cpp src/engine/vector.cpp src/frontend/atak.cc src/frontend/cmd.cc src/frontend/debug.cc src/frontend/engine.cc src/frontend/epd.cc src/frontend/genmove.cc src/frontend/init.cc src/frontend/input.cc src/frontend/lexpgn.cc src/frontend/move.cc src/frontend/output.cc src/frontend/pgn.cc src/frontend/players.cc src/frontend/solve.cc src/frontend/swap.cc src/frontend/util.cc src/main.cc"
+  ],
+  "compiler": "GCC 15.2.0",
+  "max_games": 60,
+  "seed": 1
+ },
+ "sjaakii": {
+  "build": [
+   "gcc -O3 -march=x86-64-v2 -Iinclude -c src/hash/evalhash.c src/hash/hashkey.c src/hash/hashtable.c src/misc/aligned_malloc.c src/misc/ansi.c src/misc/cfgpath.c src/misc/genrand.c src/misc/keypressed.c src/misc/snprintf.c src/misc/softexp.c src/timer/timer.c",
+   "g++ -O3 -march=x86-64-v2 -Iinclude -o sjaakii src/eval/pst.cc src/rules/game.cc src/rules/move.cc src/rules/san.cc src/rules/squares.cc src/xboard.cc  evalhash.o hashkey.o hashtable.o aligned_malloc.o ansi.o cfgpath.o genrand.o keypressed.o snprintf.o softexp.o timer.o  -lm"
+  ],
+  "compiler": "GCC 15.2.0",
+  "max_games": 60,
+  "seed": 1
+ },
+ "regex-chess": {
+  "build": [],
+  "compiler": "",
+  "max_games": 60,
+  "seed": 1
+ },
+ "texel": {
+  "build": [
+   "printf '#include \"incbin.h\"\\nINCBIN(NNData, \"nndata.tbin.compr\");\\n' > nndata.cpp",
+   "gcc -O3 -march=x86-64-v3 -DUSE_SSSE3 -DUSE_AVX2 -DUSE_BMI2 -DUSE_POPCNT -DUSE_CTZ -DUSE_PREFETCH -Iapp/texel -Ilib/texellib/. -Ilib/texellib/book -Ilib/texellib/debug -Ilib/texellib/hw -Ilib/texellib/nn -Ilib/texellib/tb -Ilib/texellib/util -Ilib/texellib/tb/gtb/sysport -Ilib/texellib/tb/gtb/compression -Ilib/texellib/tb/gtb/compression/lzma  -c lib/texellib/tb/gtb/compression/lzma/Lzma86Dec.c lib/texellib/tb/gtb/compression/lzma/LzFind.c lib/texellib/tb/gtb/compression/lzma/Lzma86Enc.c lib/texellib/tb/gtb/compression/lzma/LzmaDec.c lib/texellib/tb/gtb/compression/lzma/Alloc.c lib/texellib/tb/gtb/compression/lzma/Bra86.c lib/texellib/tb/gtb/compression/lzma/LzmaEnc.c lib/texellib/tb/gtb/compression/wrap.c lib/texellib/tb/gtb/gtb-dec.c lib/texellib/tb/gtb/gtb-att.c lib/texellib/tb/gtb/sysport/sysport.c lib/texellib/tb/gtb/gtb-probe.c",
+   "g++ -std=c++17 -O3 -march=x86-64-v3 -pthread -DUSE_SSSE3 -DUSE_AVX2 -DUSE_BMI2 -DUSE_POPCNT -DUSE_CTZ -DUSE_PREFETCH -Iapp/texel -Ilib/texellib/. -Ilib/texellib/book -Ilib/texellib/debug -Ilib/texellib/hw -Ilib/texellib/nn -Ilib/texellib/tb -Ilib/texellib/util -Ilib/texellib/tb/gtb/sysport -Ilib/texellib/tb/gtb/compression -Ilib/texellib/tb/gtb/compression/lzma  -o texel nndata.cpp app/texel/enginecontrol.cpp app/texel/texel.cpp app/texel/tuigame.cpp app/texel/uciprotocol.cpp lib/texellib/book/book.cpp lib/texellib/book/polyglot.cpp lib/texellib/debug/logger.cpp lib/texellib/debug/searchTreeSampler.cpp lib/texellib/debug/treeLogger.cpp lib/texellib/hw/cluster.cpp lib/texellib/hw/clustertt.cpp lib/texellib/hw/largePageAlloc.cpp lib/texellib/hw/numa.cpp lib/texellib/hw/parallel.cpp lib/texellib/nn/nneval.cpp lib/texellib/nn/nntypes.cpp lib/texellib/tb/kpkTable.cpp lib/texellib/tb/krkpTable.cpp lib/texellib/tb/krpkrTable.cpp lib/texellib/tb/tbgen.cpp lib/texellib/tb/tbprobe.cpp lib/texellib/util/random.cpp lib/texellib/util/timeUtil.cpp lib/texellib/util/util.cpp lib/texellib/tb/syzygy/rtb-probe.cpp lib/texellib/bitBoard.cpp lib/texellib/computerPlayer.cpp lib/texellib/endGameEval.cpp lib/texellib/evaluate.cpp lib/texellib/game.cpp lib/texellib/history.cpp lib/texellib/humanPlayer.cpp lib/texellib/killerTable.cpp lib/texellib/material.cpp lib/texellib/move.cpp lib/texellib/moveGen.cpp lib/texellib/parameters.cpp lib/texellib/piece.cpp lib/texellib/position.cpp lib/texellib/search.cpp lib/texellib/textio.cpp lib/texellib/transpositionTable.cpp  Lzma86Dec.o LzFind.o Lzma86Enc.o LzmaDec.o Alloc.o Bra86.o LzmaEnc.o wrap.o gtb-dec.o gtb-att.o sysport.o gtb-probe.o"
+  ],
+  "compiler": "GCC 15.2.0",
+  "max_games": 60,
+  "seed": 1
+ },
+ "obsidian": {
+  "build": [
+   "gcc -O3 -march=x86-64-v3 -DNDEBUG -c src/fathom/src/tbprobe.c",
+   "g++ -std=c++17 -O3 -funroll-loops -march=x86-64-v3 -mbmi2 -pthread -DNDEBUG -DUSE_PEXT -DEvalFile='\"net89perm.bin\"' -o obsidian src/bitboard.cpp src/cuckoo.cpp src/evaluate.cpp src/main.cpp src/movegen.cpp src/movepick.cpp src/nnue.cpp src/position.cpp src/search.cpp src/threads.cpp src/timeman.cpp src/tt.cpp src/tuning.cpp src/uci.cpp src/ucioption.cpp src/zobrist.cpp  tbprobe.o"
+  ],
+  "compiler": "GCC 15.2.0",
+  "max_games": 60,
+  "seed": 1
+ },
+ "arasan": {
+  "build": [
+   "g++ -std=c++17 -Ofast -march=x86-64-v3 -fno-strict-aliasing -pthread -DNDEBUG -DSIMD -DSSE2 -DSSSE3 -DSSE41 -DAVX2 -DUSE_POPCNT -DUSE_INTRINSICS -DUSE_ASM -D_64BIT -DSMP_STATS -DARASAN_VERSION=27.0 -DSYZYGY_TBS -DNETWORK=network/arasanv11-20261205.nnue -Isrc -Isrc/nnue -Isrc/syzygy/src -o arasanx src/arasanx.cpp src/tester.cpp src/bench.cpp src/protocol.cpp src/input.cpp src/globals.cpp src/board.cpp src/boardio.cpp src/material.cpp src/chess.cpp src/attacks.cpp src/bitutil.cpp src/chessio.cpp src/epdrec.cpp src/bhash.cpp src/scoring.cpp src/see.cpp src/movearr.cpp src/notation.cpp src/options.cpp src/bitprobe.cpp src/bookread.cpp src/bookwrit.cpp src/search.cpp src/searchc.cpp src/learn.cpp src/movegen.cpp src/hash.cpp src/calctime.cpp src/eco.cpp src/legal.cpp src/stats.cpp src/threadp.cpp src/threadc.cpp src/evaluate.cpp  src/nnue/features/threatfeature.cpp src/nnue/features/ppfeature.cpp src/syzygy.cpp src/syzygy/src/tbprobe.c -lrt"
+  ],
+  "compiler": "GCC 15.2.0",
+  "max_games": 60,
+  "seed": 1
+ },
+ "berserk": {
+  "build": [
+   "gcc -O3 -std=gnu11 -flto -march=x86-64-v3 -pthread -DVERSION='\"20261228\"' -DNDEBUG -DEVALFILE='\"berserk-a143ac0f6746.nn\"' -o engine src/attacks.c src/bench.c src/berserk.c src/board.c src/datagen.c src/eval.c src/history.c src/move.c src/movegen.c src/movepick.c src/options.c src/perft.c src/random.c src/search.c src/see.c src/tb.c src/thread.c src/transposition.c src/tune.c src/uci.c src/util.c src/zobrist.c src/nn/accumulator.c src/nn/evaluate.c src/nn/threats.c src/pyrrhic/tbprobe.c -lm"
+  ],
+  "compiler": "GCC 15.2.0",
+  "max_games": 60,
+  "seed": 1
+ },
+ "stockfish": {
+  "build": [
+   "g++ -O3 -std=c++17 -march=x86-64-v3 -pthread -DNDEBUG -DIS_64BIT -DUSE_POPCNT -DUSE_SSE2 -DUSE_SSSE3 -DUSE_SSE41 -DUSE_AVX2 -o engine src/attacks.cpp src/benchmark.cpp src/bitboard.cpp src/evaluate.cpp src/main.cpp src/misc.cpp src/movegen.cpp src/movepick.cpp src/position.cpp src/search.cpp src/thread.cpp src/timeman.cpp src/tt.cpp src/uci.cpp src/ucioption.cpp src/tune.cpp src/syzygy/tbprobe.cpp src/nnue/nnue_accumulator.cpp src/nnue/nnue_misc.cpp src/nnue/network.cpp src/nnue/features/k32h3.cpp src/nnue/features/full_threats.cpp src/nnue/features/pp_3wide.cpp src/engine.cpp src/score.cpp src/memory.cpp"
+  ],
+  "compiler": "GCC 15.2.0",
+  "max_games": 60,
+  "seed": 1
+ }
+}

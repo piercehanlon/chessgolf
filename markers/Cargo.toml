@@ -1,0 +1,16 @@
+[package]
+name = "chess-golf-marker"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+publish = false
+description = "Tests chess engines through drivers and writes their scorecards"
+
+[[bin]]
+name = "marker"
+path = "src/main.rs"
+
+[profile.test]
+opt-level = 2
+
+[workspace]
