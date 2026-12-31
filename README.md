@@ -1,6 +1,6 @@
 # ChessGolf.org Repository
 
-The same guide as one page, with searchable results: <https://piercehanlon.github.io/chessgolf/>
+This same guide exists as one pretty page, with searchable results: <https://piercehanlon.github.io/chessgolf/>
 
 [ChessGolf.org](https://www.chessgolf.org) sorts existing small chess engines into tiers that we define.
 This repository holds what stands behind the site: the results, the tests and the programs that ran them.
@@ -61,3 +61,5 @@ Please report errors and suggest engines in the [issues](https://github.com/pier
 | [`.nojekyll`](.nojekyll) | Tells GitHub Pages to serve the files as they are. |
 
 This folder is filled by a script from our working files. Changes made here are overwritten, so please propose them in the [issues](https://github.com/piercehanlon/chessgolf/issues).
+
+MIT license.
